@@ -1,0 +1,317 @@
+{
+  "id": 1595,
+  "name": "Vishwaguru Admin",
+  "identifier": "vishwaguru-admin",
+  "active": true,
+  "versions": [],
+  "product_backlog_version_id": null,
+  "stage4_ready": false,
+  "memberships_total": 43,
+  "memberships": [
+    {
+      "principal_id": 71,
+      "principal_name": "Ankita Machale",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 73,
+      "principal_name": "Siddhi Joshi",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 70,
+      "principal_name": "Omkar Machale",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 69,
+      "principal_name": "Rohan Deshmukh",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 68,
+      "principal_name": "Shreyash Jeughale",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 67,
+      "principal_name": "Ajit Gavade",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 66,
+      "principal_name": "Onkar Veer",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 65,
+      "principal_name": "Tushar Kaldate",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 64,
+      "principal_name": "Vivek Pawar",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 63,
+      "principal_name": "Saidip Dhobale",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 62,
+      "principal_name": "Ankush Patil",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 61,
+      "principal_name": "Prerana Shinde",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 60,
+      "principal_name": "Amardeep Masal",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 59,
+      "principal_name": "Sarthak Sagar",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 58,
+      "principal_name": "Ruturaj Jarag",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 56,
+      "principal_name": "Raj Mavani",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 55,
+      "principal_name": "Priyanka Khatmode",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 51,
+      "principal_name": "Vaishnav Gaikwad",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 50,
+      "principal_name": "Naman Agarwal",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 48,
+      "principal_name": "Abhishek Chinchkar",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 45,
+      "principal_name": "Shweta Bhosale",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 28,
+      "principal_name": "Viraj Deshpande",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 52,
+      "principal_name": "Pranav Dodmise",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 47,
+      "principal_name": "Vishal Bandal",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 46,
+      "principal_name": "Tanmay Pawar",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 42,
+      "principal_name": "PREETAM SINGH PATEL",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 24,
+      "principal_name": "Kaustubh Kakade",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 41,
+      "principal_name": "Aniket Zende",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 43,
+      "principal_name": "Gaurav Jadhav",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 37,
+      "principal_name": "Akshay Takale",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 34,
+      "principal_name": "Shreyas S Shegade",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 39,
+      "principal_name": "Namrata Suryavanshi",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 33,
+      "principal_name": "Rajendra Gangarde",
+      "roles": [
+        "Member",
+        "Project admin"
+      ]
+    },
+    {
+      "principal_id": 32,
+      "principal_name": "Rohit Mamidwar",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 23,
+      "principal_name": "Pradeep Singh",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 31,
+      "principal_name": "Deepak Desai",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 16,
+      "principal_name": "Swati Shirsath",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 5,
+      "principal_name": "Vikas Modhale",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 11,
+      "principal_name": "Girish Shelake",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 18,
+      "principal_name": "Raksha Singh",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 21,
+      "principal_name": "Mrudula Chingale",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 6,
+      "principal_name": "TechVG",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 22,
+      "principal_name": "Ravindra Kulkarni",
+      "roles": [
+        "Project admin",
+        "Member"
+      ]
+    }
+  ],
+  "last_verified_at": "2026-12-04T14:11:35+05:30",
+  "verification_note": "Read-only cache only; Section I preflight must re-verify live OpenProject before any preview or write."
+}

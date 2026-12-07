@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-03-vg-cares-agent-demo-01",
+  "project": {
+    "name": "Agent Demo",
+    "identifier": "agent-demo",
+    "id": 1631,
+    "target_version": "Product Backlog"
+  },
+  "state": "Sent for Verification",
+  "allowed_states": [
+    "Draft",
+    "Sent for Verification",
+    "Changes Pending",
+    "Clarification Pending",
+    "Verified Latest Version",
+    "OpenProject Preflight Passed",
+    "Synchronizing",
+    "Synchronized",
+    "Partial Failure / Blocked"
+  ],
+  "document": {
+    "version": "V1.0",
+    "path": "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/Product-Backlog-V1.0.md",
+    "sha256": "b0f237656024a642b4e2bc6f46d9b47a946a01e404557b0047274bcf970c231e"
+  },
+  "verification": {
+    "ba_status": "Pending",
+    "sm_status": "Pending",
+    "verified_by": null,
+    "role": null,
+    "verified_version": null,
+    "verified_doc_sha256": null,
+    "reply_source": null,
+    "reply_timestamp": null,
+    "open_blockers": []
+  },
+  "preflight": {
+    "passed": false,
+    "checked_at": null,
+    "project_id": 1631,
+    "version_id": 407
+  },
+  "updated_at": "2026-12-03T16:04:00+05:30"
+}

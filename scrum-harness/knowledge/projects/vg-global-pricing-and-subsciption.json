@@ -1,0 +1,84 @@
+{
+  "id": 1630,
+  "name": "VG Global Pricing and Subsciption",
+  "identifier": "vg-global-pricing-and-subsciption",
+  "active": true,
+  "versions": [
+    {
+      "id": 405,
+      "name": "Sprint 0",
+      "status": "open"
+    }
+  ],
+  "product_backlog_version_id": null,
+  "stage4_ready": false,
+  "memberships_total": 9,
+  "memberships": [
+    {
+      "principal_id": 41,
+      "principal_name": "Aniket Zende",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 71,
+      "principal_name": "Ankita Machale",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 70,
+      "principal_name": "Omkar Machale",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 48,
+      "principal_name": "Abhishek Chinchkar",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 81,
+      "principal_name": "Aardra Patil",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 58,
+      "principal_name": "Ruturaj Jarag",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 43,
+      "principal_name": "Gaurav Jadhav",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 31,
+      "principal_name": "Deepak Desai",
+      "roles": [
+        "Project admin",
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 21,
+      "principal_name": "Mrudula Chingale",
+      "roles": [
+        "Project admin"
+      ]
+    }
+  ],
+  "last_verified_at": "2026-12-02T11:00:00+05:30",
+  "verification_note": "Read-only cache only; Section I preflight must re-verify live OpenProject before any preview or write."
+}

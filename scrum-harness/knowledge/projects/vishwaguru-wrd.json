@@ -1,0 +1,183 @@
+{
+  "id": 1603,
+  "name": "Vishwaguru WRD",
+  "identifier": "vishwaguru-wrd",
+  "active": true,
+  "versions": [
+    {
+      "id": 385,
+      "name": "Sprint 17",
+      "status": "open"
+    },
+    {
+      "id": 381,
+      "name": "Sprint 16",
+      "status": "locked"
+    },
+    {
+      "id": 376,
+      "name": "Sprint 15",
+      "status": "locked"
+    },
+    {
+      "id": 110,
+      "name": "Sprint 14",
+      "status": "locked"
+    },
+    {
+      "id": 105,
+      "name": "Sprint 13",
+      "status": "locked"
+    },
+    {
+      "id": 98,
+      "name": "Sprint 12",
+      "status": "locked"
+    },
+    {
+      "id": 93,
+      "name": "Sprint 11",
+      "status": "locked"
+    },
+    {
+      "id": 89,
+      "name": "Sprint 10",
+      "status": "locked"
+    },
+    {
+      "id": 86,
+      "name": "Sprint 9",
+      "status": "locked"
+    },
+    {
+      "id": 82,
+      "name": "Sprint 8",
+      "status": "locked"
+    },
+    {
+      "id": 80,
+      "name": "Sprint 7",
+      "status": "locked"
+    },
+    {
+      "id": 78,
+      "name": "Sprint 6",
+      "status": "locked"
+    },
+    {
+      "id": 76,
+      "name": "Sprint 5",
+      "status": "locked"
+    },
+    {
+      "id": 72,
+      "name": "Sprint 4",
+      "status": "locked"
+    },
+    {
+      "id": 68,
+      "name": "Sprint 3",
+      "status": "locked"
+    },
+    {
+      "id": 65,
+      "name": "Sprint 2",
+      "status": "locked"
+    },
+    {
+      "id": 64,
+      "name": "Sprint 1",
+      "status": "locked"
+    },
+    {
+      "id": 62,
+      "name": "Product Backlog",
+      "status": "open"
+    },
+    {
+      "id": 61,
+      "name": "Sprint 0",
+      "status": "locked"
+    }
+  ],
+  "product_backlog_version_id": 62,
+  "stage4_ready": false,
+  "memberships_total": 10,
+  "memberships": [
+    {
+      "principal_id": 56,
+      "principal_name": "Raj Mavani",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 71,
+      "principal_name": "Ankita Machale",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 51,
+      "principal_name": "Vaishnav Gaikwad",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 32,
+      "principal_name": "Rohit Mamidwar",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 43,
+      "principal_name": "Gaurav Jadhav",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 41,
+      "principal_name": "Aniket Zende",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 28,
+      "principal_name": "Viraj Deshpande",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 45,
+      "principal_name": "Shweta Bhosale",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 21,
+      "principal_name": "Mrudula Chingale",
+      "roles": [
+        "Member",
+        "Scrum Master"
+      ]
+    },
+    {
+      "principal_id": 31,
+      "principal_name": "Deepak Desai",
+      "roles": [
+        "Project admin",
+        "Scrum Master",
+        "Member"
+      ]
+    }
+  ],
+  "last_verified_at": "2026-12-04T14:11:35+05:30",
+  "verification_note": "Read-only cache only; Section I preflight must re-verify live OpenProject before any preview or write."
+}

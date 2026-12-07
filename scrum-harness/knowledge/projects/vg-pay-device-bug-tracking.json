@@ -1,0 +1,78 @@
+{
+  "id": 1620,
+  "name": "VG Pay Device Bug Tracking",
+  "identifier": "vg-pay-device-bug-tracking",
+  "active": true,
+  "versions": [],
+  "product_backlog_version_id": null,
+  "stage4_ready": false,
+  "memberships_total": 9,
+  "memberships": [
+    {
+      "principal_id": 75,
+      "principal_name": "Ayu Parmar",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 74,
+      "principal_name": "Anwar Siddiqui",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 58,
+      "principal_name": "Ruturaj Jarag",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 72,
+      "principal_name": "Harish Gupta",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 31,
+      "principal_name": "Deepak Desai",
+      "roles": [
+        "Project admin"
+      ]
+    },
+    {
+      "principal_id": 21,
+      "principal_name": "Mrudula Chingale",
+      "roles": [
+        "Member",
+        "Scrum Master"
+      ]
+    },
+    {
+      "principal_id": 43,
+      "principal_name": "Gaurav Jadhav",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 71,
+      "principal_name": "Ankita Machale",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 45,
+      "principal_name": "Shweta Bhosale",
+      "roles": [
+        "Member"
+      ]
+    }
+  ],
+  "last_verified_at": "2026-12-02T11:00:00+05:30",
+  "verification_note": "Read-only cache only; Section I preflight must re-verify live OpenProject before any preview or write."
+}

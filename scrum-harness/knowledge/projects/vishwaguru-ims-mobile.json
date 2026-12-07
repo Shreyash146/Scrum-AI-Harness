@@ -1,0 +1,73 @@
+{
+  "id": 1621,
+  "name": "Vishwaguru IMS Mobile",
+  "identifier": "vishwaguru-ims-mobile",
+  "active": true,
+  "versions": [
+    {
+      "id": 324,
+      "name": "Sprint 2",
+      "status": "locked"
+    },
+    {
+      "id": 318,
+      "name": "Sprint 1",
+      "status": "locked"
+    },
+    {
+      "id": 316,
+      "name": "Product Backlog",
+      "status": "open"
+    }
+  ],
+  "product_backlog_version_id": 316,
+  "stage4_ready": false,
+  "memberships_total": 6,
+  "memberships": [
+    {
+      "principal_id": 51,
+      "principal_name": "Vaishnav Gaikwad",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 45,
+      "principal_name": "Shweta Bhosale",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 59,
+      "principal_name": "Sarthak Sagar",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 70,
+      "principal_name": "Omkar Machale",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 31,
+      "principal_name": "Deepak Desai",
+      "roles": [
+        "Project admin"
+      ]
+    },
+    {
+      "principal_id": 21,
+      "principal_name": "Mrudula Chingale",
+      "roles": [
+        "Scrum Master",
+        "Member"
+      ]
+    }
+  ],
+  "last_verified_at": "2026-12-04T14:11:35+05:30",
+  "verification_note": "Read-only cache only; Section I preflight must re-verify live OpenProject before any preview or write."
+}

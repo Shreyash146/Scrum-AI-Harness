@@ -1,0 +1,14 @@
+{
+  "status": "SENT",
+  "mode": "sprint-daily",
+  "run_id": "2026-12-04-agent-demo-sprint-1",
+  "doc_version": "V1.0",
+  "message_id": "<179636355150.8692.6123532946168373910@techvgi.com>",
+  "to": [
+    "onkarv@techvgi.com"
+  ],
+  "subject": "Re: Action Required: Sprint Planning Proposal – Agent Demo | Sprint 1 (V1.0)",
+  "body": "Dear Team,\n\nDaily Sprint Progress Summary — Agent Demo | Sprint 1\nDate: 2026-12-04\nStatus Counts: {\"Ready\": 26, \"New\": 130, \"In progress\": 0, \"Closed\": 0}\nOpen Blockers / Carryover Risks (4):\n  - Zero active or completed execution: 0 items In progress and 0 Closed out of 156 Sprint 1 items (finish_date 2026-12-11).\n  - 104 of 130 User stories (DEV-01, DEV-02, REV-01, QA-01 across all 26 Features) are Unassigned.\n  - estimated_time is null across all 156 Sprint 1 work packages.\n  - OpenProject Sprint #394 (Sprint 1) status is still In planning.\n\nRegards,\nScrum Agent\nAgentic SDLC – Agent Demo\n",
+  "error": null,
+  "in_reply_to": "<179635918455.9776.10933746439951332609@techvgi.com>"
+}

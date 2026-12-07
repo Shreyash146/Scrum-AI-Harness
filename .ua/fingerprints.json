@@ -1,0 +1,1861 @@
+{
+  "version": "1.0.0",
+  "gitCommitHash": "",
+  "generatedAt": "2026-12-04T03:06:49.647Z",
+  "files": {
+    ".agents/hooks.json": {
+      "filePath": ".agents/hooks.json",
+      "contentHash": "4d2a182e4e29156ef47a483e202c2cc508c0b4bbc76de50a7f7b439b6c6e15f0",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 30,
+      "hasStructuralAnalysis": false
+    },
+    ".agents/hooks/scrum_guard.py": {
+      "filePath": ".agents/hooks/scrum_guard.py",
+      "contentHash": "0d6cf8a3d1bdef9e0ed90ad1f9bf23bdf55b8af20cead08bac3a3241d0bd4506",
+      "functions": [
+        {
+          "name": "_utc_now_iso",
+          "params": [],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 2
+        },
+        {
+          "name": "_norm_path",
+          "params": [
+            "path_value"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 2
+        },
+        {
+          "name": "_resolve_workspace_root",
+          "params": [
+            "payload"
+          ],
+          "returnType": "Path",
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "_resolve_target_path",
+          "params": [
+            "raw_path",
+            "workspace_root"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "_load_dotenv_webhook",
+          "params": [
+            "workspace_root"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 16
+        },
+        {
+          "name": "_redact_text",
+          "params": [
+            "value",
+            "limit",
+            "workspace_root"
+          ],
+          "returnType": "str | None",
+          "exported": true,
+          "lineCount": 11
+        },
+        {
+          "name": "_read_json_dict",
+          "params": [
+            "path"
+          ],
+          "returnType": "dict[str, Any] | None",
+          "exported": true,
+          "lineCount": 6
+        },
+        {
+          "name": "_load_authorized_reviewers",
+          "params": [
+            "policies_path"
+          ],
+          "returnType": "set[str]",
+          "exported": true,
+          "lineCount": 23
+        },
+        {
+          "name": "_sha256_file",
+          "params": [
+            "path"
+          ],
+          "returnType": "str | None",
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "_append_audit_event",
+          "params": [
+            "workspace_root",
+            "record"
+          ],
+          "returnType": "None",
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "_extract_mcp_fields",
+          "params": [
+            "tool_name",
+            "args"
+          ],
+          "returnType": "tuple[str | None, str | None, dict[str, Any], bool]",
+          "exported": true,
+          "lineCount": 16
+        },
+        {
+          "name": "_workflow_state_requires_force_ask",
+          "params": [
+            "old_state",
+            "new_state"
+          ],
+          "returnType": "tuple[str, str]",
+          "exported": true,
+          "lineCount": 11
+        },
+        {
+          "name": "_evaluate_file_tool",
+          "params": [
+            "tool_name",
+            "args",
+            "workspace_root"
+          ],
+          "returnType": "tuple[str, str]",
+          "exported": true,
+          "lineCount": 52
+        },
+        {
+          "name": "_check_workflow_invariants",
+          "params": [
+            "workspace_root"
+          ],
+          "returnType": "tuple[bool, str, dict[str, Any]]",
+          "exported": true,
+          "lineCount": 50
+        },
+        {
+          "name": "_is_feature_type",
+          "params": [
+            "type_value"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "_is_valid_numeric_id",
+          "params": [
+            "value"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 6
+        },
+        {
+          "name": "_matches_project",
+          "params": [
+            "project_arg",
+            "project_cfg"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 12
+        },
+        {
+          "name": "_matches_target_version",
+          "params": [
+            "value",
+            "target_version",
+            "preflight_version_id"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 11
+        },
+        {
+          "name": "_validate_item_versions",
+          "params": [
+            "item",
+            "target_version",
+            "preflight_version_id",
+            "required"
+          ],
+          "returnType": "str | None",
+          "exported": true,
+          "lineCount": 19
+        },
+        {
+          "name": "_validate_item_clear_and_sprint",
+          "params": [
+            "item"
+          ],
+          "returnType": "str | None",
+          "exported": true,
+          "lineCount": 14
+        },
+        {
+          "name": "_load_ledger_by_id",
+          "params": [
+            "workspace_root"
+          ],
+          "returnType": "tuple[dict[str, Any], dict[str, dict[str, Any]]]",
+          "exported": true,
+          "lineCount": 10
+        },
+        {
+          "name": "_validate_feature_assignee",
+          "params": [
+            "item",
+            "prefix"
+          ],
+          "returnType": "str | None",
+          "exported": true,
+          "lineCount": 7
+        },
+        {
+          "name": "_validate_create_type_and_description",
+          "params": [
+            "item",
+            "prefix"
+          ],
+          "returnType": "str | None",
+          "exported": true,
+          "lineCount": 8
+        },
+        {
+          "name": "_check_protected_ledger_entry",
+          "params": [
+            "wp_id",
+            "ledger_by_id",
+            "ledger_project_id",
+            "project_cfg",
+            "prefix"
+          ],
+          "returnType": "tuple[dict[str, Any] | None, str | None]",
+          "exported": true,
+          "lineCount": 15
+        },
+        {
+          "name": "_validate_mutation_args",
+          "params": [
+            "mcp_tool",
+            "mcp_args",
+            "state_data",
+            "workspace_root"
+          ],
+          "returnType": "tuple[bool, str]",
+          "exported": true,
+          "lineCount": 91
+        },
+        {
+          "name": "_evaluate_openproject_mcp",
+          "params": [
+            "mcp_tool",
+            "mcp_args",
+            "args_valid",
+            "workspace_root"
+          ],
+          "returnType": "tuple[str, str]",
+          "exported": true,
+          "lineCount": 22
+        },
+        {
+          "name": "_extract_tool_call",
+          "params": [
+            "payload"
+          ],
+          "returnType": "tuple[str, dict[str, Any], str | None, str | None, dict[str, Any], bool]",
+          "exported": true,
+          "lineCount": 8
+        },
+        {
+          "name": "_evaluate_shell_tool",
+          "params": [
+            "args"
+          ],
+          "returnType": "tuple[str, str]",
+          "exported": true,
+          "lineCount": 18
+        },
+        {
+          "name": "_resolve_actor",
+          "params": [
+            "payload"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "_summarize_tool_action",
+          "params": [
+            "tool_name",
+            "args",
+            "mcp_tool",
+            "mcp_args",
+            "workspace_root"
+          ],
+          "returnType": "str | None",
+          "exported": true,
+          "lineCount": 30
+        },
+        {
+          "name": "evaluate_pre_tool_use",
+          "params": [
+            "payload"
+          ],
+          "returnType": "dict[str, str]",
+          "exported": true,
+          "lineCount": 34
+        },
+        {
+          "name": "record_post_tool_use",
+          "params": [
+            "payload"
+          ],
+          "returnType": "dict[str, Any]",
+          "exported": true,
+          "lineCount": 23
+        },
+        {
+          "name": "main",
+          "params": [],
+          "returnType": "int",
+          "exported": true,
+          "lineCount": 20
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "hashlib",
+          "specifiers": [
+            "hashlib"
+          ]
+        },
+        {
+          "source": "json",
+          "specifiers": [
+            "json"
+          ]
+        },
+        {
+          "source": "os",
+          "specifiers": [
+            "os"
+          ]
+        },
+        {
+          "source": "re",
+          "specifiers": [
+            "re"
+          ]
+        },
+        {
+          "source": "sys",
+          "specifiers": [
+            "sys"
+          ]
+        },
+        {
+          "source": "datetime",
+          "specifiers": [
+            "datetime",
+            "timezone"
+          ]
+        },
+        {
+          "source": "pathlib",
+          "specifiers": [
+            "Path"
+          ]
+        },
+        {
+          "source": "typing",
+          "specifiers": [
+            "Any"
+          ]
+        }
+      ],
+      "exports": [
+        "_utc_now_iso",
+        "_norm_path",
+        "_resolve_workspace_root",
+        "_resolve_target_path",
+        "_load_dotenv_webhook",
+        "_redact_text",
+        "_read_json_dict",
+        "_load_authorized_reviewers",
+        "_sha256_file",
+        "_append_audit_event",
+        "_extract_mcp_fields",
+        "_workflow_state_requires_force_ask",
+        "_evaluate_file_tool",
+        "_check_workflow_invariants",
+        "_is_feature_type",
+        "_is_valid_numeric_id",
+        "_matches_project",
+        "_matches_target_version",
+        "_validate_item_versions",
+        "_validate_item_clear_and_sprint",
+        "_load_ledger_by_id",
+        "_validate_feature_assignee",
+        "_validate_create_type_and_description",
+        "_check_protected_ledger_entry",
+        "_validate_mutation_args",
+        "_evaluate_openproject_mcp",
+        "_extract_tool_call",
+        "_evaluate_shell_tool",
+        "_resolve_actor",
+        "_summarize_tool_action",
+        "evaluate_pre_tool_use",
+        "record_post_tool_use",
+        "main"
+      ],
+      "totalLines": 738,
+      "hasStructuralAnalysis": true
+    },
+    ".agents/skills/scrum-backlog/SKILL.md": {
+      "filePath": ".agents/skills/scrum-backlog/SKILL.md",
+      "contentHash": "bc3c8161059bdcdba1380ec2e876261166fae30c4f04d3bc473e392f4f1ca028",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 97,
+      "hasStructuralAnalysis": false
+    },
+    ".agents/skills/scrum-backlog/scripts/teams_notify.py": {
+      "filePath": ".agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "contentHash": "0a1b3635239bc6e9051f2ea2e12a50256ed5d359d12a6eaac660a9e8b1c1a7e4",
+      "functions": [
+        {
+          "name": "_resolve_workspace_root",
+          "params": [
+            "summary_path"
+          ],
+          "returnType": "Path",
+          "exported": true,
+          "lineCount": 9
+        },
+        {
+          "name": "_load_webhook_url",
+          "params": [
+            "workspace_root"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 19
+        },
+        {
+          "name": "_redact_secret",
+          "params": [
+            "message",
+            "webhook_url"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 29
+        },
+        {
+          "name": "_format_epics",
+          "params": [
+            "epics"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 13
+        },
+        {
+          "name": "_format_features",
+          "params": [
+            "features"
+          ],
+          "returnType": "list[str]",
+          "exported": true,
+          "lineCount": 16
+        },
+        {
+          "name": "_require_list",
+          "params": [
+            "summary",
+            "field"
+          ],
+          "returnType": "list[Any]",
+          "exported": true,
+          "lineCount": 8
+        },
+        {
+          "name": "build_card_payload",
+          "params": [
+            "mode",
+            "summary"
+          ],
+          "returnType": "dict[str, Any]",
+          "exported": true,
+          "lineCount": 135
+        },
+        {
+          "name": "_write_artifact",
+          "params": [
+            "artifact_path",
+            "status",
+            "mode",
+            "run_id",
+            "doc_version",
+            "card",
+            "error"
+          ],
+          "returnType": "None",
+          "exported": true,
+          "lineCount": 24
+        },
+        {
+          "name": "_validate_path_segment",
+          "params": [
+            "value",
+            "field"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 12
+        },
+        {
+          "name": "send_teams_notification",
+          "params": [
+            "mode",
+            "summary_path",
+            "dry_run",
+            "workspace_root",
+            "run_id",
+            "project",
+            "version"
+          ],
+          "returnType": "dict[str, Any]",
+          "exported": true,
+          "lineCount": 87
+        },
+        {
+          "name": "_build_parser",
+          "params": [],
+          "returnType": "argparse.ArgumentParser",
+          "exported": true,
+          "lineCount": 25
+        },
+        {
+          "name": "main",
+          "params": [
+            "argv"
+          ],
+          "returnType": "int",
+          "exported": true,
+          "lineCount": 30
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "argparse",
+          "specifiers": [
+            "argparse"
+          ]
+        },
+        {
+          "source": "http.client",
+          "specifiers": [
+            "http.client"
+          ]
+        },
+        {
+          "source": "json",
+          "specifiers": [
+            "json"
+          ]
+        },
+        {
+          "source": "os",
+          "specifiers": [
+            "os"
+          ]
+        },
+        {
+          "source": "re",
+          "specifiers": [
+            "re"
+          ]
+        },
+        {
+          "source": "sys",
+          "specifiers": [
+            "sys"
+          ]
+        },
+        {
+          "source": "urllib.error",
+          "specifiers": [
+            "urllib.error"
+          ]
+        },
+        {
+          "source": "urllib.parse",
+          "specifiers": [
+            "urllib.parse"
+          ]
+        },
+        {
+          "source": "urllib.request",
+          "specifiers": [
+            "urllib.request"
+          ]
+        },
+        {
+          "source": "pathlib",
+          "specifiers": [
+            "Path"
+          ]
+        },
+        {
+          "source": "typing",
+          "specifiers": [
+            "Any"
+          ]
+        }
+      ],
+      "exports": [
+        "_resolve_workspace_root",
+        "_load_webhook_url",
+        "_redact_secret",
+        "_format_epics",
+        "_format_features",
+        "_require_list",
+        "build_card_payload",
+        "_write_artifact",
+        "_validate_path_segment",
+        "send_teams_notification",
+        "_build_parser",
+        "main"
+      ],
+      "totalLines": 463,
+      "hasStructuralAnalysis": true
+    },
+    ".agents/skills/scrum-backlog/scripts/zoho_notify.py": {
+      "filePath": ".agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "contentHash": "24c010b2b166f0a76cd1a074be10519cc47d07e2d63c41671cfd4df4c078b464",
+      "functions": [
+        {
+          "name": "_resolve_workspace_root",
+          "params": [
+            "anchor"
+          ],
+          "returnType": "Path",
+          "exported": true,
+          "lineCount": 8
+        },
+        {
+          "name": "_load_dotenv",
+          "params": [
+            "workspace_root"
+          ],
+          "returnType": "dict[str, str]",
+          "exported": true,
+          "lineCount": 12
+        },
+        {
+          "name": "_get_setting",
+          "params": [
+            "workspace_root",
+            "key",
+            "default"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "_redact_secret",
+          "params": [
+            "message",
+            "secret"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "_append_mail_event",
+          "params": [
+            "workspace_root",
+            "record"
+          ],
+          "returnType": "None",
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "_validate_path_segment",
+          "params": [
+            "value",
+            "label"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "_format_body",
+          "params": [
+            "mode",
+            "run_id",
+            "project",
+            "version",
+            "summary"
+          ],
+          "returnType": "tuple[str, str]",
+          "exported": true,
+          "lineCount": 114
+        },
+        {
+          "name": "_deliver_smtp_message",
+          "params": [
+            "workspace_root",
+            "run_id",
+            "mode",
+            "version",
+            "recipients",
+            "subject",
+            "body",
+            "dry_run",
+            "artifact_path",
+            "in_reply_to",
+            "attachment_path"
+          ],
+          "returnType": "dict[str, Any]",
+          "exported": true,
+          "lineCount": 88
+        },
+        {
+          "name": "_find_thread_anchor",
+          "params": [
+            "artifact_dir",
+            "exclude_name"
+          ],
+          "returnType": "tuple[str, str]",
+          "exported": true,
+          "lineCount": 14
+        },
+        {
+          "name": "_load_authorized_emails",
+          "params": [
+            "workspace_root"
+          ],
+          "returnType": "dict[str, dict[str, Any]]",
+          "exported": true,
+          "lineCount": 25
+        },
+        {
+          "name": "send_zoho_notification",
+          "params": [
+            "mode",
+            "summary_path",
+            "dry_run",
+            "workspace_root",
+            "run_id",
+            "project",
+            "version"
+          ],
+          "returnType": "dict[str, Any]",
+          "exported": true,
+          "lineCount": 47
+        },
+        {
+          "name": "_parse_latest_reply",
+          "params": [
+            "reply_md_path"
+          ],
+          "returnType": "dict[str, str]",
+          "exported": true,
+          "lineCount": 15
+        },
+        {
+          "name": "send_zoho_reply",
+          "params": [
+            "workspace_root",
+            "run_id",
+            "reply_text",
+            "version",
+            "to",
+            "subject",
+            "in_reply_to",
+            "dry_run"
+          ],
+          "returnType": "dict[str, Any]",
+          "exported": true,
+          "lineCount": 45
+        },
+        {
+          "name": "_decode_header",
+          "params": [
+            "raw"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 11
+        },
+        {
+          "name": "_extract_plain_body",
+          "params": [
+            "msg"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 11
+        },
+        {
+          "name": "_strip_quoted_reply",
+          "params": [
+            "text"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 7
+        },
+        {
+          "name": "_detect_keyword",
+          "params": [
+            "text"
+          ],
+          "returnType": "str | None",
+          "exported": true,
+          "lineCount": 6
+        },
+        {
+          "name": "fetch_zoho_replies",
+          "params": [
+            "workspace_root",
+            "run_id",
+            "limit"
+          ],
+          "returnType": "dict[str, Any]",
+          "exported": true,
+          "lineCount": 112
+        },
+        {
+          "name": "_build_parser",
+          "params": [],
+          "returnType": "argparse.ArgumentParser",
+          "exported": true,
+          "lineCount": 15
+        },
+        {
+          "name": "main",
+          "params": [
+            "argv"
+          ],
+          "returnType": "int",
+          "exported": true,
+          "lineCount": 43
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "argparse",
+          "specifiers": [
+            "argparse"
+          ]
+        },
+        {
+          "source": "email",
+          "specifiers": [
+            "email"
+          ]
+        },
+        {
+          "source": "email.header",
+          "specifiers": [
+            "email.header"
+          ]
+        },
+        {
+          "source": "email.message",
+          "specifiers": [
+            "email.message"
+          ]
+        },
+        {
+          "source": "email.utils",
+          "specifiers": [
+            "email.utils"
+          ]
+        },
+        {
+          "source": "imaplib",
+          "specifiers": [
+            "imaplib"
+          ]
+        },
+        {
+          "source": "json",
+          "specifiers": [
+            "json"
+          ]
+        },
+        {
+          "source": "os",
+          "specifiers": [
+            "os"
+          ]
+        },
+        {
+          "source": "re",
+          "specifiers": [
+            "re"
+          ]
+        },
+        {
+          "source": "smtplib",
+          "specifiers": [
+            "smtplib"
+          ]
+        },
+        {
+          "source": "sys",
+          "specifiers": [
+            "sys"
+          ]
+        },
+        {
+          "source": "datetime",
+          "specifiers": [
+            "datetime",
+            "timezone"
+          ]
+        },
+        {
+          "source": "pathlib",
+          "specifiers": [
+            "Path"
+          ]
+        },
+        {
+          "source": "typing",
+          "specifiers": [
+            "Any"
+          ]
+        }
+      ],
+      "exports": [
+        "_resolve_workspace_root",
+        "_load_dotenv",
+        "_get_setting",
+        "_redact_secret",
+        "_append_mail_event",
+        "_validate_path_segment",
+        "_format_body",
+        "_deliver_smtp_message",
+        "_find_thread_anchor",
+        "_load_authorized_emails",
+        "send_zoho_notification",
+        "_parse_latest_reply",
+        "send_zoho_reply",
+        "_decode_header",
+        "_extract_plain_body",
+        "_strip_quoted_reply",
+        "_detect_keyword",
+        "fetch_zoho_replies",
+        "_build_parser",
+        "main"
+      ],
+      "totalLines": 670,
+      "hasStructuralAnalysis": true
+    },
+    "AGENTS.md": {
+      "filePath": "AGENTS.md",
+      "contentHash": "a00727bb106da198d28fad89a4c40d6145d85f6efbbac61667d613bc320cf81d",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 95,
+      "hasStructuralAnalysis": false
+    },
+    "AI-DLC/AI-Assisted-SDLC-Implementation-Plan.md": {
+      "filePath": "AI-DLC/AI-Assisted-SDLC-Implementation-Plan.md",
+      "contentHash": "46102500d34127aaa1e0893c1d0a1fa7780d738725db8fb63cfa8c08b62dae48",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 425,
+      "hasStructuralAnalysis": false
+    },
+    "AI-DLC/Agentic_SDLC_Implementation_Overview.md": {
+      "filePath": "AI-DLC/Agentic_SDLC_Implementation_Overview.md",
+      "contentHash": "cddac2c9bbee256569d6d33bc2302d8223fad2251c551c4c6cd5712679b837a6",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 41,
+      "hasStructuralAnalysis": false
+    },
+    "AI-DLC/scrum-agent-backlog.md": {
+      "filePath": "AI-DLC/scrum-agent-backlog.md",
+      "contentHash": "ec008de1ed6229cb68c3835fb21466de0b1851188f3dfd81b83ffbe15f53f1cf",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 560,
+      "hasStructuralAnalysis": false
+    },
+    "VGCares_TPA_Insurance_Workflow_v1.2.docx": {
+      "filePath": "VGCares_TPA_Insurance_Workflow_v1.2.docx",
+      "contentHash": "2718a50e068f84ce11b46c7b1d0532b4ffd0e9af30e280ed4ae44b4e17da5a39",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 11064,
+      "hasStructuralAnalysis": false
+    },
+    "VGCares_TPA_Insurance_Workflow_v1.2.md": {
+      "filePath": "VGCares_TPA_Insurance_Workflow_v1.2.md",
+      "contentHash": "4ba319c38c3bf4d2608b526bcaae00047b5fb93a64044e75d203516cb4532cb7",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 209,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/.env.example": {
+      "filePath": "scrum-harness/.env.example",
+      "contentHash": "35f2fc9a3319aababd38f93654f1a43741c9cce31cd4db0dace0eb795c160667",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 14,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/PLAN.md": {
+      "filePath": "scrum-harness/PLAN.md",
+      "contentHash": "d14723d350cbc8f24dc74ecc1c334c769d7831a6185edd548985b48d62ed521a",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 208,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/SPEC.md": {
+      "filePath": "scrum-harness/SPEC.md",
+      "contentHash": "7996aac60c378f287c678faaf043cbadc456b9c1572f40a2687abbbc45e4b1b4",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 267,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/agents/backlog-analyst.md": {
+      "filePath": "scrum-harness/agents/backlog-analyst.md",
+      "contentHash": "8a18472ee811e5d24151b7a400ac74e128a74bfb802dd29c9b4415d8b143c30d",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 109,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/agents/backlog-reviewer.md": {
+      "filePath": "scrum-harness/agents/backlog-reviewer.md",
+      "contentHash": "b5d371d469d3a0ada347d075f04e51d12cf73504847e27e5536c73d6ec8def30",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 95,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/agents/openproject-sync.md": {
+      "filePath": "scrum-harness/agents/openproject-sync.md",
+      "contentHash": "40290f7c40008c43993d8392f4d29b75c4461f365394e4ab9f7d337e2ccbed80",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 108,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/audit/mail-events.jsonl": {
+      "filePath": "scrum-harness/audit/mail-events.jsonl",
+      "contentHash": "c7bd7543400af3fb89a0d768f46c9cc6afdd929483b5af5771f8188eadc912a0",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 29,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/audit/sync-events.jsonl": {
+      "filePath": "scrum-harness/audit/sync-events.jsonl",
+      "contentHash": "ed287c5de29ad1aaf4bb5d955cf8fe9739942b672c306dbf915aa2d16439f585",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 6,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/audit/sync-reports/2026-12-01-agent-demo-poc.md": {
+      "filePath": "scrum-harness/audit/sync-reports/2026-12-01-agent-demo-poc.md",
+      "contentHash": "45a746636fb2cd64944ec07c61e8c2fd8857d817bb4f56961eca3bd98135ddbb",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 68,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/audit/sync-reports/2026-12-03-vg-cares-agent-demo-01.md": {
+      "filePath": "scrum-harness/audit/sync-reports/2026-12-03-vg-cares-agent-demo-01.md",
+      "contentHash": "394649e0fb606a3728e12bc13d5b0362917662386f493babafa0fef0a2008e93",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 71,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/audit/tool-events.jsonl": {
+      "filePath": "scrum-harness/audit/tool-events.jsonl",
+      "contentHash": "84ff2a91a656e882597bbf4f8784f3d13dd8ec10b8e34acd58e0ac5dd4bce70e",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 856,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/knowledge/openproject-schema.json": {
+      "filePath": "scrum-harness/knowledge/openproject-schema.json",
+      "contentHash": "c076a0d65ddbe47105f00eb4bed37e0c01a4e8f09e4862985499c79d2fe257be",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 204,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/knowledge/policies.md": {
+      "filePath": "scrum-harness/knowledge/policies.md",
+      "contentHash": "54a4425a2e4a518f008a23e0b1b4989c766e08187c4fcc360bd4929fa2fc1898",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 94,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/knowledge/projects/agent-demo.json": {
+      "filePath": "scrum-harness/knowledge/projects/agent-demo.json",
+      "contentHash": "8b17622a361c0e8076dbb9167962f864332ed1305792431758d3dcc99932244e",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 56,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/knowledge/projects/payment-device.json": {
+      "filePath": "scrum-harness/knowledge/projects/payment-device.json",
+      "contentHash": "bab4d316b97a8e14e4085f34a0247f22756c6a24e2058cd73650480fdcbba0c5",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 148,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/knowledge/projects/project-documentation.json": {
+      "filePath": "scrum-harness/knowledge/projects/project-documentation.json",
+      "contentHash": "adc0fa65bfde9c6a6e9bd507fcea355a6b64a41b865236291974a465fb495c14",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 141,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/knowledge/projects/training.json": {
+      "filePath": "scrum-harness/knowledge/projects/training.json",
+      "contentHash": "0f23afc9027139ad047f5e40457fdd7d48ee4b59ed4bad006d20b078df5cfdf1",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 212,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/knowledge/projects/vg-collabtocare.json": {
+      "filePath": "scrum-harness/knowledge/projects/vg-collabtocare.json",
+      "contentHash": "e740936c24cab20a375335cefc92f317e60b322136b84cb076fc90a7a780eab9",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 90,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/knowledge/projects/vg-devops.json": {
+      "filePath": "scrum-harness/knowledge/projects/vg-devops.json",
+      "contentHash": "0b365bbfdd364173f621d67a72c8b0e6f3f0a6ba057e14bbb73d9574099904de",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 43,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/knowledge/projects/vg-global-pricing-and-subsciption.json": {
+      "filePath": "scrum-harness/knowledge/projects/vg-global-pricing-and-subsciption.json",
+      "contentHash": "5833095d7403a2979cf77937176e4b6056c6424b36ff5c1b38405649efccfc5e",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 85,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/knowledge/projects/vg-pay-device-bug-tracking.json": {
+      "filePath": "scrum-harness/knowledge/projects/vg-pay-device-bug-tracking.json",
+      "contentHash": "e6253705101dffa2122cb00a155cc75ef79fbbf5669cb084d6570c397ae05c3c",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 79,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/knowledge/projects/vg-pay-mobile.json": {
+      "filePath": "scrum-harness/knowledge/projects/vg-pay-mobile.json",
+      "contentHash": "9ed634b079bad640e73c95d00a00f1a57e895ae160bfdafe009377db84afed69",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 85,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/knowledge/projects/vg-payment-device-soundbox-s2.json": {
+      "filePath": "scrum-harness/knowledge/projects/vg-payment-device-soundbox-s2.json",
+      "contentHash": "aadbd193d86477bb7a892798ea9c57d02b9d3ffb0089dc7f7a7057ac8b4b0a84",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 120,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/knowledge/projects/vgcares-global-mobile.json": {
+      "filePath": "scrum-harness/knowledge/projects/vgcares-global-mobile.json",
+      "contentHash": "8f08e3d0761eb3a1fd48f40595f1fbe2ed6e95fa91125d28c5fffeaf3ef60ee4",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 125,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/knowledge/projects/vgcares-global.json": {
+      "filePath": "scrum-harness/knowledge/projects/vgcares-global.json",
+      "contentHash": "0d371159e2455bfdde65d1307666744451caa8a3ffe32d41147fefedc5ba7bd9",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 182,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/knowledge/sources/VG_Cares_Global_Travel_Agent_Developer_BRD_Email_Link_2026-11-19.docx": {
+      "filePath": "scrum-harness/knowledge/sources/VG_Cares_Global_Travel_Agent_Developer_BRD_Email_Link_2026-11-19.docx",
+      "contentHash": "dac44a9330b1621abcfeaed02150767da9d7239b694234807564dc0c52e59aa3",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 557,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/knowledge/sources/VG_Cares_Global_Travel_Agent_Developer_BRD_Email_Link_2026-11-19.md": {
+      "filePath": "scrum-harness/knowledge/sources/VG_Cares_Global_Travel_Agent_Developer_BRD_Email_Link_2026-11-19.md",
+      "contentHash": "701043cd5895a462846511965b5a67388506d93cda5adb8dfa18788d90275ce8",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 2881,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/knowledge/sources/sample-insurance-agent-brd.md": {
+      "filePath": "scrum-harness/knowledge/sources/sample-insurance-agent-brd.md",
+      "contentHash": "52d5c882d7db25baeb36378398fd1f0c3b2d850afff961f733abf0cf1b35082e",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 197,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/memory/decisions.md": {
+      "filePath": "scrum-harness/memory/decisions.md",
+      "contentHash": "36be0dbf859b959f46985c2b2c280ec55dadb2cb7d3eb46db29d0b9191a681cd",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 42,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/memory/ledger.json": {
+      "filePath": "scrum-harness/memory/ledger.json",
+      "contentHash": "c465462e1a4527c427298fab634e1f4d615ca55345a4ec9dc2e5829c65be508e",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 2617,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/memory/workflow-state.json": {
+      "filePath": "scrum-harness/memory/workflow-state.json",
+      "contentHash": "c9e3383f4ac7a092c42fa5d778b89ae1bcc8d4d6bc1027e6c8831b53cdb2419e",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 46,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/observability/latest-run.md": {
+      "filePath": "scrum-harness/observability/latest-run.md",
+      "contentHash": "c64111fd06ea2797ddcd732564ff55d59d26b8365c1407b3e4a612506815886a",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 43,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/observability/refresh_latest_run.py": {
+      "filePath": "scrum-harness/observability/refresh_latest_run.py",
+      "contentHash": "0f5ad462261fcc01423c7ebe57edac34c57ef71198a8d9602ea2ec807a08d0de",
+      "functions": [
+        {
+          "name": "_read_json",
+          "params": [
+            "path"
+          ],
+          "returnType": "dict",
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "_read_jsonl",
+          "params": [
+            "path"
+          ],
+          "returnType": "list[dict]",
+          "exported": true,
+          "lineCount": 10
+        },
+        {
+          "name": "_escape_md_cell",
+          "params": [
+            "value"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "_format_sync_report_link",
+          "params": [
+            "run_id",
+            "report_path"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 10
+        },
+        {
+          "name": "generate_latest_run",
+          "params": [
+            "workspace_root"
+          ],
+          "returnType": "Path",
+          "exported": true,
+          "lineCount": 175
+        },
+        {
+          "name": "main",
+          "params": [],
+          "returnType": "int",
+          "exported": true,
+          "lineCount": 12
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "argparse",
+          "specifiers": [
+            "argparse"
+          ]
+        },
+        {
+          "source": "collections",
+          "specifiers": [
+            "Counter"
+          ]
+        },
+        {
+          "source": "json",
+          "specifiers": [
+            "json"
+          ]
+        },
+        {
+          "source": "pathlib",
+          "specifiers": [
+            "Path"
+          ]
+        }
+      ],
+      "exports": [
+        "_read_json",
+        "_read_jsonl",
+        "_escape_md_cell",
+        "_format_sync_report_link",
+        "generate_latest_run",
+        "main"
+      ],
+      "totalLines": 239,
+      "hasStructuralAnalysis": true
+    },
+    "scrum-harness/runs/2026-12-01-agent-demo-poc/Product-Backlog-V1.0.md": {
+      "filePath": "scrum-harness/runs/2026-12-01-agent-demo-poc/Product-Backlog-V1.0.md",
+      "contentHash": "bc1077c00aa4149716884fb28485277f9d85c212c06e11c60d64bbb932b6dc0f",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 534,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/runs/2026-12-01-agent-demo-poc/email-reply-sent-V1.0.json": {
+      "filePath": "scrum-harness/runs/2026-12-01-agent-demo-poc/email-reply-sent-V1.0.json",
+      "contentHash": "584c7f49d8b5be37ebd610348cd3d94aef5493355ab54212903b0dd15d5d498d",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 14,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/runs/2026-12-01-agent-demo-poc/email-reply.md": {
+      "filePath": "scrum-harness/runs/2026-12-01-agent-demo-poc/email-reply.md",
+      "contentHash": "e18ffb56c4851677c8e9cb0b08c3a31d766c29fa0694d9f2343290f97b7c24ab",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 124,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/runs/2026-12-01-agent-demo-poc/email-verification-V1.0.json": {
+      "filePath": "scrum-harness/runs/2026-12-01-agent-demo-poc/email-verification-V1.0.json",
+      "contentHash": "95b07bd3603f0d93a340efde65154071a1916e536113ff1e739f212462266ddf",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 14,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/runs/2026-12-01-agent-demo-poc/teams-reply.md": {
+      "filePath": "scrum-harness/runs/2026-12-01-agent-demo-poc/teams-reply.md",
+      "contentHash": "615250b4423fed1d328f25721f99dceafde07d227a44c8b50db87ff56c997969",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 13,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/runs/2026-12-01-agent-demo-poc/teams-verification-V1.0.json": {
+      "filePath": "scrum-harness/runs/2026-12-01-agent-demo-poc/teams-verification-V1.0.json",
+      "contentHash": "52bec887ce650320b2ae186a9325de915e8e9358d5b3eb955e2e052b78f852e1",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 105,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/runs/2026-12-01-agent-demo-poc/verification-summary.json": {
+      "filePath": "scrum-harness/runs/2026-12-01-agent-demo-poc/verification-summary.json",
+      "contentHash": "ff99cb130de1e9a7357304508433683207c716ba9dfaa501a1eba0cc911ad81c",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 33,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/Product-Backlog-V1.0.md": {
+      "filePath": "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/Product-Backlog-V1.0.md",
+      "contentHash": "b0f237656024a642b4e2bc6f46d9b47a946a01e404557b0047274bcf970c231e",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 5341,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-reply-sent-V1.0.json": {
+      "filePath": "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-reply-sent-V1.0.json",
+      "contentHash": "a38f6899ed36381cd19fa25bba76e377243abfbb6a8fe161d5823551ed6c864a",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 15,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-reply.md": {
+      "filePath": "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-reply.md",
+      "contentHash": "ffdc4e07ae7fa2fcdf070ddc0371257ef47a8e37ddfec8f3a6b9535ad1c3ca24",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 509,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-sync-V1.0.json": {
+      "filePath": "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-sync-V1.0.json",
+      "contentHash": "502cc0bf072363f9f5d8c49c14f51c1d69d7d93600e22ecbaefd78229da109a2",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 14,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-verification-V1.0.json": {
+      "filePath": "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-verification-V1.0.json",
+      "contentHash": "ac72372f7a07af37c336b279936a8413d15f7ed670e4bdbb54172045d50e012a",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 14,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/sync-summary.json": {
+      "filePath": "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/sync-summary.json",
+      "contentHash": "9c5ea952ca0351e2a51d4068c1e4c87aa66317a69cdf0ace8c29e602ba70fb26",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 68,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/teams-sync-V1.0.json": {
+      "filePath": "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/teams-sync-V1.0.json",
+      "contentHash": "0dbded70e02c8a2ed662383d3dec74b8ff5e7c9226809e2c4bb693372830af60",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 114,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/verification-summary.json": {
+      "filePath": "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/verification-summary.json",
+      "contentHash": "6812e77bcfb7a8c9b1dc9ee7911e792c711da7c8807e5fbf19ea9b7341290fda",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 60,
+      "hasStructuralAnalysis": false
+    },
+    "scrum-harness/tests/test_harness.py": {
+      "filePath": "scrum-harness/tests/test_harness.py",
+      "contentHash": "09acc206ba0e8adf4abae446916ddd796da1f0f7d68beb25ab0f17fb3e6219eb",
+      "functions": [
+        {
+          "name": "_sha256_text",
+          "params": [
+            "text"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 2
+        }
+      ],
+      "classes": [
+        {
+          "name": "ScrumGuardTests",
+          "methods": [
+            "setUp",
+            "tearDown",
+            "_verified_state",
+            "_write_state",
+            "_write_ledger",
+            "_pre_payload",
+            "_mcp_payload",
+            "_read_audit_events",
+            "test_windows_path_normalization_and_cwd_independence",
+            "test_run_command_guard",
+            "test_workflow_state_selective_force_ask",
+            "test_positive_verification_and_authorized_reviewer_required",
+            "test_openproject_read_and_preview_allowed",
+            "test_openproject_delete_and_out_of_scope_denied_always",
+            "test_openproject_write_denied_when_draft",
+            "test_version_mismatch_denied_t07",
+            "test_two_step_feature_ready_bulk_items_and_stage4_guards",
+            "test_disk_sha_drift_and_reviewer_conflict_deny",
+            "test_main_cli_subprocess_from_agents_dir",
+            "test_additional_existing_guard_branches",
+            "test_a1_a8_adversarial_bypasses_blocked",
+            "test_audit_actor_bulk_summary_and_extended_secret_redaction"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 1015
+        },
+        {
+          "name": "TeamsNotifyTests",
+          "methods": [
+            "setUp",
+            "tearDown",
+            "test_teams_dry_run_and_missing_url_returns_unsent_draft",
+            "test_teams_notify_redacts_webhook_on_error",
+            "test_invalid_story_count_raises_clear_error",
+            "test_teams_live_send_reads_dotenv_and_handles_http_errors",
+            "test_teams_security_and_input_validation",
+            "test_teams_sync_mode_contract_and_section_k"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 349
+        },
+        {
+          "name": "AgentsMappingTests",
+          "methods": [
+            "test_agents_md_maps_all_harness_files"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 57
+        },
+        {
+          "name": "OpenProjectSchemaSplitTests",
+          "methods": [
+            "test_schema_index_and_per_project_files"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 42
+        },
+        {
+          "name": "SyncAuditTrailTests",
+          "methods": [
+            "test_sync_events_jsonl_and_report_linkage"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 31
+        },
+        {
+          "name": "LatestRunGeneratorTests",
+          "methods": [
+            "test_generate_latest_run_from_jsonl_and_state"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 64
+        },
+        {
+          "name": "OrchestrationContractsTests",
+          "methods": [
+            "test_orchestration_md_files_reference_split_projects_and_audit_pipeline"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 26
+        },
+        {
+          "name": "KnowledgeMemoryContractsTests",
+          "methods": [
+            "test_policies_and_decisions_reflect_live_reviewers_split_schema_and_audit"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 19
+        },
+        {
+          "name": "ZohoNotifyTests",
+          "methods": [
+            "_load_zoho",
+            "_write_summary",
+            "test_zoho_dry_run_and_missing_creds_return_unsent_draft",
+            "test_zoho_live_send_and_secret_redaction_on_smtp_error",
+            "test_zoho_check_replies_parses_imap_and_wraps_untrusted_content",
+            "test_zoho_ignores_self_sent_and_quoted_reply_keywords",
+            "test_zoho_threaded_reply_uses_message_id_and_logs_event",
+            "test_zoho_section_g_and_k_templates_and_thread_matching",
+            "test_zoho_sender_email_auth_and_v11_blocker_same_thread"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 433
+        }
+      ],
+      "imports": [
+        {
+          "source": "contextlib",
+          "specifiers": [
+            "contextlib"
+          ]
+        },
+        {
+          "source": "hashlib",
+          "specifiers": [
+            "hashlib"
+          ]
+        },
+        {
+          "source": "http.client",
+          "specifiers": [
+            "http.client"
+          ]
+        },
+        {
+          "source": "importlib.util",
+          "specifiers": [
+            "importlib.util"
+          ]
+        },
+        {
+          "source": "io",
+          "specifiers": [
+            "io"
+          ]
+        },
+        {
+          "source": "json",
+          "specifiers": [
+            "json"
+          ]
+        },
+        {
+          "source": "os",
+          "specifiers": [
+            "os"
+          ]
+        },
+        {
+          "source": "subprocess",
+          "specifiers": [
+            "subprocess"
+          ]
+        },
+        {
+          "source": "sys",
+          "specifiers": [
+            "sys"
+          ]
+        },
+        {
+          "source": "tempfile",
+          "specifiers": [
+            "tempfile"
+          ]
+        },
+        {
+          "source": "unittest",
+          "specifiers": [
+            "unittest"
+          ]
+        },
+        {
+          "source": "urllib.error",
+          "specifiers": [
+            "urllib.error"
+          ]
+        },
+        {
+          "source": "pathlib",
+          "specifiers": [
+            "Path"
+          ]
+        },
+        {
+          "source": "unittest",
+          "specifiers": [
+            "mock"
+          ]
+        },
+        {
+          "source": "scrum_guard",
+          "specifiers": [
+            "scrum_guard"
+          ]
+        },
+        {
+          "source": "teams_notify",
+          "specifiers": [
+            "teams_notify"
+          ]
+        }
+      ],
+      "exports": [
+        "_sha256_text",
+        "ScrumGuardTests",
+        "TeamsNotifyTests",
+        "AgentsMappingTests",
+        "OpenProjectSchemaSplitTests",
+        "SyncAuditTrailTests",
+        "LatestRunGeneratorTests",
+        "OrchestrationContractsTests",
+        "KnowledgeMemoryContractsTests",
+        "ZohoNotifyTests"
+      ],
+      "totalLines": 2114,
+      "hasStructuralAnalysis": true
+    }
+  }
+}

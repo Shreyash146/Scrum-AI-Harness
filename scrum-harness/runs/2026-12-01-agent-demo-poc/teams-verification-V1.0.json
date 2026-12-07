@@ -1,0 +1,105 @@
+{
+  "status": "UNSENT_DRAFT",
+  "sent": false,
+  "mode": "verification",
+  "run_id": "2026-12-01-agent-demo-poc",
+  "doc_version": "V1.0",
+  "error": null,
+  "card": {
+    "type": "message",
+    "attachments": [
+      {
+        "contentType": "application/vnd.microsoft.card.adaptive",
+        "contentUrl": null,
+        "content": {
+          "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+          "type": "AdaptiveCard",
+          "version": "1.4",
+          "body": [
+            {
+              "type": "TextBlock",
+              "size": "Medium",
+              "weight": "Bolder",
+              "text": "Stage 4 Product Backlog Verification Request (V1.0)",
+              "wrap": true
+            },
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Mode",
+                  "value": "verification"
+                },
+                {
+                  "title": "Run ID",
+                  "value": "2026-12-01-agent-demo-poc"
+                },
+                {
+                  "title": "Project",
+                  "value": "Agent Demo"
+                },
+                {
+                  "title": "Document Version",
+                  "value": "V1.0"
+                },
+                {
+                  "title": "Draft Path",
+                  "value": "scrum-harness/runs/2026-12-01-agent-demo-poc/Product-Backlog-V1.0.md"
+                },
+                {
+                  "title": "Epics",
+                  "value": "EP-01: Insurance Agent"
+                },
+                {
+                  "title": "Total Stories",
+                  "value": "10"
+                },
+                {
+                  "title": "Pending Clarifications",
+                  "value": "11"
+                },
+                {
+                  "title": "Authorized Reviewers",
+                  "value": "Shreyash Jeughale (Scrum Master), Onkar Veer (BA)"
+                }
+              ]
+            },
+            {
+              "type": "TextBlock",
+              "weight": "Bolder",
+              "text": "Features & Stories Summary",
+              "wrap": true
+            },
+            {
+              "type": "TextBlock",
+              "text": "- FT-01: Insurance Company Onboarding (Team Lead: Onkar Veer, 5 stories)\n- FT-02: Insurance Company Profile Management (Team Lead: Onkar Veer, 5 stories)",
+              "wrap": true
+            },
+            {
+              "type": "TextBlock",
+              "weight": "Bolder",
+              "text": "Pending Clarification / Blockers (11)",
+              "wrap": true
+            },
+            {
+              "type": "TextBlock",
+              "text": "- PC-01 (FT-01, FT-02): Approved Prototype / Design Reference link and version not yet attached\n- PC-02 (FT-01): Company Name field max length\n- PC-03 (FT-01): Contact Phone field format validation rule\n- PC-04 (FT-02): Address field max length\n- PC-05 (FT-02): Exact user-facing error message for BR-02 deactivation block\n- PC-06 (FT-01, FT-02): Compliance & Data Privacy applicability/retention/verification (8.1)\n- PC-07 (FT-01, FT-02): Common platform encryption standard version reference (8.2)\n- PC-08 (FT-01, FT-02): Time Zone Handling applicability/policy/verification (8.3)\n- PC-09 (FT-01, FT-02): Single UI language assumption confirmation (8.4)\n- PC-10 (FT-01, FT-02): Detailed API request/response contracts & DB specs (8.8)\n- PC-11 (FT-01, FT-02): Approved performance & scalability targets (8.9)",
+              "wrap": true
+            },
+            {
+              "type": "TextBlock",
+              "weight": "Bolder",
+              "text": "Reply Keywords (Authorized Reviewers Only)",
+              "wrap": true
+            },
+            {
+              "type": "TextBlock",
+              "text": "`Verified – No Changes Required` | `Changes Required` | `Clarification Required`",
+              "wrap": true
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

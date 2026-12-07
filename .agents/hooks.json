@@ -1,0 +1,29 @@
+{
+  "scrum-stage4-guard": {
+    "PreToolUse": [
+      {
+        "matcher": "call_mcp_tool|write_file|edit_file|run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python ./hooks/scrum_guard.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "call_mcp_tool",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python ./hooks/scrum_guard.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
+

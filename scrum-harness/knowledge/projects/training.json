@@ -1,0 +1,211 @@
+{
+  "id": 1593,
+  "name": "Training",
+  "identifier": "training",
+  "active": true,
+  "versions": [],
+  "product_backlog_version_id": null,
+  "stage4_ready": false,
+  "memberships_total": 28,
+  "memberships": [
+    {
+      "principal_id": 83,
+      "principal_name": "Sakshi Khankar",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 82,
+      "principal_name": "Atharv Kulkarni",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 80,
+      "principal_name": "Harshada Lolage",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 66,
+      "principal_name": "Onkar Veer",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 68,
+      "principal_name": "Shreyash Jeughale",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 77,
+      "principal_name": "Vinaya Gaikwad",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 76,
+      "principal_name": "Amruta Sobale",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 71,
+      "principal_name": "Ankita Machale",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 60,
+      "principal_name": "Amardeep Masal",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 69,
+      "principal_name": "Rohan Deshmukh",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 65,
+      "principal_name": "Tushar Kaldate",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 58,
+      "principal_name": "Ruturaj Jarag",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 62,
+      "principal_name": "Ankush Patil",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 59,
+      "principal_name": "Sarthak Sagar",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 56,
+      "principal_name": "Raj Mavani",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 51,
+      "principal_name": "Vaishnav Gaikwad",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 50,
+      "principal_name": "Naman Agarwal",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 48,
+      "principal_name": "Abhishek Chinchkar",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 41,
+      "principal_name": "Aniket Zende",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 43,
+      "principal_name": "Gaurav Jadhav",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 45,
+      "principal_name": "Shweta Bhosale",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 33,
+      "principal_name": "Rajendra Gangarde",
+      "roles": [
+        "Project admin"
+      ]
+    },
+    {
+      "principal_id": 32,
+      "principal_name": "Rohit Mamidwar",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 11,
+      "principal_name": "Girish Shelake",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 21,
+      "principal_name": "Mrudula Chingale",
+      "roles": [
+        "Scrum Master",
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 31,
+      "principal_name": "Deepak Desai",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 28,
+      "principal_name": "Viraj Deshpande",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 22,
+      "principal_name": "Ravindra Kulkarni",
+      "roles": [
+        "Project admin"
+      ]
+    }
+  ],
+  "last_verified_at": "2026-12-02T11:00:00+05:30",
+  "verification_note": "Read-only cache only; Section I preflight must re-verify live OpenProject before any preview or write."
+}

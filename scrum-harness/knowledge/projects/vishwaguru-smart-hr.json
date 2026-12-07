@@ -1,0 +1,546 @@
+{
+  "id": 1604,
+  "name": "Vishwaguru Smart HRMS",
+  "identifier": "vishwaguru-smart-hr",
+  "active": true,
+  "versions": [
+    {
+      "id": 402,
+      "name": "Sprint 50",
+      "status": "locked"
+    },
+    {
+      "id": 396,
+      "name": "Sprint 49",
+      "status": "locked"
+    },
+    {
+      "id": 390,
+      "name": "Sprint 48",
+      "status": "locked"
+    },
+    {
+      "id": 388,
+      "name": "Sprint 47",
+      "status": "locked"
+    },
+    {
+      "id": 382,
+      "name": "Sprint 46",
+      "status": "locked"
+    },
+    {
+      "id": 377,
+      "name": "Sprint 45",
+      "status": "locked"
+    },
+    {
+      "id": 368,
+      "name": "Sprint 44",
+      "status": "locked"
+    },
+    {
+      "id": 362,
+      "name": "Sprint 43",
+      "status": "locked"
+    },
+    {
+      "id": 356,
+      "name": "Sprint 42",
+      "status": "locked"
+    },
+    {
+      "id": 350,
+      "name": "Sprint 41",
+      "status": "locked"
+    },
+    {
+      "id": 340,
+      "name": "Sprint 40",
+      "status": "locked"
+    },
+    {
+      "id": 330,
+      "name": "Sprint 39",
+      "status": "locked"
+    },
+    {
+      "id": 317,
+      "name": "Sprint 38",
+      "status": "locked"
+    },
+    {
+      "id": 277,
+      "name": "Sprint 37",
+      "status": "locked"
+    },
+    {
+      "id": 268,
+      "name": "Sprint 36",
+      "status": "locked"
+    },
+    {
+      "id": 261,
+      "name": "Sprint 35",
+      "status": "locked"
+    },
+    {
+      "id": 253,
+      "name": "Sprint 34",
+      "status": "locked"
+    },
+    {
+      "id": 246,
+      "name": "Sprint 33",
+      "status": "locked"
+    },
+    {
+      "id": 241,
+      "name": "Sprint 32",
+      "status": "locked"
+    },
+    {
+      "id": 229,
+      "name": "Sprint 31",
+      "status": "locked"
+    },
+    {
+      "id": 224,
+      "name": "Sprint 30",
+      "status": "locked"
+    },
+    {
+      "id": 221,
+      "name": "Sprint 29",
+      "status": "locked"
+    },
+    {
+      "id": 220,
+      "name": "Sprint 27 bugs",
+      "status": "closed"
+    },
+    {
+      "id": 217,
+      "name": "Sprint 28",
+      "status": "locked"
+    },
+    {
+      "id": 216,
+      "name": "Sprint 26 bugs",
+      "status": "closed"
+    },
+    {
+      "id": 215,
+      "name": "Sprint 27",
+      "status": "locked"
+    },
+    {
+      "id": 212,
+      "name": "Sprint 25 Bugs",
+      "status": "closed"
+    },
+    {
+      "id": 207,
+      "name": "Sprint 26",
+      "status": "locked"
+    },
+    {
+      "id": 206,
+      "name": "Sprint 24 Bugs",
+      "status": "closed"
+    },
+    {
+      "id": 202,
+      "name": "Sprint 25",
+      "status": "locked"
+    },
+    {
+      "id": 199,
+      "name": "Sprint 23 Bugs",
+      "status": "closed"
+    },
+    {
+      "id": 197,
+      "name": "Sprint 24",
+      "status": "locked"
+    },
+    {
+      "id": 191,
+      "name": "Sprint 22 Bugs",
+      "status": "locked"
+    },
+    {
+      "id": 185,
+      "name": "Sprint 23",
+      "status": "locked"
+    },
+    {
+      "id": 182,
+      "name": "Sprint 21 Bugs",
+      "status": "closed"
+    },
+    {
+      "id": 176,
+      "name": "Sprint 22",
+      "status": "locked"
+    },
+    {
+      "id": 174,
+      "name": "Sprint 20 Bugs",
+      "status": "closed"
+    },
+    {
+      "id": 169,
+      "name": "Sprint 21",
+      "status": "locked"
+    },
+    {
+      "id": 168,
+      "name": "Sprint 19 Bugs",
+      "status": "closed"
+    },
+    {
+      "id": 163,
+      "name": "Sprint 20",
+      "status": "locked"
+    },
+    {
+      "id": 160,
+      "name": "Sprint 18 bugs",
+      "status": "closed"
+    },
+    {
+      "id": 155,
+      "name": "Sprint 19",
+      "status": "locked"
+    },
+    {
+      "id": 152,
+      "name": "Sprint 17 bugs",
+      "status": "locked"
+    },
+    {
+      "id": 150,
+      "name": "Sprint 18",
+      "status": "locked"
+    },
+    {
+      "id": 146,
+      "name": "Sprint 16 Bugs",
+      "status": "locked"
+    },
+    {
+      "id": 141,
+      "name": "Sprint 17",
+      "status": "locked"
+    },
+    {
+      "id": 138,
+      "name": "Sprint 15 Bugs",
+      "status": "closed"
+    },
+    {
+      "id": 134,
+      "name": "Sprint 16",
+      "status": "locked"
+    },
+    {
+      "id": 131,
+      "name": "Sprint 14 Bugs",
+      "status": "locked"
+    },
+    {
+      "id": 126,
+      "name": "Sprint 15",
+      "status": "locked"
+    },
+    {
+      "id": 122,
+      "name": "Sprint 13 bugs",
+      "status": "closed"
+    },
+    {
+      "id": 121,
+      "name": "Sprint 14",
+      "status": "locked"
+    },
+    {
+      "id": 119,
+      "name": "Sprint 12 Bugs",
+      "status": "closed"
+    },
+    {
+      "id": 114,
+      "name": "Sprint 13",
+      "status": "locked"
+    },
+    {
+      "id": 111,
+      "name": "Sprint 11 Bugs",
+      "status": "closed"
+    },
+    {
+      "id": 109,
+      "name": "Sprint 12",
+      "status": "locked"
+    },
+    {
+      "id": 106,
+      "name": "Sprint10 Bugs",
+      "status": "locked"
+    },
+    {
+      "id": 104,
+      "name": "Sprint11",
+      "status": "locked"
+    },
+    {
+      "id": 100,
+      "name": "Sprint9 Bugs",
+      "status": "locked"
+    },
+    {
+      "id": 99,
+      "name": "Sprint10",
+      "status": "locked"
+    },
+    {
+      "id": 94,
+      "name": "Sprint9",
+      "status": "locked"
+    },
+    {
+      "id": 92,
+      "name": "Sprint8 Bugs",
+      "status": "locked"
+    },
+    {
+      "id": 91,
+      "name": "Sprint 7 Bugs",
+      "status": "locked"
+    },
+    {
+      "id": 90,
+      "name": "Sprint8",
+      "status": "locked"
+    },
+    {
+      "id": 88,
+      "name": "Sprint 6 Bugs",
+      "status": "locked"
+    },
+    {
+      "id": 87,
+      "name": "Sprint 7",
+      "status": "locked"
+    },
+    {
+      "id": 84,
+      "name": "Sprint5 Bugs",
+      "status": "locked"
+    },
+    {
+      "id": 83,
+      "name": "Sprint6",
+      "status": "locked"
+    },
+    {
+      "id": 81,
+      "name": "Sprint4 Bugs",
+      "status": "locked"
+    },
+    {
+      "id": 79,
+      "name": "Sprint5",
+      "status": "locked"
+    },
+    {
+      "id": 77,
+      "name": "Sprint4",
+      "status": "locked"
+    },
+    {
+      "id": 74,
+      "name": "Sprint3",
+      "status": "locked"
+    },
+    {
+      "id": 71,
+      "name": "Sprint2",
+      "status": "locked"
+    },
+    {
+      "id": 70,
+      "name": "Product Backlog",
+      "status": "open"
+    },
+    {
+      "id": 67,
+      "name": "Sprint1",
+      "status": "locked"
+    }
+  ],
+  "product_backlog_version_id": 70,
+  "stage4_ready": false,
+  "memberships_total": 22,
+  "memberships": [
+    {
+      "principal_id": 62,
+      "principal_name": "Ankush Patil",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 77,
+      "principal_name": "Vinaya Gaikwad",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 71,
+      "principal_name": "Ankita Machale",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 41,
+      "principal_name": "Aniket Zende",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 70,
+      "principal_name": "Omkar Machale",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 69,
+      "principal_name": "Rohan Deshmukh",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 66,
+      "principal_name": "Onkar Veer",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 68,
+      "principal_name": "Shreyash Jeughale",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 32,
+      "principal_name": "Rohit Mamidwar",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 45,
+      "principal_name": "Shweta Bhosale",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 50,
+      "principal_name": "Naman Agarwal",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 59,
+      "principal_name": "Sarthak Sagar",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 60,
+      "principal_name": "Amardeep Masal",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 58,
+      "principal_name": "Ruturaj Jarag",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 43,
+      "principal_name": "Gaurav Jadhav",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 65,
+      "principal_name": "Tushar Kaldate",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 51,
+      "principal_name": "Vaishnav Gaikwad",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 11,
+      "principal_name": "Girish Shelake",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 28,
+      "principal_name": "Viraj Deshpande",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 48,
+      "principal_name": "Abhishek Chinchkar",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 31,
+      "principal_name": "Deepak Desai",
+      "roles": [
+        "Member",
+        "Scrum Master"
+      ]
+    },
+    {
+      "principal_id": 21,
+      "principal_name": "Mrudula Chingale",
+      "roles": [
+        "Member",
+        "Scrum Master"
+      ]
+    }
+  ],
+  "last_verified_at": "2026-12-04T14:11:35+05:30",
+  "verification_note": "Read-only cache only; Section I preflight must re-verify live OpenProject before any preview or write."
+}

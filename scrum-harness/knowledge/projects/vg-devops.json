@@ -1,0 +1,42 @@
+{
+  "id": 1617,
+  "name": "VG DevOps",
+  "identifier": "vg-devops",
+  "active": true,
+  "versions": [],
+  "product_backlog_version_id": null,
+  "stage4_ready": false,
+  "memberships_total": 4,
+  "memberships": [
+    {
+      "principal_id": 31,
+      "principal_name": "Deepak Desai",
+      "roles": [
+        "Team Leads"
+      ]
+    },
+    {
+      "principal_id": 68,
+      "principal_name": "Shreyash Jeughale",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 66,
+      "principal_name": "Onkar Veer",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 21,
+      "principal_name": "Mrudula Chingale",
+      "roles": [
+        "Scrum Master"
+      ]
+    }
+  ],
+  "last_verified_at": "2026-12-02T11:00:00+05:30",
+  "verification_note": "Read-only cache only; Section I preflight must re-verify live OpenProject before any preview or write."
+}

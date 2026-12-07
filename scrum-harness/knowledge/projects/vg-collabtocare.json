@@ -1,0 +1,89 @@
+{
+  "id": 1623,
+  "name": "VG CollabToCare",
+  "identifier": "vg-collabtocare",
+  "active": true,
+  "versions": [
+    {
+      "id": 343,
+      "name": "Product Backlog",
+      "status": "open"
+    },
+    {
+      "id": 393,
+      "name": "Sprint 7",
+      "status": "open"
+    }
+  ],
+  "product_backlog_version_id": 343,
+  "stage4_ready": true,
+  "memberships_total": 9,
+  "memberships": [
+    {
+      "principal_id": 32,
+      "principal_name": "Rohit Mamidwar",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 41,
+      "principal_name": "Aniket Zende",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 66,
+      "principal_name": "Onkar Veer",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 68,
+      "principal_name": "Shreyash Jeughale",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 70,
+      "principal_name": "Omkar Machale",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 65,
+      "principal_name": "Tushar Kaldate",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 62,
+      "principal_name": "Ankush Patil",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 31,
+      "principal_name": "Deepak Desai",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 21,
+      "principal_name": "Mrudula Chingale",
+      "roles": [
+        "Scrum Master",
+        "Project admin"
+      ]
+    }
+  ],
+  "last_verified_at": "2026-12-02T11:00:00+05:30",
+  "verification_note": "Read-only cache only; Section I preflight must re-verify live OpenProject before any preview or write."
+}

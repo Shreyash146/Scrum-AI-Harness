@@ -1,0 +1,14 @@
+{
+  "status": "SENT",
+  "mode": "sprint-kickoff",
+  "run_id": "2026-12-04-agent-demo-sprint-1",
+  "doc_version": "V1.0",
+  "message_id": "<179636145451.504.11404629174896152902@techvgi.com>",
+  "to": [
+    "onkarv@techvgi.com"
+  ],
+  "subject": "Re: Action Required: Sprint Planning Proposal – Agent Demo | Sprint 1 (V1.0)",
+  "body": "Dear Team,\n\nSprint 1 is now active in OpenProject for Agent Demo.\nSprint Goal: Deliver VG Cares Global Travel Agent Module (EP-01..EP-07) in Sprint 1\nCommitted Features: 26 | Committed Stories: 130\nOpenProject Sprint: https://www.project.techvgi.com/projects/agent-demo/work_packages\n\nRegards,\nScrum Agent\nAgentic SDLC – Agent Demo\n",
+  "error": null,
+  "in_reply_to": "<179635918455.9776.10933746439951332609@techvgi.com>"
+}

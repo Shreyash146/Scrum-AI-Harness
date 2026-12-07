@@ -1,0 +1,26 @@
+{
+  "sprint_run_id": "2026-12-03-vgcares-global-sprint-34",
+  "project": "VGCares Global",
+  "sprint": "Sprint 34",
+  "date": "2026-12-03",
+  "openproject_url": "https://www.project.techvgi.com/projects/vgcares-global",
+  "daily_report_path": "scrum-harness/runs/2026-12-03-vgcares-global-sprint-34/daily-2026-12-03.md",
+  "status_counts": {
+    "New": 23,
+    "In progress": 22,
+    "Ready": 0,
+    "Developed": 43,
+    "Testing": 8,
+    "On hold": 2,
+    "Closed": 5
+  },
+  "blockers": [
+    "On hold Bug #41975 (Ankita Machale): Basic Information – Duplicate GET API calls triggered when the screen is initially loaded",
+    "On hold Bug #41974 (Ankita Machale): Hospital Onboarding – Duplicate GET and unnecessary POST API calls triggered on initial screen load",
+    "Carryover risk: 31 / 103 non-Closed items have due_date < 2026-12-03",
+    "QA bottleneck: 43 Bugs in Developed and 8 Bugs in Testing vs. 5 Closed items total",
+    "High-priority New RBAC/security bugs: #43844 and #43843",
+    "Unassigned open items: 20 work packages"
+  ]
+}
+

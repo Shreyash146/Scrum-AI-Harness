@@ -1,0 +1,28 @@
+{
+  "id": 1596,
+  "name": "Vishwaguru HR Work",
+  "identifier": "vishwaguru-hr-work",
+  "active": true,
+  "versions": [],
+  "product_backlog_version_id": null,
+  "stage4_ready": false,
+  "memberships_total": 2,
+  "memberships": [
+    {
+      "principal_id": 33,
+      "principal_name": "Rajendra Gangarde",
+      "roles": [
+        "Project admin"
+      ]
+    },
+    {
+      "principal_id": 22,
+      "principal_name": "Ravindra Kulkarni",
+      "roles": [
+        "Project admin"
+      ]
+    }
+  ],
+  "last_verified_at": "2026-12-04T14:11:35+05:30",
+  "verification_note": "Read-only cache only; Section I preflight must re-verify live OpenProject before any preview or write."
+}

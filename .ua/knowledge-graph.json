@@ -1,0 +1,3121 @@
+{
+  "version": "1.0.0",
+  "project": {
+    "name": "Stage 4 Scrum & Backlog AI Harness",
+    "languages": [
+      "json",
+      "python",
+      "markdown",
+      "docx",
+      "config",
+      "jsonl"
+    ],
+    "frameworks": [
+      "OpenProject MCP",
+      "Antigravity Hooks",
+      "Zoho Mail",
+      "Microsoft Teams"
+    ],
+    "description": "Stage 4 Agentic SDLC Scrum & Backlog AI Harness with deterministic hook guardrails, multi-agent drafting/auditing, Zoho Mail & Teams HITL verification, and idempotent OpenProject synchronization.",
+    "analyzedAt": "2026-12-04T03:06:39.709Z",
+    "gitCommitHash": ""
+  },
+  "nodes": [
+    {
+      "id": "document:AI-DLC/AI-Assisted-SDLC-Implementation-Plan.md",
+      "type": "document",
+      "name": "AI-Assisted-SDLC-Implementation-Plan.md",
+      "filePath": "AI-DLC/AI-Assisted-SDLC-Implementation-Plan.md",
+      "summary": "Comprehensive six-stage AI-assisted SDLC implementation plan defining the seven specialized agents, system integrations, QMS automation, and human checkpoints from Business Discovery through Automated Verification & Validation.",
+      "tags": [
+        "documentation",
+        "sdlc",
+        "architecture",
+        "agent-workflow"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:AI-DLC/Agentic_SDLC_Implementation_Overview.md",
+      "type": "document",
+      "name": "Agentic_SDLC_Implementation_Overview.md",
+      "filePath": "AI-DLC/Agentic_SDLC_Implementation_Overview.md",
+      "summary": "Executive overview summarizing the six-stage agentic SDLC lifecycle, seven specialized agent definitions, integration landscape, and practical stage-by-stage execution.",
+      "tags": [
+        "documentation",
+        "overview",
+        "sdlc",
+        "agent-workflow"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:AI-DLC/scrum-agent-backlog.md",
+      "type": "document",
+      "name": "scrum-agent-backlog.md",
+      "filePath": "AI-DLC/scrum-agent-backlog.md",
+      "summary": "Authoritative Stage 4 Product Backlog automation specification (Sections A-O) governing zero-invention rules, Epic/Feature/5-Story hierarchy, mandatory Feature template (8.1-8.10 and DoD), Zoho Mail HITL verification, and idempotent OpenProject synchronization.",
+      "tags": [
+        "documentation",
+        "specification",
+        "stage-4",
+        "scrum-backlog"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:scrum-harness/.env.example",
+      "type": "config",
+      "name": ".env.example",
+      "filePath": "scrum-harness/.env.example",
+      "summary": "Environment configuration template defining placeholder variables for the Microsoft Teams webhook URL and Zoho Mail SMTP/IMAP credentials.",
+      "tags": [
+        "configuration",
+        "environment",
+        "notifications",
+        "security"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:scrum-harness/PLAN.md",
+      "type": "document",
+      "name": "PLAN.md",
+      "filePath": "scrum-harness/PLAN.md",
+      "summary": "Approved 5-task implementation plan for the Stage 4 Scrum & Backlog AI Harness covering knowledge seeding, hook guardrails, Teams adapter, subagent orchestration, and POC verification.",
+      "tags": [
+        "documentation",
+        "implementation-plan",
+        "architecture",
+        "verification"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:scrum-harness/SPEC.md",
+      "type": "document",
+      "name": "SPEC.md",
+      "filePath": "scrum-harness/SPEC.md",
+      "summary": "Formal V1 POC specification defining the Stage 4 Scrum & Backlog AI Harness capability boundaries, OpenProject MCP constraints, state/ledger schemas, hook/subagent/Teams contracts, and acceptance criteria.",
+      "tags": [
+        "documentation",
+        "specification",
+        "contracts",
+        "architecture"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:scrum-harness/agents/backlog-analyst.md",
+      "type": "document",
+      "name": "backlog-analyst.md",
+      "filePath": "scrum-harness/agents/backlog-analyst.md",
+      "summary": "Subagent specification for backlog-analyst defining its IO contract, read-only OpenProject discovery, strict write scope, and Stage 4 Product-Backlog-V1.x.md drafting rules.",
+      "tags": [
+        "documentation",
+        "subagent-spec",
+        "backlog-drafting",
+        "stage-4"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:scrum-harness/agents/backlog-reviewer.md",
+      "type": "document",
+      "name": "backlog-reviewer.md",
+      "filePath": "scrum-harness/agents/backlog-reviewer.md",
+      "summary": "Subagent specification for backlog-reviewer defining a pure read-only audit checklist and PASS/BLOCKED verdict schema against Stage 4 Section F and Rule A.1 zero-invention rules.",
+      "tags": [
+        "documentation",
+        "subagent-spec",
+        "quality-audit",
+        "stage-4"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:scrum-harness/agents/openproject-sync.md",
+      "type": "document",
+      "name": "openproject-sync.md",
+      "filePath": "scrum-harness/agents/openproject-sync.md",
+      "summary": "Subagent specification for openproject-sync covering Section I preflight, live OpenProject hydration and diffing, level-batched confirm=true two-step sync, audit reporting, and Teams notifications.",
+      "tags": [
+        "documentation",
+        "subagent-spec",
+        "openproject-sync",
+        "stage-4"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:scrum-harness/knowledge/projects/agent-demo.json",
+      "type": "config",
+      "name": "agent-demo.json",
+      "filePath": "scrum-harness/knowledge/projects/agent-demo.json",
+      "summary": "Read-only OpenProject metadata cache for Agent Demo (id 1631), recording Stage 4 readiness, Product Backlog version 407, and 5 project memberships.",
+      "tags": [
+        "configuration",
+        "openproject-cache",
+        "project-metadata",
+        "stage4-ready"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:scrum-harness/knowledge/projects/payment-device.json",
+      "type": "config",
+      "name": "payment-device.json",
+      "filePath": "scrum-harness/knowledge/projects/payment-device.json",
+      "summary": "Read-only OpenProject metadata cache for VG Payment Device (id 1611), recording Stage 4 readiness, Product Backlog version 226, and 18 project memberships.",
+      "tags": [
+        "configuration",
+        "openproject-cache",
+        "project-metadata",
+        "stage4-ready"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:scrum-harness/knowledge/projects/project-documentation.json",
+      "type": "config",
+      "name": "project-documentation.json",
+      "filePath": "scrum-harness/knowledge/projects/project-documentation.json",
+      "summary": "Read-only OpenProject metadata cache for Project Documentation (id 1616), recording 17 memberships, Sprint 1 version, and Stage 4 non-readiness due to missing Product Backlog version.",
+      "tags": [
+        "configuration",
+        "openproject-cache",
+        "project-metadata",
+        "stage4-not-ready"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:scrum-harness/knowledge/projects/training.json",
+      "type": "config",
+      "name": "training.json",
+      "filePath": "scrum-harness/knowledge/projects/training.json",
+      "summary": "Read-only OpenProject metadata cache for Training (id 1593), recording 28 memberships, empty versions list, and Stage 4 non-readiness.",
+      "tags": [
+        "configuration",
+        "openproject-cache",
+        "project-metadata",
+        "stage4-not-ready"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:scrum-harness/knowledge/projects/vg-collabtocare.json",
+      "type": "config",
+      "name": "vg-collabtocare.json",
+      "filePath": "scrum-harness/knowledge/projects/vg-collabtocare.json",
+      "summary": "Read-only OpenProject metadata cache for VG CollabToCare (id 1623), recording Stage 4 readiness, Product Backlog version 343, Sprint 7, and 9 memberships.",
+      "tags": [
+        "configuration",
+        "openproject-cache",
+        "project-metadata",
+        "stage4-ready"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:scrum-harness/knowledge/projects/vg-devops.json",
+      "type": "config",
+      "name": "vg-devops.json",
+      "filePath": "scrum-harness/knowledge/projects/vg-devops.json",
+      "summary": "Read-only OpenProject metadata cache for VG DevOps (id 1617), recording 4 memberships, no open versions, and Stage 4 non-readiness.",
+      "tags": [
+        "configuration",
+        "openproject-cache",
+        "project-metadata",
+        "stage4-not-ready"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:scrum-harness/knowledge/projects/vg-global-pricing-and-subsciption.json",
+      "type": "config",
+      "name": "vg-global-pricing-and-subsciption.json",
+      "filePath": "scrum-harness/knowledge/projects/vg-global-pricing-and-subsciption.json",
+      "summary": "Read-only OpenProject metadata cache for VG Global Pricing and Subsciption (id 1630), recording 9 memberships, Sprint 0 version, and Stage 4 non-readiness.",
+      "tags": [
+        "configuration",
+        "openproject-cache",
+        "project-metadata",
+        "stage4-not-ready"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:scrum-harness/knowledge/projects/vg-pay-device-bug-tracking.json",
+      "type": "config",
+      "name": "vg-pay-device-bug-tracking.json",
+      "filePath": "scrum-harness/knowledge/projects/vg-pay-device-bug-tracking.json",
+      "summary": "Read-only OpenProject metadata cache for VG Pay Device Bug Tracking (id 1620), recording 9 memberships, empty versions list, and Stage 4 non-readiness.",
+      "tags": [
+        "configuration",
+        "openproject-cache",
+        "project-metadata",
+        "stage4-not-ready"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:scrum-harness/knowledge/projects/vg-pay-mobile.json",
+      "type": "config",
+      "name": "vg-pay-mobile.json",
+      "filePath": "scrum-harness/knowledge/projects/vg-pay-mobile.json",
+      "summary": "Read-only OpenProject metadata cache for VG Pay Mobile (id 1614), recording Stage 4 readiness, Product Backlog version 251, and 9 project memberships.",
+      "tags": [
+        "configuration",
+        "openproject-cache",
+        "project-metadata",
+        "stage4-ready"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:scrum-harness/knowledge/projects/vg-payment-device-soundbox-s2.json",
+      "type": "config",
+      "name": "vg-payment-device-soundbox-s2.json",
+      "filePath": "scrum-harness/knowledge/projects/vg-payment-device-soundbox-s2.json",
+      "summary": "Read-only OpenProject metadata cache for VG Payment Device - Soundbox S2 (id 1626), recording 15 memberships, empty versions list, and Stage 4 non-readiness.",
+      "tags": [
+        "configuration",
+        "openproject-cache",
+        "project-metadata",
+        "stage4-not-ready"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:scrum-harness/knowledge/projects/vgcares-global-mobile.json",
+      "type": "config",
+      "name": "vgcares-global-mobile.json",
+      "filePath": "scrum-harness/knowledge/projects/vgcares-global-mobile.json",
+      "summary": "Read-only OpenProject metadata cache for VGCares Global Mobile (id 1615), recording Stage 4 readiness, Product Backlog version 237, Sprint 32, and 14 memberships.",
+      "tags": [
+        "configuration",
+        "openproject-cache",
+        "project-metadata",
+        "stage4-ready"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:scrum-harness/knowledge/projects/vgcares-global.json",
+      "type": "config",
+      "name": "vgcares-global.json",
+      "filePath": "scrum-harness/knowledge/projects/vgcares-global.json",
+      "summary": "Read-only OpenProject metadata cache for VGCares Global (id 1612), recording Stage 4 readiness, Product Backlog version 225, Sprint 33, and 22 memberships.",
+      "tags": [
+        "configuration",
+        "openproject-cache",
+        "project-metadata",
+        "stage4-ready"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:scrum-harness/memory/decisions.md",
+      "type": "document",
+      "name": "decisions.md",
+      "filePath": "scrum-harness/memory/decisions.md",
+      "summary": "Documents seven settled architectural and operational decisions for the Stage 4 Scrum harness, covering the V1 POC Teams and local runs override, live OpenProject schema quirks, the ledger.json index-cache rule, deterministic HITL gating, Feature template boundaries, 12-project schema splitting, and dual audit trails.",
+      "tags": [
+        "documentation",
+        "architecture",
+        "decisions",
+        "governance"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:scrum-harness/memory/ledger.json",
+      "type": "config",
+      "name": "ledger.json",
+      "filePath": "scrum-harness/memory/ledger.json",
+      "summary": "Active-run OpenProject synchronization index cache for project agent-demo (ID 1631) mapping doc_ref keys to openproject_id, parent_openproject_id, last_known_status, target_versions, and last_synced_doc_version.",
+      "tags": [
+        "configuration",
+        "state-cache",
+        "openproject",
+        "synchronization"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:scrum-harness/memory/workflow-state.json",
+      "type": "config",
+      "name": "workflow-state.json",
+      "filePath": "scrum-harness/memory/workflow-state.json",
+      "summary": "Stage 4 readiness state machine for the active run tracking allowed workflow states, target OpenProject project metadata, active backlog document path and SHA-256 hash, HITL verification status, and Section I preflight status.",
+      "tags": [
+        "configuration",
+        "state-machine",
+        "verification",
+        "workflow"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:scrum-harness/runs/2026-12-01-agent-demo-poc/Product-Backlog-V1.0.md",
+      "type": "document",
+      "name": "Product-Backlog-V1.0.md",
+      "filePath": "scrum-harness/runs/2026-12-01-agent-demo-poc/Product-Backlog-V1.0.md",
+      "summary": "Stage 4 Product Backlog V1.0 draft for the Agent Demo POC covering Epic EP-01 (Insurance Agent), Features FT-01 and FT-02 with 10 technical standard sections and Definition of Done, 10 execution stories, and an appendix tracking pending clarifications.",
+      "tags": [
+        "documentation",
+        "product-backlog",
+        "stage-4-run",
+        "agent-demo"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:scrum-harness/runs/2026-12-01-agent-demo-poc/email-reply-sent-V1.0.json",
+      "type": "config",
+      "name": "email-reply-sent-V1.0.json",
+      "filePath": "scrum-harness/runs/2026-12-01-agent-demo-poc/email-reply-sent-V1.0.json",
+      "summary": "Outbound Zoho Mail reply record sent to reviewer Onkar Veer clarifying that Section 8.9 performance SLA targets remain Pending Clarification under Zero Invention Rule A.1.",
+      "tags": [
+        "configuration",
+        "email-reply",
+        "hitl-verification",
+        "stage-4-run"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:scrum-harness/runs/2026-12-01-agent-demo-poc/email-reply.md",
+      "type": "document",
+      "name": "email-reply.md",
+      "filePath": "scrum-harness/runs/2026-12-01-agent-demo-poc/email-reply.md",
+      "summary": "Captured inbound Zoho Mail reviewer replies for run 2026-12-01-agent-demo-poc wrapped in untrusted user-content delimiters with parsed verification keywords.",
+      "tags": [
+        "documentation",
+        "email-reply",
+        "hitl-verification",
+        "stage-4-run"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:scrum-harness/runs/2026-12-01-agent-demo-poc/email-verification-V1.0.json",
+      "type": "config",
+      "name": "email-verification-V1.0.json",
+      "filePath": "scrum-harness/runs/2026-12-01-agent-demo-poc/email-verification-V1.0.json",
+      "summary": "Outbound Zoho Mail verification request payload sent to authorized reviewers Onkar Veer and Shreyash Jeughale for Product Backlog V1.0 approval.",
+      "tags": [
+        "configuration",
+        "email-verification",
+        "hitl-verification",
+        "stage-4-run"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:scrum-harness/runs/2026-12-01-agent-demo-poc/teams-reply.md",
+      "type": "document",
+      "name": "teams-reply.md",
+      "filePath": "scrum-harness/runs/2026-12-01-agent-demo-poc/teams-reply.md",
+      "summary": "POC simulation capture of reviewer Onkar Veer's Microsoft Teams verification reply approving Product Backlog V1.0 with 'Verified – No Changes Required'.",
+      "tags": [
+        "documentation",
+        "teams-reply",
+        "hitl-verification",
+        "stage-4-run"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:scrum-harness/runs/2026-12-01-agent-demo-poc/teams-verification-V1.0.json",
+      "type": "config",
+      "name": "teams-verification-V1.0.json",
+      "filePath": "scrum-harness/runs/2026-12-01-agent-demo-poc/teams-verification-V1.0.json",
+      "summary": "Adaptive Card JSON payload generated in UNSENT_DRAFT mode for Microsoft Teams verification of Agent Demo V1.0 backlog items.",
+      "tags": [
+        "configuration",
+        "teams-card",
+        "hitl-verification",
+        "stage-4-run"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:scrum-harness/runs/2026-12-01-agent-demo-poc/verification-summary.json",
+      "type": "config",
+      "name": "verification-summary.json",
+      "filePath": "scrum-harness/runs/2026-12-01-agent-demo-poc/verification-summary.json",
+      "summary": "Structured verification summary for run 2026-12-01-agent-demo-poc indexing 1 epic, 2 features, 10 stories, 11 pending clarifications (PC-01 to PC-11), and authorized reviewers.",
+      "tags": [
+        "configuration",
+        "verification-summary",
+        "hitl-verification",
+        "stage-4-run"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/Product-Backlog-V1.0.md",
+      "type": "document",
+      "name": "Product-Backlog-V1.0.md",
+      "filePath": "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/Product-Backlog-V1.0.md",
+      "summary": "Consolidated Stage 4 Product Backlog V1.0 for Agent Demo derived from the VG Cares Travel Agent BRD, detailing 7 Epics, 26 Features (each with Sections 1-8.10 and 11), 130 execution stories, and pending clarifications.",
+      "tags": [
+        "documentation",
+        "product-backlog",
+        "stage-4",
+        "agent-demo"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-reply-sent-V1.0.json",
+      "type": "config",
+      "name": "email-reply-sent-V1.0.json",
+      "filePath": "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-reply-sent-V1.0.json",
+      "summary": "Outbound Zoho Mail reply artifact recording the AI-generated clarification response sent to Onkar Veer regarding Epic EP-07 and pending clarifications in Product-Backlog-V1.0.md.",
+      "tags": [
+        "configuration",
+        "email-artifact",
+        "verification",
+        "zoho-mail"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-reply.md",
+      "type": "document",
+      "name": "email-reply.md",
+      "filePath": "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-reply.md",
+      "summary": "Captured inbound Zoho Mail reviewer replies (6 replies) for run 2026-12-03-vg-cares-agent-demo-01 wrapped in untrusted user-content delimiters, culminating in human verification.",
+      "tags": [
+        "documentation",
+        "email-replies",
+        "hitl-verification",
+        "audit"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-sync-V1.0.json",
+      "type": "config",
+      "name": "email-sync-V1.0.json",
+      "filePath": "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-sync-V1.0.json",
+      "summary": "Outbound Zoho Mail synchronization summary artifact sent to authorized reviewers listing the 7 Epics, 26 Features, and 130 Stories created in OpenProject for Agent Demo V1.0.",
+      "tags": [
+        "configuration",
+        "email-artifact",
+        "openproject-sync",
+        "zoho-mail"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-verification-V1.0.json",
+      "type": "config",
+      "name": "email-verification-V1.0.json",
+      "filePath": "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-verification-V1.0.json",
+      "summary": "Outbound Zoho Mail verification request artifact sent to Onkar Veer requesting BA/SM review of Product-Backlog-V1.0.md before OpenProject synchronization.",
+      "tags": [
+        "configuration",
+        "email-artifact",
+        "hitl-verification",
+        "zoho-mail"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/sync-summary.json",
+      "type": "config",
+      "name": "sync-summary.json",
+      "filePath": "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/sync-summary.json",
+      "summary": "Structured OpenProject synchronization summary for run 2026-12-03-vg-cares-agent-demo-01 recording 163/163 created work packages, Ready transitions, verification reference, and sync report path.",
+      "tags": [
+        "configuration",
+        "sync-summary",
+        "openproject-sync",
+        "run-artifact"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/teams-sync-V1.0.json",
+      "type": "config",
+      "name": "teams-sync-V1.0.json",
+      "filePath": "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/teams-sync-V1.0.json",
+      "summary": "Microsoft Teams Adaptive Card draft artifact (UNSENT_DRAFT) containing the Stage 4 OpenProject synchronization summary for Agent Demo V1.0.",
+      "tags": [
+        "configuration",
+        "teams-card",
+        "openproject-sync",
+        "unsent-draft"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/verification-summary.json",
+      "type": "config",
+      "name": "verification-summary.json",
+      "filePath": "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/verification-summary.json",
+      "summary": "Structured verification input summary for run 2026-12-03-vg-cares-agent-demo-01 enumerating the 7 Epics, 26 Features, 130 stories, 16 pending clarifications, and authorized reviewers.",
+      "tags": [
+        "configuration",
+        "verification-summary",
+        "run-artifact",
+        "hitl-verification"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:.agents/hooks.json",
+      "type": "config",
+      "name": "hooks.json",
+      "filePath": ".agents/hooks.json",
+      "summary": "Hook configuration wiring PreToolUse and PostToolUse events for tool calls and file/shell mutations to scrum_guard.py.",
+      "tags": [
+        "configuration",
+        "hooks",
+        "security"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:.agents/hooks/scrum_guard.py",
+      "type": "file",
+      "name": "scrum_guard.py",
+      "filePath": ".agents/hooks/scrum_guard.py",
+      "summary": "Deterministic PreToolUse/PostToolUse hook gatekeeper and append-only audit logger enforcing Stage 4 invariants, SHA-256 verification, and OpenProject mutation rules.",
+      "tags": [
+        "security",
+        "validation",
+        "middleware",
+        "tested"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:.agents/hooks/scrum_guard.py:_load_dotenv_webhook",
+      "type": "function",
+      "name": "_load_dotenv_webhook",
+      "filePath": ".agents/hooks/scrum_guard.py",
+      "lineRange": [
+        126,
+        141
+      ],
+      "summary": "Loads TEAMS_WEBHOOK_URL from scrum-harness/.env for secret redaction in audit logs.",
+      "tags": [
+        "config",
+        "security",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:.agents/hooks/scrum_guard.py:_redact_text",
+      "type": "function",
+      "name": "_redact_text",
+      "filePath": ".agents/hooks/scrum_guard.py",
+      "lineRange": [
+        144,
+        154
+      ],
+      "summary": "Redacts webhook URLs, bearer tokens, credentials, and query secrets from strings before logging.",
+      "tags": [
+        "security",
+        "utility",
+        "serialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:.agents/hooks/scrum_guard.py:_load_authorized_reviewers",
+      "type": "function",
+      "name": "_load_authorized_reviewers",
+      "filePath": ".agents/hooks/scrum_guard.py",
+      "lineRange": [
+        165,
+        187
+      ],
+      "summary": "Parses the authorized_reviewers JSON block from policies.md into a normalized identity set.",
+      "tags": [
+        "validation",
+        "security",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:.agents/hooks/scrum_guard.py:_extract_mcp_fields",
+      "type": "function",
+      "name": "_extract_mcp_fields",
+      "filePath": ".agents/hooks/scrum_guard.py",
+      "lineRange": [
+        204,
+        219
+      ],
+      "summary": "Extracts the target MCP tool name and argument dictionary from a call_mcp_tool payload.",
+      "tags": [
+        "utility",
+        "serialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:.agents/hooks/scrum_guard.py:_workflow_state_requires_force_ask",
+      "type": "function",
+      "name": "_workflow_state_requires_force_ask",
+      "filePath": ".agents/hooks/scrum_guard.py",
+      "lineRange": [
+        222,
+        232
+      ],
+      "summary": "Determines whether a workflow-state.json transition into Verified Latest Version or sensitive fields requires human confirmation.",
+      "tags": [
+        "validation",
+        "security"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:.agents/hooks/scrum_guard.py:_evaluate_file_tool",
+      "type": "function",
+      "name": "_evaluate_file_tool",
+      "filePath": ".agents/hooks/scrum_guard.py",
+      "lineRange": [
+        235,
+        286
+      ],
+      "summary": "Evaluates write_file and edit_file calls, denying control-plane edits and gating policies.md or sensitive workflow-state.json changes.",
+      "tags": [
+        "validation",
+        "security",
+        "middleware"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:.agents/hooks/scrum_guard.py:_check_workflow_invariants",
+      "type": "function",
+      "name": "_check_workflow_invariants",
+      "filePath": ".agents/hooks/scrum_guard.py",
+      "lineRange": [
+        289,
+        338
+      ],
+      "summary": "Verifies workflow-state.json state, version match, live draft SHA-256 hash, authorized reviewer approval, and preflight status.",
+      "tags": [
+        "validation",
+        "security"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:.agents/hooks/scrum_guard.py:_matches_project",
+      "type": "function",
+      "name": "_matches_project",
+      "filePath": ".agents/hooks/scrum_guard.py",
+      "lineRange": [
+        355,
+        366
+      ],
+      "summary": "Checks whether an OpenProject MCP project argument matches the configured workflow project ID or identifier.",
+      "tags": [
+        "validation",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:.agents/hooks/scrum_guard.py:_matches_target_version",
+      "type": "function",
+      "name": "_matches_target_version",
+      "filePath": ".agents/hooks/scrum_guard.py",
+      "lineRange": [
+        369,
+        379
+      ],
+      "summary": "Validates that a version field matches Product Backlog or the preflighted version ID.",
+      "tags": [
+        "validation",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:.agents/hooks/scrum_guard.py:_validate_item_versions",
+      "type": "function",
+      "name": "_validate_item_versions",
+      "filePath": ".agents/hooks/scrum_guard.py",
+      "lineRange": [
+        382,
+        400
+      ],
+      "summary": "Enforces single-field target_versions usage and rejects simultaneous version and target_versions arguments.",
+      "tags": [
+        "validation",
+        "security"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:.agents/hooks/scrum_guard.py:_validate_item_clear_and_sprint",
+      "type": "function",
+      "name": "_validate_item_clear_and_sprint",
+      "filePath": ".agents/hooks/scrum_guard.py",
+      "lineRange": [
+        403,
+        416
+      ],
+      "summary": "Blocks clearing protected OpenProject fields with empty/none values and forbids setting sprint during Stage 4.",
+      "tags": [
+        "validation",
+        "security"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:.agents/hooks/scrum_guard.py:_load_ledger_by_id",
+      "type": "function",
+      "name": "_load_ledger_by_id",
+      "filePath": ".agents/hooks/scrum_guard.py",
+      "lineRange": [
+        419,
+        428
+      ],
+      "summary": "Loads scrum-harness/memory/ledger.json and indexes work package entries by numeric OpenProject ID.",
+      "tags": [
+        "utility",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:.agents/hooks/scrum_guard.py:_check_protected_ledger_entry",
+      "type": "function",
+      "name": "_check_protected_ledger_entry",
+      "filePath": ".agents/hooks/scrum_guard.py",
+      "lineRange": [
+        450,
+        464
+      ],
+      "summary": "Protects In progress, Closed, and Rejected work packages or cross-project IDs from Stage 4 mutations.",
+      "tags": [
+        "validation",
+        "security"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:.agents/hooks/scrum_guard.py:_validate_mutation_args",
+      "type": "function",
+      "name": "_validate_mutation_args",
+      "filePath": ".agents/hooks/scrum_guard.py",
+      "lineRange": [
+        467,
+        557
+      ],
+      "summary": "Validates Stage 4 OpenProject create/update/relation payloads including type, status, Team Lead assignee, and protected items.",
+      "tags": [
+        "validation",
+        "security"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:.agents/hooks/scrum_guard.py:_evaluate_openproject_mcp",
+      "type": "function",
+      "name": "_evaluate_openproject_mcp",
+      "filePath": ".agents/hooks/scrum_guard.py",
+      "lineRange": [
+        560,
+        581
+      ],
+      "summary": "Routes OpenProject MCP tool calls to allow, deny, or force_ask based on read-only status, scope, and invariants.",
+      "tags": [
+        "validation",
+        "security",
+        "middleware"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:.agents/hooks/scrum_guard.py:_evaluate_shell_tool",
+      "type": "function",
+      "name": "_evaluate_shell_tool",
+      "filePath": ".agents/hooks/scrum_guard.py",
+      "lineRange": [
+        594,
+        611
+      ],
+      "summary": "Allows safe read-only, unittest/py_compile, and teams_notify.py shell commands without chaining; gates all others.",
+      "tags": [
+        "validation",
+        "security"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:.agents/hooks/scrum_guard.py:_summarize_tool_action",
+      "type": "function",
+      "name": "_summarize_tool_action",
+      "filePath": ".agents/hooks/scrum_guard.py",
+      "lineRange": [
+        621,
+        650
+      ],
+      "summary": "Generates a redacted human-readable summary of a tool call for audit logging.",
+      "tags": [
+        "utility",
+        "serialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:.agents/hooks/scrum_guard.py:evaluate_pre_tool_use",
+      "type": "function",
+      "name": "evaluate_pre_tool_use",
+      "filePath": ".agents/hooks/scrum_guard.py",
+      "lineRange": [
+        653,
+        686
+      ],
+      "summary": "Evaluates a PreToolUse hook payload, records an audit event, and returns an allow, deny, or force_ask decision.",
+      "tags": [
+        "api-handler",
+        "security",
+        "middleware"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:.agents/hooks/scrum_guard.py:record_post_tool_use",
+      "type": "function",
+      "name": "record_post_tool_use",
+      "filePath": ".agents/hooks/scrum_guard.py",
+      "lineRange": [
+        689,
+        711
+      ],
+      "summary": "Records a PostToolUse MCP execution event with redacted summary into tool-events.jsonl.",
+      "tags": [
+        "api-handler",
+        "event-handler",
+        "serialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:.agents/hooks/scrum_guard.py:main",
+      "type": "function",
+      "name": "main",
+      "filePath": ".agents/hooks/scrum_guard.py",
+      "lineRange": [
+        714,
+        733
+      ],
+      "summary": "CLI entry point reading hook JSON from stdin, dispatching PreToolUse or PostToolUse, and writing decision JSON.",
+      "tags": [
+        "entry-point",
+        "middleware"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.agents/skills/scrum-backlog/SKILL.md",
+      "type": "document",
+      "name": "SKILL.md",
+      "filePath": ".agents/skills/scrum-backlog/SKILL.md",
+      "summary": "Coordinator runbook orchestrating Stage 4 backlog drafting, independent review, HITL verification, and OpenProject synchronization.",
+      "tags": [
+        "documentation",
+        "orchestration",
+        "entry-point"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:.agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "type": "file",
+      "name": "teams_notify.py",
+      "filePath": ".agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "summary": "Outbound Microsoft Teams Workflows Adaptive Card adapter supporting verification, sync, and blocker modes with dry-run and secret redaction.",
+      "tags": [
+        "service",
+        "serialization",
+        "utility",
+        "tested"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:.agents/skills/scrum-backlog/scripts/teams_notify.py:_load_webhook_url",
+      "type": "function",
+      "name": "_load_webhook_url",
+      "filePath": ".agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "lineRange": [
+        41,
+        59
+      ],
+      "summary": "Reads TEAMS_WEBHOOK_URL from the environment or scrum-harness/.env.",
+      "tags": [
+        "config",
+        "security",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:.agents/skills/scrum-backlog/scripts/teams_notify.py:_redact_secret",
+      "type": "function",
+      "name": "_redact_secret",
+      "filePath": ".agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "lineRange": [
+        62,
+        90
+      ],
+      "summary": "Recursively redacts webhook URLs and query secrets from strings, lists, and dictionaries.",
+      "tags": [
+        "security",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:.agents/skills/scrum-backlog/scripts/teams_notify.py:_format_epics",
+      "type": "function",
+      "name": "_format_epics",
+      "filePath": ".agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "lineRange": [
+        93,
+        105
+      ],
+      "summary": "Formats Epic summary entries into compact display lines for Adaptive Card facts.",
+      "tags": [
+        "utility",
+        "serialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:.agents/skills/scrum-backlog/scripts/teams_notify.py:_format_features",
+      "type": "function",
+      "name": "_format_features",
+      "filePath": ".agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "lineRange": [
+        108,
+        123
+      ],
+      "summary": "Formats Feature summary entries including Team Lead and story counts for Adaptive Card facts.",
+      "tags": [
+        "utility",
+        "serialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:.agents/skills/scrum-backlog/scripts/teams_notify.py:build_card_payload",
+      "type": "function",
+      "name": "build_card_payload",
+      "filePath": ".agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "lineRange": [
+        136,
+        270
+      ],
+      "summary": "Builds a Microsoft Teams Adaptive Card JSON payload for verification, sync, or blocker notifications.",
+      "tags": [
+        "serialization",
+        "factory"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:.agents/skills/scrum-backlog/scripts/teams_notify.py:_write_artifact",
+      "type": "function",
+      "name": "_write_artifact",
+      "filePath": ".agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "lineRange": [
+        273,
+        296
+      ],
+      "summary": "Writes the redacted Adaptive Card JSON artifact into the run directory.",
+      "tags": [
+        "utility",
+        "serialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:.agents/skills/scrum-backlog/scripts/teams_notify.py:_validate_path_segment",
+      "type": "function",
+      "name": "_validate_path_segment",
+      "filePath": ".agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "lineRange": [
+        299,
+        310
+      ],
+      "summary": "Validates run_id and doc_version path segments to prevent path traversal.",
+      "tags": [
+        "validation",
+        "security"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:.agents/skills/scrum-backlog/scripts/teams_notify.py:send_teams_notification",
+      "type": "function",
+      "name": "send_teams_notification",
+      "filePath": ".agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "lineRange": [
+        313,
+        399
+      ],
+      "summary": "Builds, saves, and posts a Teams notification card or emits UNSENT_DRAFT when dry-run or unconfigured.",
+      "tags": [
+        "service",
+        "api-handler"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:.agents/skills/scrum-backlog/scripts/teams_notify.py:_build_parser",
+      "type": "function",
+      "name": "_build_parser",
+      "filePath": ".agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "lineRange": [
+        402,
+        426
+      ],
+      "summary": "Constructs the CLI argument parser for Teams notification modes and dry-run flags.",
+      "tags": [
+        "config",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:.agents/skills/scrum-backlog/scripts/teams_notify.py:main",
+      "type": "function",
+      "name": "main",
+      "filePath": ".agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "lineRange": [
+        429,
+        458
+      ],
+      "summary": "CLI entry point executing Teams card delivery and printing redacted status JSON.",
+      "tags": [
+        "entry-point",
+        "service"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:.agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "type": "file",
+      "name": "zoho_notify.py",
+      "filePath": ".agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "summary": "Outbound SMTP and inbound IMAP Zoho Mail adapter for Stage 4 verification requests, reply threading, and authorized reviewer polling.",
+      "tags": [
+        "service",
+        "serialization",
+        "security",
+        "tested"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:.agents/skills/scrum-backlog/scripts/zoho_notify.py:_load_dotenv",
+      "type": "function",
+      "name": "_load_dotenv",
+      "filePath": ".agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "lineRange": [
+        44,
+        55
+      ],
+      "summary": "Loads key-value pairs from scrum-harness/.env without mutating process environment.",
+      "tags": [
+        "config",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:.agents/skills/scrum-backlog/scripts/zoho_notify.py:_format_body",
+      "type": "function",
+      "name": "_format_body",
+      "filePath": ".agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "lineRange": [
+        86,
+        199
+      ],
+      "summary": "Formats verification, sync, and blocker plain-text email bodies with Epic/Feature summaries and reply instructions.",
+      "tags": [
+        "serialization",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:.agents/skills/scrum-backlog/scripts/zoho_notify.py:_deliver_smtp_message",
+      "type": "function",
+      "name": "_deliver_smtp_message",
+      "filePath": ".agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "lineRange": [
+        202,
+        289
+      ],
+      "summary": "Sends an email via Zoho SMTP (SSL or STARTTLS) with optional attachments and logs to mail-events.jsonl.",
+      "tags": [
+        "service",
+        "api-handler"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:.agents/skills/scrum-backlog/scripts/zoho_notify.py:_find_thread_anchor",
+      "type": "function",
+      "name": "_find_thread_anchor",
+      "filePath": ".agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "lineRange": [
+        292,
+        305
+      ],
+      "summary": "Finds the root Message-ID and Subject in mail-events.jsonl for threading follow-up emails.",
+      "tags": [
+        "utility",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:.agents/skills/scrum-backlog/scripts/zoho_notify.py:_load_authorized_emails",
+      "type": "function",
+      "name": "_load_authorized_emails",
+      "filePath": ".agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "lineRange": [
+        308,
+        332
+      ],
+      "summary": "Extracts authorized reviewer email addresses from policies.md.",
+      "tags": [
+        "security",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:.agents/skills/scrum-backlog/scripts/zoho_notify.py:send_zoho_notification",
+      "type": "function",
+      "name": "send_zoho_notification",
+      "filePath": ".agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "lineRange": [
+        335,
+        381
+      ],
+      "summary": "Sends a Stage 4 verification, sync, or blocker email and writes the run receipt artifact.",
+      "tags": [
+        "service",
+        "api-handler"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:.agents/skills/scrum-backlog/scripts/zoho_notify.py:_parse_latest_reply",
+      "type": "function",
+      "name": "_parse_latest_reply",
+      "filePath": ".agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "lineRange": [
+        384,
+        398
+      ],
+      "summary": "Extracts the latest sender email and Message-ID from a run's email-reply.md for reply threading.",
+      "tags": [
+        "utility",
+        "serialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:.agents/skills/scrum-backlog/scripts/zoho_notify.py:send_zoho_reply",
+      "type": "function",
+      "name": "send_zoho_reply",
+      "filePath": ".agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "lineRange": [
+        401,
+        445
+      ],
+      "summary": "Sends a threaded reply to the latest reviewer email and records a reply receipt.",
+      "tags": [
+        "service",
+        "api-handler"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:.agents/skills/scrum-backlog/scripts/zoho_notify.py:_decode_header",
+      "type": "function",
+      "name": "_decode_header",
+      "filePath": ".agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "lineRange": [
+        448,
+        458
+      ],
+      "summary": "Decodes MIME-encoded email headers safely into UTF-8 text.",
+      "tags": [
+        "utility",
+        "serialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:.agents/skills/scrum-backlog/scripts/zoho_notify.py:_extract_plain_body",
+      "type": "function",
+      "name": "_extract_plain_body",
+      "filePath": ".agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "lineRange": [
+        461,
+        471
+      ],
+      "summary": "Extracts the text/plain payload from single-part or multipart MIME email messages.",
+      "tags": [
+        "utility",
+        "serialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:.agents/skills/scrum-backlog/scripts/zoho_notify.py:fetch_zoho_replies",
+      "type": "function",
+      "name": "fetch_zoho_replies",
+      "filePath": ".agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "lineRange": [
+        491,
+        602
+      ],
+      "summary": "Polls Zoho IMAP for threaded reviewer replies, checks authorization, detects decision keywords, and writes <user-content>-wrapped email-reply.md.",
+      "tags": [
+        "service",
+        "security",
+        "api-handler"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:.agents/skills/scrum-backlog/scripts/zoho_notify.py:_build_parser",
+      "type": "function",
+      "name": "_build_parser",
+      "filePath": ".agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "lineRange": [
+        605,
+        619
+      ],
+      "summary": "Builds the CLI argument parser for sending notifications, polling replies, or replying in-thread.",
+      "tags": [
+        "config",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:.agents/skills/scrum-backlog/scripts/zoho_notify.py:main",
+      "type": "function",
+      "name": "main",
+      "filePath": ".agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "lineRange": [
+        622,
+        664
+      ],
+      "summary": "CLI entry point dispatching Zoho send, reply, or IMAP check-replies actions.",
+      "tags": [
+        "entry-point",
+        "service"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:AGENTS.md",
+      "type": "document",
+      "name": "AGENTS.md",
+      "filePath": "AGENTS.md",
+      "summary": "Root control-plane specification defining non-negotiable Stage 4 rules, three-tier boundaries, subagent delegation, and the end-to-end harness file map.",
+      "tags": [
+        "documentation",
+        "entry-point",
+        "governance"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:VGCares_TPA_Insurance_Workflow_v1.2.docx",
+      "type": "file",
+      "name": "VGCares_TPA_Insurance_Workflow_v1.2.docx",
+      "filePath": "VGCares_TPA_Insurance_Workflow_v1.2.docx",
+      "summary": "Binary Word source document detailing VGCares Global TPA and insurance coordination workflows.",
+      "tags": [
+        "documentation",
+        "source-document",
+        "domain"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:VGCares_TPA_Insurance_Workflow_v1.2.md",
+      "type": "document",
+      "name": "VGCares_TPA_Insurance_Workflow_v1.2.md",
+      "filePath": "VGCares_TPA_Insurance_Workflow_v1.2.md",
+      "summary": "Markdown export of VGCares Global TPA and insurance coordination workflows A through H and core business rules.",
+      "tags": [
+        "documentation",
+        "source-document",
+        "domain"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:scrum-harness/audit/mail-events.jsonl",
+      "type": "file",
+      "name": "mail-events.jsonl",
+      "filePath": "scrum-harness/audit/mail-events.jsonl",
+      "summary": "Append-only JSONL audit log recording outbound SMTP deliveries and inbound IMAP reply checks.",
+      "tags": [
+        "monitoring",
+        "audit",
+        "data-pipeline"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scrum-harness/audit/sync-events.jsonl",
+      "type": "file",
+      "name": "sync-events.jsonl",
+      "filePath": "scrum-harness/audit/sync-events.jsonl",
+      "summary": "Append-only JSONL audit log recording Stage 4 OpenProject preflight, preview, and sync run verdicts.",
+      "tags": [
+        "monitoring",
+        "audit",
+        "data-pipeline"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:scrum-harness/audit/sync-reports/2026-12-01-agent-demo-poc.md",
+      "type": "document",
+      "name": "2026-12-01-agent-demo-poc.md",
+      "filePath": "scrum-harness/audit/sync-reports/2026-12-01-agent-demo-poc.md",
+      "summary": "OpenProject Stage 4 reconciliation report for the 2026-12-01-agent-demo-poc run covering preflight, preview counts, and live hydration.",
+      "tags": [
+        "documentation",
+        "audit",
+        "monitoring"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:scrum-harness/audit/sync-reports/2026-12-03-vg-cares-agent-demo-01.md",
+      "type": "document",
+      "name": "2026-12-03-vg-cares-agent-demo-01.md",
+      "filePath": "scrum-harness/audit/sync-reports/2026-12-03-vg-cares-agent-demo-01.md",
+      "summary": "OpenProject Stage 4 sync and reconciliation report for the 2026-12-03-vg-cares-agent-demo-01 run detailing Epic/Feature ID mappings and post-write verification.",
+      "tags": [
+        "documentation",
+        "audit",
+        "monitoring"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:scrum-harness/audit/tool-events.jsonl",
+      "type": "file",
+      "name": "tool-events.jsonl",
+      "filePath": "scrum-harness/audit/tool-events.jsonl",
+      "summary": "Append-only JSONL audit log capturing PreToolUse guard decisions and PostToolUse MCP execution results.",
+      "tags": [
+        "monitoring",
+        "audit",
+        "data-pipeline"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:scrum-harness/knowledge/openproject-schema.json",
+      "type": "config",
+      "name": "openproject-schema.json",
+      "filePath": "scrum-harness/knowledge/openproject-schema.json",
+      "summary": "Global OpenProject metadata index defining work package types, statuses, priorities, write contract quirks, and per-project config pointers.",
+      "tags": [
+        "configuration",
+        "schema-definition",
+        "data-model"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:scrum-harness/knowledge/policies.md",
+      "type": "document",
+      "name": "policies.md",
+      "filePath": "scrum-harness/knowledge/policies.md",
+      "summary": "Distilled Stage 4 Scrum policies, POC channel overrides, and the authoritative JSON table of authorized human reviewers.",
+      "tags": [
+        "documentation",
+        "governance",
+        "security"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:scrum-harness/knowledge/sources/VG_Cares_Global_Travel_Agent_Developer_BRD_Email_Link_2026-11-19.docx",
+      "type": "file",
+      "name": "VG_Cares_Global_Travel_Agent_Developer_BRD_Email_Link_2026-11-19.docx",
+      "filePath": "scrum-harness/knowledge/sources/VG_Cares_Global_Travel_Agent_Developer_BRD_Email_Link_2026-11-19.docx",
+      "summary": "Binary Word BRD source document specifying VGCares Global Travel Agent developer requirements and email-link onboarding.",
+      "tags": [
+        "documentation",
+        "source-document",
+        "domain"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:scrum-harness/knowledge/sources/VG_Cares_Global_Travel_Agent_Developer_BRD_Email_Link_2026-11-19.md",
+      "type": "document",
+      "name": "VG_Cares_Global_Travel_Agent_Developer_BRD_Email_Link_2026-11-19.md",
+      "filePath": "scrum-harness/knowledge/sources/VG_Cares_Global_Travel_Agent_Developer_BRD_Email_Link_2026-11-19.md",
+      "summary": "Markdown export of the VGCares Global Travel Agent Developer BRD covering scope, personas, business objectives, and functional requirements.",
+      "tags": [
+        "documentation",
+        "source-document",
+        "domain"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:scrum-harness/knowledge/sources/sample-insurance-agent-brd.md",
+      "type": "document",
+      "name": "sample-insurance-agent-brd.md",
+      "filePath": "scrum-harness/knowledge/sources/sample-insurance-agent-brd.md",
+      "summary": "Approved POC baseline BRD for the Insurance Agent epic covering Insurance Company Onboarding and Profile Management features.",
+      "tags": [
+        "documentation",
+        "source-document",
+        "domain"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:scrum-harness/observability/latest-run.md",
+      "type": "document",
+      "name": "latest-run.md",
+      "filePath": "scrum-harness/observability/latest-run.md",
+      "summary": "Auto-generated human-readable scorecard summarizing hook decisions, guard highlights, latest sync verdict, and mail activity.",
+      "tags": [
+        "documentation",
+        "monitoring",
+        "observability"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scrum-harness/observability/refresh_latest_run.py",
+      "type": "file",
+      "name": "refresh_latest_run.py",
+      "filePath": "scrum-harness/observability/refresh_latest_run.py",
+      "summary": "Deterministic stdlib generator that aggregates workflow-state.json and JSONL audit logs into observability/latest-run.md.",
+      "tags": [
+        "monitoring",
+        "utility",
+        "serialization",
+        "tested"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:scrum-harness/observability/refresh_latest_run.py:_read_jsonl",
+      "type": "function",
+      "name": "_read_jsonl",
+      "filePath": "scrum-harness/observability/refresh_latest_run.py",
+      "lineRange": [
+        17,
+        26
+      ],
+      "summary": "Reads a JSONL audit file into a list of parsed dictionary records.",
+      "tags": [
+        "utility",
+        "serialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scrum-harness/observability/refresh_latest_run.py:_format_sync_report_link",
+      "type": "function",
+      "name": "_format_sync_report_link",
+      "filePath": "scrum-harness/observability/refresh_latest_run.py",
+      "lineRange": [
+        34,
+        43
+      ],
+      "summary": "Formats a relative Markdown link from observability/latest-run.md to a sync report in audit/sync-reports/.",
+      "tags": [
+        "utility",
+        "serialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scrum-harness/observability/refresh_latest_run.py:generate_latest_run",
+      "type": "function",
+      "name": "generate_latest_run",
+      "filePath": "scrum-harness/observability/refresh_latest_run.py",
+      "lineRange": [
+        46,
+        220
+      ],
+      "summary": "Reads workflow state, sync events, tool events, and mail events to render and write observability/latest-run.md.",
+      "tags": [
+        "monitoring",
+        "serialization",
+        "service"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:scrum-harness/observability/refresh_latest_run.py:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "scrum-harness/observability/refresh_latest_run.py",
+      "lineRange": [
+        223,
+        234
+      ],
+      "summary": "CLI entry point parsing workspace root and regenerating latest-run.md.",
+      "tags": [
+        "entry-point",
+        "monitoring"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scrum-harness/tests/test_harness.py",
+      "type": "file",
+      "name": "test_harness.py",
+      "filePath": "scrum-harness/tests/test_harness.py",
+      "summary": "Comprehensive stdlib unittest suite verifying Stage 4 hook guard invariants, Teams/Zoho adapters, schema contracts, and observability generation.",
+      "tags": [
+        "test",
+        "validation",
+        "security"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:scrum-harness/tests/test_harness.py:ScrumGuardTests",
+      "type": "class",
+      "name": "ScrumGuardTests",
+      "filePath": "scrum-harness/tests/test_harness.py",
+      "lineRange": [
+        58,
+        1072
+      ],
+      "summary": "Unit tests verifying scrum_guard.py PreToolUse/PostToolUse decisions, SHA-256 verification gates, protected work packages, and secret redaction.",
+      "tags": [
+        "test",
+        "security",
+        "validation"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:scrum-harness/tests/test_harness.py:TeamsNotifyTests",
+      "type": "class",
+      "name": "TeamsNotifyTests",
+      "filePath": "scrum-harness/tests/test_harness.py",
+      "lineRange": [
+        1075,
+        1423
+      ],
+      "summary": "Unit tests verifying teams_notify.py Adaptive Card generation, dry-run UNSENT_DRAFT behavior, path validation, and webhook redaction.",
+      "tags": [
+        "test",
+        "serialization"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:scrum-harness/tests/test_harness.py:AgentsMappingTests",
+      "type": "class",
+      "name": "AgentsMappingTests",
+      "filePath": "scrum-harness/tests/test_harness.py",
+      "lineRange": [
+        1426,
+        1482
+      ],
+      "summary": "Contract tests verifying AGENTS.md E2E file map synchronization and size limits.",
+      "tags": [
+        "test",
+        "governance"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:scrum-harness/tests/test_harness.py:OpenProjectSchemaSplitTests",
+      "type": "class",
+      "name": "OpenProjectSchemaSplitTests",
+      "filePath": "scrum-harness/tests/test_harness.py",
+      "lineRange": [
+        1485,
+        1526
+      ],
+      "summary": "Contract tests verifying openproject-schema.json pointers and per-project metadata files.",
+      "tags": [
+        "test",
+        "schema-definition"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:scrum-harness/tests/test_harness.py:SyncAuditTrailTests",
+      "type": "class",
+      "name": "SyncAuditTrailTests",
+      "filePath": "scrum-harness/tests/test_harness.py",
+      "lineRange": [
+        1529,
+        1559
+      ],
+      "summary": "Contract tests verifying sync-events.jsonl structure and linked sync report files.",
+      "tags": [
+        "test",
+        "audit"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:scrum-harness/tests/test_harness.py:LatestRunGeneratorTests",
+      "type": "class",
+      "name": "LatestRunGeneratorTests",
+      "filePath": "scrum-harness/tests/test_harness.py",
+      "lineRange": [
+        1562,
+        1625
+      ],
+      "summary": "Unit tests verifying refresh_latest_run.py deterministic latest-run.md generation.",
+      "tags": [
+        "test",
+        "monitoring"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:scrum-harness/tests/test_harness.py:OrchestrationContractsTests",
+      "type": "class",
+      "name": "OrchestrationContractsTests",
+      "filePath": "scrum-harness/tests/test_harness.py",
+      "lineRange": [
+        1628,
+        1653
+      ],
+      "summary": "Contract tests verifying SKILL.md and subagent spec alignment.",
+      "tags": [
+        "test",
+        "orchestration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:scrum-harness/tests/test_harness.py:KnowledgeMemoryContractsTests",
+      "type": "class",
+      "name": "KnowledgeMemoryContractsTests",
+      "filePath": "scrum-harness/tests/test_harness.py",
+      "lineRange": [
+        1656,
+        1674
+      ],
+      "summary": "Contract tests verifying knowledge policies and memory state file structures.",
+      "tags": [
+        "test",
+        "governance"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:scrum-harness/tests/test_harness.py:ZohoNotifyTests",
+      "type": "class",
+      "name": "ZohoNotifyTests",
+      "filePath": "scrum-harness/tests/test_harness.py",
+      "lineRange": [
+        1677,
+        2109
+      ],
+      "summary": "Unit tests verifying zoho_notify.py SMTP delivery, IMAP reply polling, keyword detection, and <user-content> wrapping.",
+      "tags": [
+        "test",
+        "service"
+      ],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "document:AI-DLC/Agentic_SDLC_Implementation_Overview.md",
+      "target": "document:AI-DLC/AI-Assisted-SDLC-Implementation-Plan.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:AI-DLC/scrum-agent-backlog.md",
+      "target": "document:AI-DLC/AI-Assisted-SDLC-Implementation-Plan.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:scrum-harness/.env.example",
+      "target": "file:.agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:scrum-harness/.env.example",
+      "target": "file:.agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:scrum-harness/.env.example",
+      "target": "file:.agents/hooks/scrum_guard.py",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "document:scrum-harness/PLAN.md",
+      "target": "document:scrum-harness/SPEC.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/PLAN.md",
+      "target": "document:AGENTS.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/PLAN.md",
+      "target": "file:.agents/hooks/scrum_guard.py",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/PLAN.md",
+      "target": "file:.agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/PLAN.md",
+      "target": "document:.agents/skills/scrum-backlog/SKILL.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/PLAN.md",
+      "target": "file:scrum-harness/tests/test_harness.py",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/SPEC.md",
+      "target": "config:.agents/hooks.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/SPEC.md",
+      "target": "file:.agents/hooks/scrum_guard.py",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/SPEC.md",
+      "target": "file:.agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/SPEC.md",
+      "target": "config:scrum-harness/memory/workflow-state.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/SPEC.md",
+      "target": "config:scrum-harness/memory/ledger.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/SPEC.md",
+      "target": "document:AGENTS.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/agents/backlog-analyst.md",
+      "target": "document:AI-DLC/scrum-agent-backlog.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/agents/backlog-analyst.md",
+      "target": "document:scrum-harness/knowledge/policies.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/agents/backlog-analyst.md",
+      "target": "config:scrum-harness/knowledge/openproject-schema.json",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/agents/backlog-analyst.md",
+      "target": "document:scrum-harness/memory/decisions.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/agents/backlog-reviewer.md",
+      "target": "document:AI-DLC/scrum-agent-backlog.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/agents/backlog-reviewer.md",
+      "target": "document:scrum-harness/knowledge/policies.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/agents/backlog-reviewer.md",
+      "target": "config:scrum-harness/knowledge/openproject-schema.json",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/agents/backlog-reviewer.md",
+      "target": "document:scrum-harness/memory/decisions.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/agents/backlog-reviewer.md",
+      "target": "document:scrum-harness/SPEC.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/agents/openproject-sync.md",
+      "target": "document:AI-DLC/scrum-agent-backlog.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/agents/openproject-sync.md",
+      "target": "document:scrum-harness/knowledge/policies.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/agents/openproject-sync.md",
+      "target": "config:scrum-harness/knowledge/openproject-schema.json",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/agents/openproject-sync.md",
+      "target": "document:scrum-harness/memory/decisions.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/agents/openproject-sync.md",
+      "target": "config:scrum-harness/memory/workflow-state.json",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/agents/openproject-sync.md",
+      "target": "config:scrum-harness/memory/ledger.json",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/agents/openproject-sync.md",
+      "target": "file:scrum-harness/observability/refresh_latest_run.py",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/agents/openproject-sync.md",
+      "target": "document:scrum-harness/observability/latest-run.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/agents/openproject-sync.md",
+      "target": "file:.agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/agents/openproject-sync.md",
+      "target": "file:.agents/hooks/scrum_guard.py",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/memory/decisions.md",
+      "target": "file:.agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/memory/decisions.md",
+      "target": "file:.agents/hooks/scrum_guard.py",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/memory/decisions.md",
+      "target": "config:scrum-harness/memory/ledger.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/memory/decisions.md",
+      "target": "config:scrum-harness/memory/workflow-state.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/memory/decisions.md",
+      "target": "config:scrum-harness/knowledge/openproject-schema.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/memory/decisions.md",
+      "target": "file:scrum-harness/observability/refresh_latest_run.py",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:scrum-harness/memory/ledger.json",
+      "target": "file:.agents/hooks/scrum_guard.py",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:scrum-harness/memory/ledger.json",
+      "target": "config:scrum-harness/memory/workflow-state.json",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:scrum-harness/memory/ledger.json",
+      "target": "config:scrum-harness/knowledge/projects/agent-demo.json",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:scrum-harness/memory/workflow-state.json",
+      "target": "file:.agents/hooks/scrum_guard.py",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:scrum-harness/memory/workflow-state.json",
+      "target": "document:.agents/skills/scrum-backlog/SKILL.md",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:scrum-harness/memory/workflow-state.json",
+      "target": "document:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/Product-Backlog-V1.0.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:scrum-harness/memory/workflow-state.json",
+      "target": "config:scrum-harness/knowledge/projects/agent-demo.json",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/runs/2026-12-01-agent-demo-poc/Product-Backlog-V1.0.md",
+      "target": "document:scrum-harness/knowledge/sources/sample-insurance-agent-brd.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:scrum-harness/runs/2026-12-01-agent-demo-poc/verification-summary.json",
+      "target": "document:scrum-harness/runs/2026-12-01-agent-demo-poc/Product-Backlog-V1.0.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:scrum-harness/runs/2026-12-01-agent-demo-poc/email-verification-V1.0.json",
+      "target": "document:scrum-harness/runs/2026-12-01-agent-demo-poc/Product-Backlog-V1.0.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:scrum-harness/runs/2026-12-01-agent-demo-poc/teams-verification-V1.0.json",
+      "target": "document:scrum-harness/runs/2026-12-01-agent-demo-poc/Product-Backlog-V1.0.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/runs/2026-12-01-agent-demo-poc/email-reply.md",
+      "target": "config:scrum-harness/runs/2026-12-01-agent-demo-poc/email-verification-V1.0.json",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:scrum-harness/runs/2026-12-01-agent-demo-poc/email-reply-sent-V1.0.json",
+      "target": "document:scrum-harness/runs/2026-12-01-agent-demo-poc/email-reply.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/runs/2026-12-01-agent-demo-poc/teams-reply.md",
+      "target": "config:scrum-harness/runs/2026-12-01-agent-demo-poc/teams-verification-V1.0.json",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/verification-summary.json",
+      "target": "document:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/Product-Backlog-V1.0.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-verification-V1.0.json",
+      "target": "document:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/Product-Backlog-V1.0.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-verification-V1.0.json",
+      "target": "config:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/verification-summary.json",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "document:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-reply.md",
+      "target": "config:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-verification-V1.0.json",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-reply-sent-V1.0.json",
+      "target": "document:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-reply.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-reply-sent-V1.0.json",
+      "target": "document:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/Product-Backlog-V1.0.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/sync-summary.json",
+      "target": "document:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/Product-Backlog-V1.0.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-sync-V1.0.json",
+      "target": "config:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/sync-summary.json",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/teams-sync-V1.0.json",
+      "target": "config:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/sync-summary.json",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:.agents/hooks.json",
+      "target": "file:.agents/hooks/scrum_guard.py",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:.agents/hooks/scrum_guard.py",
+      "target": "function:.agents/hooks/scrum_guard.py:_load_dotenv_webhook",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/hooks/scrum_guard.py",
+      "target": "function:.agents/hooks/scrum_guard.py:_redact_text",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/hooks/scrum_guard.py",
+      "target": "function:.agents/hooks/scrum_guard.py:_load_authorized_reviewers",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/hooks/scrum_guard.py",
+      "target": "function:.agents/hooks/scrum_guard.py:_extract_mcp_fields",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/hooks/scrum_guard.py",
+      "target": "function:.agents/hooks/scrum_guard.py:_workflow_state_requires_force_ask",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/hooks/scrum_guard.py",
+      "target": "function:.agents/hooks/scrum_guard.py:_evaluate_file_tool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/hooks/scrum_guard.py",
+      "target": "function:.agents/hooks/scrum_guard.py:_check_workflow_invariants",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/hooks/scrum_guard.py",
+      "target": "function:.agents/hooks/scrum_guard.py:_matches_project",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/hooks/scrum_guard.py",
+      "target": "function:.agents/hooks/scrum_guard.py:_matches_target_version",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/hooks/scrum_guard.py",
+      "target": "function:.agents/hooks/scrum_guard.py:_validate_item_versions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/hooks/scrum_guard.py",
+      "target": "function:.agents/hooks/scrum_guard.py:_validate_item_clear_and_sprint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/hooks/scrum_guard.py",
+      "target": "function:.agents/hooks/scrum_guard.py:_load_ledger_by_id",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/hooks/scrum_guard.py",
+      "target": "function:.agents/hooks/scrum_guard.py:_check_protected_ledger_entry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/hooks/scrum_guard.py",
+      "target": "function:.agents/hooks/scrum_guard.py:_validate_mutation_args",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/hooks/scrum_guard.py",
+      "target": "function:.agents/hooks/scrum_guard.py:_evaluate_openproject_mcp",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/hooks/scrum_guard.py",
+      "target": "function:.agents/hooks/scrum_guard.py:_evaluate_shell_tool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/hooks/scrum_guard.py",
+      "target": "function:.agents/hooks/scrum_guard.py:_summarize_tool_action",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/hooks/scrum_guard.py",
+      "target": "function:.agents/hooks/scrum_guard.py:evaluate_pre_tool_use",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/hooks/scrum_guard.py",
+      "target": "function:.agents/hooks/scrum_guard.py:record_post_tool_use",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/hooks/scrum_guard.py",
+      "target": "function:.agents/hooks/scrum_guard.py:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/hooks/scrum_guard.py",
+      "target": "function:.agents/hooks/scrum_guard.py:evaluate_pre_tool_use",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:.agents/hooks/scrum_guard.py",
+      "target": "function:.agents/hooks/scrum_guard.py:record_post_tool_use",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:.agents/hooks/scrum_guard.py",
+      "target": "function:.agents/hooks/scrum_guard.py:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:.agents/hooks/scrum_guard.py",
+      "target": "file:scrum-harness/audit/tool-events.jsonl",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:.agents/hooks/scrum_guard.py",
+      "target": "file:scrum-harness/tests/test_harness.py",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:.agents/skills/scrum-backlog/SKILL.md",
+      "target": "file:.agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:.agents/skills/scrum-backlog/SKILL.md",
+      "target": "file:.agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:.agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "target": "function:.agents/skills/scrum-backlog/scripts/teams_notify.py:_load_webhook_url",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "target": "function:.agents/skills/scrum-backlog/scripts/teams_notify.py:_redact_secret",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "target": "function:.agents/skills/scrum-backlog/scripts/teams_notify.py:_format_epics",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "target": "function:.agents/skills/scrum-backlog/scripts/teams_notify.py:_format_features",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "target": "function:.agents/skills/scrum-backlog/scripts/teams_notify.py:build_card_payload",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "target": "function:.agents/skills/scrum-backlog/scripts/teams_notify.py:_write_artifact",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "target": "function:.agents/skills/scrum-backlog/scripts/teams_notify.py:_validate_path_segment",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "target": "function:.agents/skills/scrum-backlog/scripts/teams_notify.py:send_teams_notification",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "target": "function:.agents/skills/scrum-backlog/scripts/teams_notify.py:_build_parser",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "target": "function:.agents/skills/scrum-backlog/scripts/teams_notify.py:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "target": "function:.agents/skills/scrum-backlog/scripts/teams_notify.py:build_card_payload",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:.agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "target": "function:.agents/skills/scrum-backlog/scripts/teams_notify.py:send_teams_notification",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:.agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "target": "function:.agents/skills/scrum-backlog/scripts/teams_notify.py:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:.agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "target": "file:scrum-harness/tests/test_harness.py",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:.agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "target": "function:.agents/skills/scrum-backlog/scripts/zoho_notify.py:_load_dotenv",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "target": "function:.agents/skills/scrum-backlog/scripts/zoho_notify.py:_format_body",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "target": "function:.agents/skills/scrum-backlog/scripts/zoho_notify.py:_deliver_smtp_message",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "target": "function:.agents/skills/scrum-backlog/scripts/zoho_notify.py:_find_thread_anchor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "target": "function:.agents/skills/scrum-backlog/scripts/zoho_notify.py:_load_authorized_emails",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "target": "function:.agents/skills/scrum-backlog/scripts/zoho_notify.py:send_zoho_notification",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "target": "function:.agents/skills/scrum-backlog/scripts/zoho_notify.py:_parse_latest_reply",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "target": "function:.agents/skills/scrum-backlog/scripts/zoho_notify.py:send_zoho_reply",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "target": "function:.agents/skills/scrum-backlog/scripts/zoho_notify.py:_decode_header",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "target": "function:.agents/skills/scrum-backlog/scripts/zoho_notify.py:_extract_plain_body",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "target": "function:.agents/skills/scrum-backlog/scripts/zoho_notify.py:fetch_zoho_replies",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "target": "function:.agents/skills/scrum-backlog/scripts/zoho_notify.py:_build_parser",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "target": "function:.agents/skills/scrum-backlog/scripts/zoho_notify.py:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:.agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "target": "function:.agents/skills/scrum-backlog/scripts/zoho_notify.py:send_zoho_notification",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:.agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "target": "function:.agents/skills/scrum-backlog/scripts/zoho_notify.py:send_zoho_reply",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:.agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "target": "function:.agents/skills/scrum-backlog/scripts/zoho_notify.py:fetch_zoho_replies",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:.agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "target": "function:.agents/skills/scrum-backlog/scripts/zoho_notify.py:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:.agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "target": "file:scrum-harness/audit/mail-events.jsonl",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:.agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "target": "file:scrum-harness/tests/test_harness.py",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:AGENTS.md",
+      "target": "file:.agents/hooks/scrum_guard.py",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:AGENTS.md",
+      "target": "document:.agents/skills/scrum-backlog/SKILL.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:VGCares_TPA_Insurance_Workflow_v1.2.md",
+      "target": "file:VGCares_TPA_Insurance_Workflow_v1.2.docx",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/audit/sync-reports/2026-12-01-agent-demo-poc.md",
+      "target": "file:scrum-harness/audit/sync-events.jsonl",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/audit/sync-reports/2026-12-03-vg-cares-agent-demo-01.md",
+      "target": "file:scrum-harness/audit/sync-events.jsonl",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:scrum-harness/knowledge/openproject-schema.json",
+      "target": "file:.agents/hooks/scrum_guard.py",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "document:scrum-harness/knowledge/policies.md",
+      "target": "file:.agents/hooks/scrum_guard.py",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/knowledge/policies.md",
+      "target": "file:.agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:scrum-harness/knowledge/sources/VG_Cares_Global_Travel_Agent_Developer_BRD_Email_Link_2026-11-19.md",
+      "target": "file:scrum-harness/knowledge/sources/VG_Cares_Global_Travel_Agent_Developer_BRD_Email_Link_2026-11-19.docx",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scrum-harness/observability/refresh_latest_run.py",
+      "target": "function:scrum-harness/observability/refresh_latest_run.py:_read_jsonl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scrum-harness/observability/refresh_latest_run.py",
+      "target": "function:scrum-harness/observability/refresh_latest_run.py:_format_sync_report_link",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scrum-harness/observability/refresh_latest_run.py",
+      "target": "function:scrum-harness/observability/refresh_latest_run.py:generate_latest_run",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scrum-harness/observability/refresh_latest_run.py",
+      "target": "function:scrum-harness/observability/refresh_latest_run.py:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scrum-harness/observability/refresh_latest_run.py",
+      "target": "function:scrum-harness/observability/refresh_latest_run.py:generate_latest_run",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:scrum-harness/observability/refresh_latest_run.py",
+      "target": "function:scrum-harness/observability/refresh_latest_run.py:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:scrum-harness/observability/refresh_latest_run.py",
+      "target": "document:scrum-harness/observability/latest-run.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scrum-harness/observability/refresh_latest_run.py",
+      "target": "file:scrum-harness/audit/tool-events.jsonl",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scrum-harness/observability/refresh_latest_run.py",
+      "target": "file:scrum-harness/audit/sync-events.jsonl",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scrum-harness/observability/refresh_latest_run.py",
+      "target": "file:scrum-harness/audit/mail-events.jsonl",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scrum-harness/observability/refresh_latest_run.py",
+      "target": "file:scrum-harness/tests/test_harness.py",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scrum-harness/tests/test_harness.py",
+      "target": "class:scrum-harness/tests/test_harness.py:ScrumGuardTests",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scrum-harness/tests/test_harness.py",
+      "target": "class:scrum-harness/tests/test_harness.py:TeamsNotifyTests",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scrum-harness/tests/test_harness.py",
+      "target": "class:scrum-harness/tests/test_harness.py:AgentsMappingTests",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scrum-harness/tests/test_harness.py",
+      "target": "class:scrum-harness/tests/test_harness.py:OpenProjectSchemaSplitTests",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scrum-harness/tests/test_harness.py",
+      "target": "class:scrum-harness/tests/test_harness.py:SyncAuditTrailTests",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scrum-harness/tests/test_harness.py",
+      "target": "class:scrum-harness/tests/test_harness.py:LatestRunGeneratorTests",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scrum-harness/tests/test_harness.py",
+      "target": "class:scrum-harness/tests/test_harness.py:OrchestrationContractsTests",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scrum-harness/tests/test_harness.py",
+      "target": "class:scrum-harness/tests/test_harness.py:KnowledgeMemoryContractsTests",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scrum-harness/tests/test_harness.py",
+      "target": "class:scrum-harness/tests/test_harness.py:ZohoNotifyTests",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scrum-harness/tests/test_harness.py",
+      "target": "class:scrum-harness/tests/test_harness.py:ScrumGuardTests",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:scrum-harness/tests/test_harness.py",
+      "target": "class:scrum-harness/tests/test_harness.py:TeamsNotifyTests",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:scrum-harness/tests/test_harness.py",
+      "target": "class:scrum-harness/tests/test_harness.py:AgentsMappingTests",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:scrum-harness/tests/test_harness.py",
+      "target": "class:scrum-harness/tests/test_harness.py:OpenProjectSchemaSplitTests",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:scrum-harness/tests/test_harness.py",
+      "target": "class:scrum-harness/tests/test_harness.py:SyncAuditTrailTests",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:scrum-harness/tests/test_harness.py",
+      "target": "class:scrum-harness/tests/test_harness.py:LatestRunGeneratorTests",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:scrum-harness/tests/test_harness.py",
+      "target": "class:scrum-harness/tests/test_harness.py:OrchestrationContractsTests",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:scrum-harness/tests/test_harness.py",
+      "target": "class:scrum-harness/tests/test_harness.py:KnowledgeMemoryContractsTests",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:scrum-harness/tests/test_harness.py",
+      "target": "class:scrum-harness/tests/test_harness.py:ZohoNotifyTests",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ],
+  "layers": [
+    {
+      "id": "layer:governance-and-specs",
+      "name": "Governance & Specifications",
+      "description": "Root control-plane rules, authoritative Stage 4 AI-DLC process specifications, and formal Scrum harness architecture contracts.",
+      "nodeIds": [
+        "document:AGENTS.md",
+        "document:AI-DLC/AI-Assisted-SDLC-Implementation-Plan.md",
+        "document:AI-DLC/Agentic_SDLC_Implementation_Overview.md",
+        "document:AI-DLC/scrum-agent-backlog.md",
+        "document:scrum-harness/SPEC.md",
+        "document:scrum-harness/PLAN.md"
+      ]
+    },
+    {
+      "id": "layer:orchestration-and-agents",
+      "name": "Orchestration & Subagents",
+      "description": "Coordinator skill runbook and specialized subagent specifications for backlog drafting, independent review, and OpenProject synchronization.",
+      "nodeIds": [
+        "document:.agents/skills/scrum-backlog/SKILL.md",
+        "document:scrum-harness/agents/backlog-analyst.md",
+        "document:scrum-harness/agents/backlog-reviewer.md",
+        "document:scrum-harness/agents/openproject-sync.md"
+      ]
+    },
+    {
+      "id": "layer:guardrails-and-integrations",
+      "name": "Guardrails & Integrations",
+      "description": "Deterministic PreToolUse/PostToolUse hook enforcement, Microsoft Teams and Zoho Mail notification adapters, and environment credential templates.",
+      "nodeIds": [
+        "config:.agents/hooks.json",
+        "file:.agents/hooks/scrum_guard.py",
+        "file:.agents/skills/scrum-backlog/scripts/teams_notify.py",
+        "file:.agents/skills/scrum-backlog/scripts/zoho_notify.py",
+        "config:scrum-harness/.env.example"
+      ]
+    },
+    {
+      "id": "layer:knowledge-and-sources",
+      "name": "Knowledge & BRD Sources",
+      "description": "Stage 4 policies, OpenProject global and per-project schema caches, and approved business requirement source documents.",
+      "nodeIds": [
+        "document:scrum-harness/knowledge/policies.md",
+        "config:scrum-harness/knowledge/openproject-schema.json",
+        "config:scrum-harness/knowledge/projects/agent-demo.json",
+        "config:scrum-harness/knowledge/projects/payment-device.json",
+        "config:scrum-harness/knowledge/projects/project-documentation.json",
+        "config:scrum-harness/knowledge/projects/training.json",
+        "config:scrum-harness/knowledge/projects/vg-collabtocare.json",
+        "config:scrum-harness/knowledge/projects/vg-devops.json",
+        "config:scrum-harness/knowledge/projects/vg-global-pricing-and-subsciption.json",
+        "config:scrum-harness/knowledge/projects/vg-pay-device-bug-tracking.json",
+        "config:scrum-harness/knowledge/projects/vg-pay-mobile.json",
+        "config:scrum-harness/knowledge/projects/vg-payment-device-soundbox-s2.json",
+        "config:scrum-harness/knowledge/projects/vgcares-global-mobile.json",
+        "config:scrum-harness/knowledge/projects/vgcares-global.json",
+        "file:scrum-harness/knowledge/sources/VG_Cares_Global_Travel_Agent_Developer_BRD_Email_Link_2026-11-19.docx",
+        "document:scrum-harness/knowledge/sources/VG_Cares_Global_Travel_Agent_Developer_BRD_Email_Link_2026-11-19.md",
+        "document:scrum-harness/knowledge/sources/sample-insurance-agent-brd.md",
+        "file:VGCares_TPA_Insurance_Workflow_v1.2.docx",
+        "document:VGCares_TPA_Insurance_Workflow_v1.2.md"
+      ]
+    },
+    {
+      "id": "layer:state-and-memory",
+      "name": "State & Memory",
+      "description": "Persistent workflow readiness state machine, OpenProject work-package index cache, and architectural decision log.",
+      "nodeIds": [
+        "config:scrum-harness/memory/workflow-state.json",
+        "config:scrum-harness/memory/ledger.json",
+        "document:scrum-harness/memory/decisions.md"
+      ]
+    },
+    {
+      "id": "layer:run-artifacts",
+      "name": "Run Artifacts & Verification",
+      "description": "Per-run generated Product Backlog drafts, HITL verification payloads, reviewer replies, and sync notification records.",
+      "nodeIds": [
+        "document:scrum-harness/runs/2026-12-01-agent-demo-poc/Product-Backlog-V1.0.md",
+        "config:scrum-harness/runs/2026-12-01-agent-demo-poc/email-reply-sent-V1.0.json",
+        "document:scrum-harness/runs/2026-12-01-agent-demo-poc/email-reply.md",
+        "config:scrum-harness/runs/2026-12-01-agent-demo-poc/email-verification-V1.0.json",
+        "document:scrum-harness/runs/2026-12-01-agent-demo-poc/teams-reply.md",
+        "config:scrum-harness/runs/2026-12-01-agent-demo-poc/teams-verification-V1.0.json",
+        "config:scrum-harness/runs/2026-12-01-agent-demo-poc/verification-summary.json",
+        "document:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/Product-Backlog-V1.0.md",
+        "config:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-reply-sent-V1.0.json",
+        "document:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-reply.md",
+        "config:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-sync-V1.0.json",
+        "config:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-verification-V1.0.json",
+        "config:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/sync-summary.json",
+        "config:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/teams-sync-V1.0.json",
+        "config:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/verification-summary.json"
+      ]
+    },
+    {
+      "id": "layer:audit-and-observability",
+      "name": "Audit & Observability",
+      "description": "Append-only JSONL tool, mail, and sync event logs, reconciliation reports, and deterministic run scorecard generation.",
+      "nodeIds": [
+        "file:scrum-harness/audit/mail-events.jsonl",
+        "file:scrum-harness/audit/sync-events.jsonl",
+        "file:scrum-harness/audit/tool-events.jsonl",
+        "document:scrum-harness/audit/sync-reports/2026-12-01-agent-demo-poc.md",
+        "document:scrum-harness/audit/sync-reports/2026-12-03-vg-cares-agent-demo-01.md",
+        "document:scrum-harness/observability/latest-run.md",
+        "file:scrum-harness/observability/refresh_latest_run.py"
+      ]
+    },
+    {
+      "id": "layer:test",
+      "name": "Verification & Tests",
+      "description": "Automated unittest suite validating Stage 4 hook guardrails, SHA-256 verification gates, and notification adapters.",
+      "nodeIds": [
+        "file:scrum-harness/tests/test_harness.py"
+      ]
+    }
+  ],
+  "tour": [
+    {
+      "order": 1,
+      "title": "Control Plane & Entry Point",
+      "description": "Start with AGENTS.md, the root control-plane specification that defines Stage 4 boundaries, three-tier rules, and the end-to-end harness file map. It points directly to AI-DLC/scrum-agent-backlog.md, the authoritative process spec governing Zero Invention (Rule A.1), the Epic-to-Feature-to-5-Story hierarchy, and the mandatory 10-check Feature template.",
+      "nodeIds": [
+        "document:AGENTS.md",
+        "document:AI-DLC/scrum-agent-backlog.md"
+      ]
+    },
+    {
+      "order": 2,
+      "title": "Harness Architecture & Decisions",
+      "description": "Building on the process rules from Step 1, SPEC.md and PLAN.md translate Stage 4 requirements into concrete V1 POC contracts, capability boundaries, and a 5-task implementation plan. decisions.md records seven settled operational choices, including two-step Feature status transitions and treating ledger.json strictly as an index cache rather than source of truth.",
+      "nodeIds": [
+        "document:scrum-harness/SPEC.md",
+        "document:scrum-harness/PLAN.md",
+        "document:scrum-harness/memory/decisions.md"
+      ]
+    },
+    {
+      "order": 3,
+      "title": "Coordinator Skill Runbook",
+      "description": "SKILL.md is the runtime coordinator that orchestrates the entire Stage 4 workflow from start to finish. It registers the specialized subagents, manages transitions in the readiness state machine, dispatches human-in-the-loop verification requests, and gates OpenProject synchronization behind preflight checks.",
+      "nodeIds": [
+        "document:.agents/skills/scrum-backlog/SKILL.md"
+      ]
+    },
+    {
+      "order": 4,
+      "title": "Specialized Subagent Pipeline",
+      "description": "The coordinator delegates work across three strictly scoped subagents defined in scrum-harness/agents/. backlog-analyst drafts Product-Backlog-V1.x.md from approved sources, backlog-reviewer runs a pure read-only audit for PASS/BLOCKED verdicts, and openproject-sync executes live hydration, confirm=false previews, and level-batched synchronization.",
+      "nodeIds": [
+        "document:scrum-harness/agents/backlog-analyst.md",
+        "document:scrum-harness/agents/backlog-reviewer.md",
+        "document:scrum-harness/agents/openproject-sync.md"
+      ]
+    },
+    {
+      "order": 5,
+      "title": "Policies & OpenProject Schemas",
+      "description": "Subagents ground their work in scrum-harness/knowledge/, where policies.md defines Stage 4 operational rules and the authorized_reviewers table. openproject-schema.json captures global OpenProject types, statuses, and write quirks, while per-project caches like agent-demo.json store Project IDs, Product Backlog versions, and team memberships for preflight validation.",
+      "nodeIds": [
+        "document:scrum-harness/knowledge/policies.md",
+        "config:scrum-harness/knowledge/openproject-schema.json",
+        "config:scrum-harness/knowledge/projects/agent-demo.json"
+      ]
+    },
+    {
+      "order": 6,
+      "title": "Approved BRD Source Documents",
+      "description": "To enforce Zero Invention (Rule A.1), backlog-analyst only extracts requirements from approved Business Requirement Documents in scrum-harness/knowledge/sources/. These source files—covering the sample insurance agent and the VG Cares Global Travel Agent BRD—provide the factual basis for every Epic, Feature, and Pending Clarification item.",
+      "nodeIds": [
+        "document:scrum-harness/knowledge/sources/sample-insurance-agent-brd.md",
+        "document:scrum-harness/knowledge/sources/VG_Cares_Global_Travel_Agent_Developer_BRD_Email_Link_2026-11-19.md"
+      ]
+    },
+    {
+      "order": 7,
+      "title": "Deterministic Hook Guardrails",
+      "description": "hooks.json wires PreToolUse and PostToolUse events to scrum_guard.py, the highest fan-in and fan-out component in the codebase. It deterministically enforces Stage 4 invariants—blocking edits to itself, verifying live document SHA-256 hashes and reviewer approvals before OpenProject writes, and protecting In progress or Closed work packages.",
+      "nodeIds": [
+        "config:.agents/hooks.json",
+        "file:.agents/hooks/scrum_guard.py"
+      ],
+      "languageLesson": "Python hook gatekeepers read tool-call JSON from stdin, evaluate deterministic invariants without LLM discretion, and emit allow, deny, or force_ask decisions alongside append-only JSONL audit logs."
+    },
+    {
+      "order": 8,
+      "title": "State Machine & Sync Ledger",
+      "description": "The guardrails in Step 7 rely on two persistent JSON files in scrum-harness/memory/. workflow-state.json acts as the single-writer readiness state machine tracking verified_doc_sha256 and preflight status, while ledger.json caches doc_ref-to-openproject_id mappings across level-batched syncs without replacing live OpenProject re-reads.",
+      "nodeIds": [
+        "config:scrum-harness/memory/workflow-state.json",
+        "config:scrum-harness/memory/ledger.json"
+      ]
+    },
+    {
+      "order": 9,
+      "title": "HITL Verification Adapters",
+      "description": "Before any OpenProject write is permitted, human reviewers must approve the draft via Zoho Mail or Microsoft Teams. zoho_notify.py handles outbound SMTP requests and inbound IMAP reply polling (wrapping untrusted replies in <user-content> delimiters), while teams_notify.py posts Adaptive Cards with --dry-run UNSENT_DRAFT safety and secret redaction configured via .env.example.",
+      "nodeIds": [
+        "file:.agents/skills/scrum-backlog/scripts/zoho_notify.py",
+        "file:.agents/skills/scrum-backlog/scripts/teams_notify.py",
+        "config:scrum-harness/.env.example"
+      ]
+    },
+    {
+      "order": 10,
+      "title": "Run Artifacts, Observability & Tests",
+      "description": "Completed runs produce structured artifacts such as Product-Backlog-V1.0.md alongside append-only audit logs. refresh_latest_run.py deterministically compiles workflow state and event logs into the latest-run.md scorecard, while test_harness.py validates hook guardrails, schema contracts, and notification redaction end to end.",
+      "nodeIds": [
+        "document:scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/Product-Backlog-V1.0.md",
+        "file:scrum-harness/observability/refresh_latest_run.py",
+        "document:scrum-harness/observability/latest-run.md",
+        "file:scrum-harness/tests/test_harness.py"
+      ]
+    }
+  ]
+}

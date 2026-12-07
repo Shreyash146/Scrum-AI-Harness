@@ -1,0 +1,32 @@
+{
+  "run_id": "2026-12-01-agent-demo-poc",
+  "project": "Agent Demo",
+  "doc_version": "V1.0",
+  "draft_path": "scrum-harness/runs/2026-12-01-agent-demo-poc/Product-Backlog-V1.0.md",
+  "epics": [
+    "EP-01: Insurance Agent"
+  ],
+  "features": [
+    "FT-01: Insurance Company Onboarding (Team Lead: Onkar Veer, 5 stories)",
+    "FT-02: Insurance Company Profile Management (Team Lead: Onkar Veer, 5 stories)"
+  ],
+  "story_count": 10,
+  "pending_clarifications": [
+    "PC-01 (FT-01, FT-02): Approved Prototype / Design Reference link and version not yet attached",
+    "PC-02 (FT-01): Company Name field max length",
+    "PC-03 (FT-01): Contact Phone field format validation rule",
+    "PC-04 (FT-02): Address field max length",
+    "PC-05 (FT-02): Exact user-facing error message for BR-02 deactivation block",
+    "PC-06 (FT-01, FT-02): Compliance & Data Privacy applicability/retention/verification (8.1)",
+    "PC-07 (FT-01, FT-02): Common platform encryption standard version reference (8.2)",
+    "PC-08 (FT-01, FT-02): Time Zone Handling applicability/policy/verification (8.3)",
+    "PC-09 (FT-01, FT-02): Single UI language assumption confirmation (8.4)",
+    "PC-10 (FT-01, FT-02): Detailed API request/response contracts & DB specs (8.8)",
+    "PC-11 (FT-01, FT-02): Approved performance & scalability targets (8.9)"
+  ],
+  "authorized_reviewers": [
+    "Shreyash Jeughale (Scrum Master)",
+    "Onkar Veer (BA)"
+  ]
+}
+

@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "project_id": 1631,
+  "sprint_id": 394,
+  "sprint_name": "Sprint 1",
+  "last_hydrated_at": "2026-12-04T10:43:30+05:30",
+  "committed_work_packages": {
+    "features": {"id_range": "44092-44117", "count": 26},
+    "user_stories": {"id_range": "44118-44247", "count": 130},
+    "total_committed": 156
+  }
+}

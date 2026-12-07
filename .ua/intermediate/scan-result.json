@@ -1,0 +1,386 @@
+{
+  "scriptCompleted": true,
+  "contentDigest": "67cd938149054ddcb439f9e56ac93456fd061d6caebd3fa75bba05e621ed1df2",
+  "files": [
+    {
+      "path": ".agents/hooks.json",
+      "language": "json",
+      "sizeLines": 29,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".agents/hooks/scrum_guard.py",
+      "language": "python",
+      "sizeLines": 737,
+      "fileCategory": "code"
+    },
+    {
+      "path": ".agents/skills/scrum-backlog/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 96,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".agents/skills/scrum-backlog/scripts/teams_notify.py",
+      "language": "python",
+      "sizeLines": 462,
+      "fileCategory": "code"
+    },
+    {
+      "path": ".agents/skills/scrum-backlog/scripts/zoho_notify.py",
+      "language": "python",
+      "sizeLines": 669,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AGENTS.md",
+      "language": "markdown",
+      "sizeLines": 94,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "AI-DLC/AI-Assisted-SDLC-Implementation-Plan.md",
+      "language": "markdown",
+      "sizeLines": 424,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "AI-DLC/Agentic_SDLC_Implementation_Overview.md",
+      "language": "markdown",
+      "sizeLines": 40,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "AI-DLC/scrum-agent-backlog.md",
+      "language": "markdown",
+      "sizeLines": 559,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "VGCares_TPA_Insurance_Workflow_v1.2.docx",
+      "language": "docx",
+      "sizeLines": 11063,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VGCares_TPA_Insurance_Workflow_v1.2.md",
+      "language": "markdown",
+      "sizeLines": 208,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "scrum-harness/.env.example",
+      "language": "config",
+      "sizeLines": 13,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/PLAN.md",
+      "language": "markdown",
+      "sizeLines": 207,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "scrum-harness/SPEC.md",
+      "language": "markdown",
+      "sizeLines": 266,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "scrum-harness/agents/backlog-analyst.md",
+      "language": "markdown",
+      "sizeLines": 108,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "scrum-harness/agents/backlog-reviewer.md",
+      "language": "markdown",
+      "sizeLines": 94,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "scrum-harness/agents/openproject-sync.md",
+      "language": "markdown",
+      "sizeLines": 107,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "scrum-harness/audit/mail-events.jsonl",
+      "language": "jsonl",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scrum-harness/audit/sync-events.jsonl",
+      "language": "jsonl",
+      "sizeLines": 5,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scrum-harness/audit/sync-reports/2026-12-01-agent-demo-poc.md",
+      "language": "markdown",
+      "sizeLines": 67,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "scrum-harness/audit/sync-reports/2026-12-03-vg-cares-agent-demo-01.md",
+      "language": "markdown",
+      "sizeLines": 70,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "scrum-harness/audit/tool-events.jsonl",
+      "language": "jsonl",
+      "sizeLines": 799,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scrum-harness/knowledge/openproject-schema.json",
+      "language": "json",
+      "sizeLines": 203,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/knowledge/policies.md",
+      "language": "markdown",
+      "sizeLines": 93,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "scrum-harness/knowledge/projects/agent-demo.json",
+      "language": "json",
+      "sizeLines": 55,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/knowledge/projects/payment-device.json",
+      "language": "json",
+      "sizeLines": 147,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/knowledge/projects/project-documentation.json",
+      "language": "json",
+      "sizeLines": 140,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/knowledge/projects/training.json",
+      "language": "json",
+      "sizeLines": 211,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/knowledge/projects/vg-collabtocare.json",
+      "language": "json",
+      "sizeLines": 89,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/knowledge/projects/vg-devops.json",
+      "language": "json",
+      "sizeLines": 42,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/knowledge/projects/vg-global-pricing-and-subsciption.json",
+      "language": "json",
+      "sizeLines": 84,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/knowledge/projects/vg-pay-device-bug-tracking.json",
+      "language": "json",
+      "sizeLines": 78,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/knowledge/projects/vg-pay-mobile.json",
+      "language": "json",
+      "sizeLines": 84,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/knowledge/projects/vg-payment-device-soundbox-s2.json",
+      "language": "json",
+      "sizeLines": 119,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/knowledge/projects/vgcares-global-mobile.json",
+      "language": "json",
+      "sizeLines": 124,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/knowledge/projects/vgcares-global.json",
+      "language": "json",
+      "sizeLines": 181,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/knowledge/sources/VG_Cares_Global_Travel_Agent_Developer_BRD_Email_Link_2026-11-19.docx",
+      "language": "docx",
+      "sizeLines": 556,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scrum-harness/knowledge/sources/VG_Cares_Global_Travel_Agent_Developer_BRD_Email_Link_2026-11-19.md",
+      "language": "markdown",
+      "sizeLines": 2880,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "scrum-harness/knowledge/sources/sample-insurance-agent-brd.md",
+      "language": "markdown",
+      "sizeLines": 196,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "scrum-harness/memory/decisions.md",
+      "language": "markdown",
+      "sizeLines": 41,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "scrum-harness/memory/ledger.json",
+      "language": "json",
+      "sizeLines": 2616,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/memory/workflow-state.json",
+      "language": "json",
+      "sizeLines": 45,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/observability/latest-run.md",
+      "language": "markdown",
+      "sizeLines": 42,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "scrum-harness/observability/refresh_latest_run.py",
+      "language": "python",
+      "sizeLines": 238,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scrum-harness/runs/2026-12-01-agent-demo-poc/Product-Backlog-V1.0.md",
+      "language": "markdown",
+      "sizeLines": 533,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "scrum-harness/runs/2026-12-01-agent-demo-poc/email-reply-sent-V1.0.json",
+      "language": "json",
+      "sizeLines": 13,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/runs/2026-12-01-agent-demo-poc/email-reply.md",
+      "language": "markdown",
+      "sizeLines": 123,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "scrum-harness/runs/2026-12-01-agent-demo-poc/email-verification-V1.0.json",
+      "language": "json",
+      "sizeLines": 13,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/runs/2026-12-01-agent-demo-poc/teams-reply.md",
+      "language": "markdown",
+      "sizeLines": 12,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "scrum-harness/runs/2026-12-01-agent-demo-poc/teams-verification-V1.0.json",
+      "language": "json",
+      "sizeLines": 104,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/runs/2026-12-01-agent-demo-poc/verification-summary.json",
+      "language": "json",
+      "sizeLines": 32,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/Product-Backlog-V1.0.md",
+      "language": "markdown",
+      "sizeLines": 5340,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-reply-sent-V1.0.json",
+      "language": "json",
+      "sizeLines": 14,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-reply.md",
+      "language": "markdown",
+      "sizeLines": 508,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-sync-V1.0.json",
+      "language": "json",
+      "sizeLines": 13,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-verification-V1.0.json",
+      "language": "json",
+      "sizeLines": 13,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/sync-summary.json",
+      "language": "json",
+      "sizeLines": 67,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/teams-sync-V1.0.json",
+      "language": "json",
+      "sizeLines": 113,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/verification-summary.json",
+      "language": "json",
+      "sizeLines": 59,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/tests/test_harness.py",
+      "language": "python",
+      "sizeLines": 2113,
+      "fileCategory": "code"
+    }
+  ],
+  "totalFiles": 60,
+  "filteredByIgnore": 7049,
+  "estimatedComplexity": "moderate",
+  "failures": [],
+  "stats": {
+    "filesScanned": 60,
+    "byCategory": {
+      "config": 27,
+      "code": 10,
+      "docs": 23
+    },
+    "byLanguage": {
+      "json": 26,
+      "python": 5,
+      "markdown": 23,
+      "docx": 2,
+      "config": 1,
+      "jsonl": 3
+    }
+  }
+}

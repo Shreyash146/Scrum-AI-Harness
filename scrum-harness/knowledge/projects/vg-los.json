@@ -1,0 +1,126 @@
+{
+  "id": 1592,
+  "name": "Vishwaguru LOS",
+  "identifier": "vg-los",
+  "active": true,
+  "versions": [],
+  "product_backlog_version_id": null,
+  "stage4_ready": false,
+  "memberships_total": 16,
+  "memberships": [
+    {
+      "principal_id": 43,
+      "principal_name": "Gaurav Jadhav",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 51,
+      "principal_name": "Vaishnav Gaikwad",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 39,
+      "principal_name": "Namrata Suryavanshi",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 34,
+      "principal_name": "Shreyas S Shegade",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 33,
+      "principal_name": "Rajendra Gangarde",
+      "roles": [
+        "Project admin"
+      ]
+    },
+    {
+      "principal_id": 18,
+      "principal_name": "Raksha Singh",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 10,
+      "principal_name": "Akash Karavale",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 28,
+      "principal_name": "Viraj Deshpande",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 15,
+      "principal_name": "Swapnil suryavanshi",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 14,
+      "principal_name": "Somesh Jagtap",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 31,
+      "principal_name": "Deepak Desai",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 8,
+      "principal_name": "Test user",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 21,
+      "principal_name": "Mrudula Chingale",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 24,
+      "principal_name": "Kaustubh Kakade",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 7,
+      "principal_name": "Tejaswini Mane",
+      "roles": [
+        "Scrum Master"
+      ]
+    },
+    {
+      "principal_id": 22,
+      "principal_name": "Ravindra Kulkarni",
+      "roles": [
+        "Project admin"
+      ]
+    }
+  ],
+  "last_verified_at": "2026-12-04T14:11:35+05:30",
+  "verification_note": "Read-only cache only; Section I preflight must re-verify live OpenProject before any preview or write."
+}

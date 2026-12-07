@@ -1,0 +1,13 @@
+{
+  "status": "SENT",
+  "mode": "reply",
+  "run_id": "2026-12-01-agent-demo-poc",
+  "doc_version": "V1.0",
+  "to": [
+    "Onkar Veer <onkarv@techvgi.com>"
+  ],
+  "subject": "Re: [Stage 4][2026-12-01-agent-demo-poc] Stage 4 Product Backlog Verification Request (Agent Demo V1.0)",
+  "body": "Per the approved source baseline (scrum-harness/knowledge/sources/sample-insurance-agent-brd.md, Section 8.9 Performance & Scalability), no SLA or numeric performance targets are currently specified (marked as 'Pending Clarification — No approved targets available'). Under Stage 4 Zero Invention rules (Rule A.1), the harness cannot invent SLA numbers. Please reply with the approved SLA targets (or confirm if they remain Pending Clarification for V1.0), and once resolved, reply with 'Verified – No Changes Required' to proceed.\n",
+  "error": null,
+  "in_reply_to": "<1a23b3b5d39.22868c8c1154376.2933789287658697113@techvgi.com>"
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "2026-12-03-vg-cares-agent-demo-01",
+  "project": "Agent Demo",
+  "doc_version": "V1.0",
+  "draft_path": "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/Product-Backlog-V1.0.md",
+  "epics": [
+    "EP-01 (#44085): Travel Agent Onboarding & Email-Link Authentication",
+    "EP-02 (#44086): Agency Verification, Approval, Razorpay Mapping & Activation",
+    "EP-03 (#44087): Patient Travel Case Creation, Agent Discovery & Request Management",
+    "EP-04 (#44088): Quotations, Travel Invoices & Razorpay Payment Processing",
+    "EP-05 (#44089): Externally Executed Travel Fulfilment & Hospital Schedule Propagation",
+    "EP-06 (#44090): Service Changes, Cancellations, Agent-Owned Refunds & Case Closure",
+    "EP-07 (#44091): Platform Security, Privacy, Globalization, Reliability & Operations"
+  ],
+  "features": [
+    "FT-01 (#44092): Email-Link Verification, Secure Login & Applicant Registration Entry",
+    "FT-02 (#44093): Dynamic Service Selection & Eligibility Configuration",
+    "FT-03 (#44094): Agency Business Profile, Document Upload & Application Submission",
+    "FT-04 (#44095): Super Admin Application Queue, Review & Correction Workflow",
+    "FT-05 (#44096): Agency & Service Suspension, Reactivation & Coverage Amendments",
+    "FT-06 (#44097): Razorpay Linked-Account Onboarding & Provider Eligibility Activation",
+    "FT-07 (#44098): Patient Travel Assistance Case Creation & Service Selection",
+    "FT-08 (#44099): Eligibility-Filtered Agent Discovery & Manual Agent Assignment with Consent",
+    "FT-09 (#44100): Patient Agent Withdrawal, Replacement & Travel Agent Request Inbox",
+    "FT-10 (#44101): Service-Scoped Secure Chat, Document Center & Evidence Provenance",
+    "FT-11 (#44102): Itemized Travel Quotation Creation & Patient Negotiation",
+    "FT-12 (#44103): Travel-Service Invoice Issuance & Razorpay Checkout Payment",
+    "FT-13 (#44104): Razorpay Route Transfer Allocation & Settlement Monitoring",
+    "FT-14 (#44105): External Flight Booking Coordination & Issued Ticket Evidence",
+    "FT-15 (#44106): Visa Assistance Guidance & Authority Outcome Tracking",
+    "FT-16 (#44107): External Accommodation Coordination & Confirmation Vouchers",
+    "FT-17 (#44108): Airport Pickup, Ground Transport & Non-Clinical Medical Support",
+    "FT-18 (#44109): Hospital Treatment & Admission Schedule Change Propagation",
+    "FT-19 (#44110): Patient Reschedule Requests & Cost Approval",
+    "FT-20 (#44111): Individual Service Cancellation & Supplier Proof",
+    "FT-21 (#44112): Agent-Owned Full & Partial Razorpay Refund Management",
+    "FT-22 (#44113): Patient Complaints, Financial Reconciliation & Case Closure",
+    "FT-23 (#44114): Role-Based & Per-Service Access Control (RBAC/RLS) & Data Encryption",
+    "FT-24 (#44115): Privacy Notices, Consent Ledger, Retention & Individual Rights",
+    "FT-25 (#44116): Event-Driven Notifications, Localization & Global Time-Zone Handling",
+    "FT-26 (#44117): Operational Dashboards, Immutable Audit Trail, Versioned APIs & Reliability"
+  ],
+  "story_count": 130,
+  "pending_clarifications": [
+    "20 open decisions / pending clarifications (OD-01..OD-18 + Section 10 technical integrations) logged in Product-Backlog-V1.0.md"
+  ],
+  "authorized_reviewers": [
+    "Shreyash Jeughale",
+    "Onkar Veer",
+    "Mrudula Chingale",
+    "Deepak Desai"
+  ],
+  "sync_counts": {
+    "Epics Created": 7,
+    "Features Created": 26,
+    "Stories Created": 130,
+    "Reused": 0,
+    "Updated (Features New->Ready)": 26,
+    "Skipped": 0,
+    "Failed": 0
+  },
+  "sync_status": "PASS (163/163 created; 26/26 Features Ready & parented to Epics)",
+  "openproject_url": "https://openproject.techvishwaguru.com/projects/agent-demo/work_packages",
+  "sync_report_path": "scrum-harness/audit/sync-reports/2026-12-03-vg-cares-agent-demo-01.md",
+  "verification_ref": "Onkar Veer (BA) — Verified – No Changes Required (2026-12-03T15:56:41+05:30)",
+  "outstanding_items": []
+}

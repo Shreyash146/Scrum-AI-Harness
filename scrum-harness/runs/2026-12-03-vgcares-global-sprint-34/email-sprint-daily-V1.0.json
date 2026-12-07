@@ -1,0 +1,13 @@
+{
+  "status": "SENT",
+  "mode": "sprint-daily",
+  "run_id": "2026-12-03-vgcares-global-sprint-34",
+  "doc_version": "V1.0",
+  "message_id": "<179636447569.3876.13144357111675465927@techvgi.com>",
+  "to": [
+    "onkarv@techvgi.com"
+  ],
+  "subject": "Re: Action Required: Sprint Planning Proposal – VGCares Global | Sprint 34 (V1.0)",
+  "body": "Dear Team,\n\nDaily Sprint Progress Summary — VGCares Global | Sprint 34\nDate: 2026-12-03\nStatus Counts: {\"New\": 23, \"In progress\": 22, \"Ready\": 0, \"Developed\": 43, \"Testing\": 8, \"On hold\": 2, \"Closed\": 5}\nOpen Blockers / Carryover Risks (6):\n  - On hold Bug #41975 (Ankita Machale): Basic Information – Duplicate GET API calls triggered when the screen is initially loaded\n  - On hold Bug #41974 (Ankita Machale): Hospital Onboarding – Duplicate GET and unnecessary POST API calls triggered on initial screen load\n  - Carryover risk: 31 / 103 non-Closed items have due_date < 2026-12-03\n  - QA bottleneck: 43 Bugs in Developed and 8 Bugs in Testing vs. 5 Closed items total\n  - High-priority New RBAC/security bugs: #43844 and #43843\n  - Unassigned open items: 20 work packages\n\nRegards,\nScrum Agent\nAgentic SDLC – VGCares Global\n",
+  "error": null
+}

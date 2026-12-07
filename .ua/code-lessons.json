@@ -1,0 +1,1261 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-04T03:06:39.701Z",
+  "files": {
+    "AGENTS.md": {
+      "overview": "Root control-plane entry point for the Stage 4 Scrum & Backlog AI Harness. It distills the non-negotiable Stage 4 rules, defines three-tier behavioral boundaries (Always, Ask First, Never), summarizes the three delegated subagents, and maintains a 100% synchronized end-to-end map of every harness file and runtime directory. In Tour Step 1, it serves as the starting anchor before diving into the authoritative process specification.",
+      "sections": [
+        {
+          "title": "Header and Scope Definition",
+          "lineRange": [
+            1,
+            7
+          ],
+          "explanation": "Links directly to the authoritative process specification (`AI-DLC/scrum-agent-backlog.md`) and the harness architecture docs (`scrum-harness/SPEC.md` and `scrum-harness/PLAN.md`). Explicitly bounds the harness to Stage 4 Product Backlog preparation, human verification, and idempotent OpenProject synchronization, excluding Sprint Planning and Stage 5/6 execution.",
+          "tourOrder": 1
+        },
+        {
+          "title": "Seven Non-Negotiable Stage 4 Rules",
+          "lineRange": [
+            9,
+            31
+          ],
+          "explanation": "Codifies the core invariants every agent and script must obey: Zero Invention (Rule A.1), the exact `Epic -> Feature -> 5 execution stories` hierarchy with 10 technical checks (`8.1`–`8.10`) and no `8.11`, mandatory Team Lead assignment (Rule A.4), live OpenProject schema quirks (`\"User story\"`, `target_versions`, and two-step `New -> Ready` Feature creation), single-writer HITL verification gating on `workflow-state.json`, live re-hydration before diffing (`ledger.json` is cache only), and untrusted `<user-content>` handling plus honest reporting.",
+          "tourOrder": 1
+        },
+        {
+          "title": "Three-Tier Boundaries and Enforcement Split",
+          "lineRange": [
+            34,
+            43
+          ],
+          "explanation": "Partitions agent behavior into Always, Ask First (`force_ask`), and Never tiers so operators know which actions run autonomously versus requiring human confirmation. Crucially, lines 42–43 draw an explicit boundary between what is deterministically hook-enforced by `.agents/hooks/scrum_guard.py` and what is prompt-enforced by subagent contracts and `SKILL.md`.",
+          "tourOrder": 1
+        },
+        {
+          "title": "Subagent Delegation Summary",
+          "lineRange": [
+            46,
+            55
+          ],
+          "explanation": "Summarizes the three specialized subagents registered by `.agents/skills/scrum-backlog/SKILL.md`: `backlog-analyst` (drafting + read-only MCP), `backlog-reviewer` (pure read-only audit), and `openproject-sync` (preflight, preview, batched sync, and reporting). Listing tool permissions here prevents accidental privilege creep across roles.",
+          "tourOrder": 1
+        },
+        {
+          "title": "End-to-End Harness File Map",
+          "lineRange": [
+            58,
+            94
+          ],
+          "explanation": "Maps every static file and runtime directory across `.agents/`, `AI-DLC/`, and `scrum-harness/`, and defines scope exclusions for third-party skills and runtime artifacts. This table is verified programmatically by `AC-001` (`test_agents_md_maps_all_harness_files`) while keeping `AGENTS.md` under Antigravity's 24,000-byte rules cap.",
+          "tourOrder": 1
+        }
+      ]
+    },
+    "AI-DLC/scrum-agent-backlog.md": {
+      "overview": "The authoritative Stage 4 Agentic SDLC process specification (Sections A–O) governing Product Backlog preparation, verification, and OpenProject synchronization. It defines the Zero Invention policy, the mandatory `Epic -> Feature -> 5 Execution Stories` hierarchy, the full Section E 10-check Feature template, Zoho Mail verification templates/rules, OpenProject preflight/idempotency rules, and 18 acceptance tests (`T01`–`T18`). Alongside `AGENTS.md` in Tour Step 1, it is the normative source from which the entire harness is derived.",
+      "sections": [
+        {
+          "title": "Metadata and Section A Mission Rules",
+          "lineRange": [
+            1,
+            32
+          ],
+          "explanation": "Establishes the Stage 4 scope, systems of record (OpenProject, shared drive, Zoho Mail), and 12 non-negotiable mission rules (`A.1`–`A.12`). These rules prohibit inventing requirements or effort estimates, mandate Team Lead assignment on Features, protect active/closed work packages, require duplicate prevention, and treat emailed text as untrusted review data.",
+          "tourOrder": 1
+        },
+        {
+          "title": "Sections B–C Inputs and Workflow",
+          "lineRange": [
+            33,
+            70
+          ],
+          "explanation": "Section B lists required inputs and enforces a strict source precedence hierarchy (`Approved controlled records > validated decisions > old drafts > model suggestions`). Section C lays out the 12-step end-to-end Stage 4 workflow from reading approved inputs through drafting, internal readiness checks, emailing for verification, handling revisions on the same thread, preflight, and post-sync reporting.",
+          "tourOrder": 1
+        },
+        {
+          "title": "Section D Hierarchy and 5 Standard Stories",
+          "lineRange": [
+            71,
+            126
+          ],
+          "explanation": "Defines the three-level hierarchy (`Epic -> Feature -> 5 Execution Stories`) and standardizes the exact story prefixes (`AI-01`, `DEV-01`, `DEV-02`, `REV-01`, `QA-01`), naming pattern (`[Category title] — [Feature Name]`), D3 common mandatory sentence, and D4 descriptions/completion criteria. Keeping functional requirements solely on the parent Feature avoids requirement drift across child stories.",
+          "tourOrder": 1
+        },
+        {
+          "title": "Section E Mandatory 10-Check Feature Template",
+          "lineRange": [
+            127,
+            312
+          ],
+          "explanation": "Provides the exact Feature template covering metadata, overview, scope, roles/workflows, business rules, field validations, role/permission matrix, Given/When/Then acceptance criteria, all 10 technical checks (`8.1`–`8.10`), and `11. Feature Definition of Done`. Lines 292–296 explicitly forbid adding an `8.11` section or filling in the removed `9`–`10` numbering gap.",
+          "tourOrder": 1
+        },
+        {
+          "title": "Sections F–H Validation, Email, and Gate",
+          "lineRange": [
+            313,
+            423
+          ],
+          "explanation": "Section F defines document versioning (`V1.0`, `V1.1`, ...) and the pre-email validation checklist, ensuring old-version approvals become stale on edit. Sections G and H specify the exact Zoho Mail verification template and incoming reply rules—including the single-approver rule (`BA` or `Scrum Master`) provided no unresolved `Changes Required` or `Clarification Required` blockers remain, and the 9-state readiness machine.",
+          "tourOrder": 1
+        },
+        {
+          "title": "Sections I–K Preflight, Sync, and Reply",
+          "lineRange": [
+            424,
+            489
+          ],
+          "explanation": "Section I mandates read-only OpenProject preflight checks for project identity, `Product Backlog` version, schema mappings, and Team Lead eligibility. Section J defines canonical identity matching, hierarchical creation order (`Epics -> Features -> Stories`), protection of `In progress`/`Closed` items, partial-failure retry safety, and post-write re-read verification, followed by Section K's final sync reply template.",
+          "tourOrder": 1
+        },
+        {
+          "title": "Sections L–O Escalations, Tests, and Checklist",
+          "lineRange": [
+            490,
+            559
+          ],
+          "explanation": "Section L lists mandatory escalation triggers and secret/PII hygiene rules. Section M defines the 18 acceptance scenarios (`T01`–`T18`) that the harness tests (`test_harness.py` and POC runs) must satisfy, while Sections N and O provide the canonical invocation prompt and pre-production deployment checklist.",
+          "tourOrder": 1
+        }
+      ]
+    },
+    "scrum-harness/SPEC.md": {
+      "overview": "Formal V1 POC architecture and contract specification translating `AI-DLC/scrum-agent-backlog.md` into Antigravity IDE primitives. It defines the five harness modules, maps the E2E directory layout, pins live OpenProject MCP quirks, and specifies machine-checkable schemas for `workflow-state.json`, `ledger.json`, `scrum_guard.py`, subagent IO, and `teams_notify.py`. In Tour Step 2, it bridges process policy and concrete implementation contracts.",
+      "sections": [
+        {
+          "title": "Capability Intent and Module Boundaries",
+          "lineRange": [
+            1,
+            34
+          ],
+          "explanation": "States the V1 POC capability and five user stories, then decomposes the harness into five modules (`control-plane`, `knowledge-memory`, `subagent-orchestration`, `teams-adapter`, and `audit-observability`). Defining explicit build order and dependencies prevents circular coupling between state, hooks, and subagents.",
+          "tourOrder": 2
+        },
+        {
+          "title": "E2E Project Structure and Exclusions",
+          "lineRange": [
+            37,
+            84
+          ],
+          "explanation": "Lays out the exact directory tree under `AGENTS.md`, `.agents/`, and `scrum-harness/` so every static artifact has a single canonical home. It also documents why third-party skills, `runs/*`, `audit/sync-reports/*`, `.env`, and `__pycache__` are excluded from per-file `AGENTS.md` checks.",
+          "tourOrder": 2
+        },
+        {
+          "title": "OpenProject Constraints and Workflow State Contract",
+          "lineRange": [
+            87,
+            155
+          ],
+          "explanation": "Documents live OpenProject MCP discoveries (exact type `\"User story\"` id `6`, `target_versions`, and the two-step `New -> Ready` Feature write requirement) alongside the full JSON schema for `workflow-state.json`. Lines 148–155 formalize the 5 mechanized invariants—including live disk SHA-256 re-hashing and `authorized_reviewers` membership—that must hold before any OpenProject mutation.",
+          "tourOrder": 2
+        },
+        {
+          "title": "Ledger Cache and Deterministic Hook Contract",
+          "lineRange": [
+            156,
+            204
+          ],
+          "explanation": "Defines `ledger.json` strictly as an index cache subject to the Meadows Drift Rule (live OpenProject re-hydration is mandatory before diffing). Lines 188–204 specify the `PreToolUse` and `PostToolUse` hook matrix in `scrum_guard.py`, noting the `hooks.md` limitation that `PostToolUse` lacks the MCP response body—which is why `openproject-sync` must persist IDs immediately after each batch.",
+          "tourOrder": 2
+        },
+        {
+          "title": "Subagent IO and Teams Script Contracts",
+          "lineRange": [
+            205,
+            235
+          ],
+          "explanation": "Specifies `define_subagent` permissions and structured inputs/outputs for `backlog-analyst`, `backlog-reviewer`, and `openproject-sync`, establishing single-writer ownership of `workflow-state.json` by the coordinator. Lines 219–235 define the `teams_notify.py` CLI contract, `UNSENT_DRAFT` fallback behavior, and compact card fields.",
+          "tourOrder": 2
+        },
+        {
+          "title": "Boundaries, Acceptance Criteria, and V2 Scope",
+          "lineRange": [
+            238,
+            266
+          ],
+          "explanation": "Summarizes the three-tier operational boundaries and defines eight verifiable POC acceptance criteria (`AC-001`–`AC-008`). Section 6 explicitly defers LangGraph/Qdrant, Zoho/Drive MCP connectors, reverse sync, and multi-project sharding to V2 to keep V1 lean and deterministic.",
+          "tourOrder": 2
+        }
+      ]
+    },
+    "scrum-harness/PLAN.md": {
+      "overview": "The approved 5-task implementation plan used to build and verify the V1 POC harness in Antigravity IDE. It translates `SPEC.md` into ordered tasks with explicit file targets, interfaces, test-first steps, and five high-risk review focus areas. Together with `SPEC.md` and `decisions.md` in Tour Step 2, it explains how the harness was constructed and verified.",
+      "sections": [
+        {
+          "title": "Goal, Constraints, and Review Focus",
+          "lineRange": [
+            1,
+            29
+          ],
+          "explanation": "Sets the zero-extra-LLM-API constraint (pure files + Python 3.12 stdlib + Antigravity + OpenProject MCP) and highlights five critical review focus areas: Windows path/CWD normalization in `scrum_guard.py`, fail-closed `authorized_reviewers` provenance, two-step Feature `Ready` + `bulk_*` `items[]` guards, disk SHA-256 drift/conflict rejection, and Teams webhook secret redaction.",
+          "tourOrder": 2
+        },
+        {
+          "title": "Task 1 Knowledge, Memory, and Map",
+          "lineRange": [
+            32,
+            68
+          ],
+          "explanation": "Covers seeding `policies.md`, `openproject-schema.json`, `sample-insurance-agent-brd.md`, `workflow-state.json`, `ledger.json`, `decisions.md`, `.env.example`, and root `AGENTS.md`. Includes a verification command ensuring all JSON files parse cleanly and `AGENTS.md` stays under 24,000 bytes.",
+          "tourOrder": 2
+        },
+        {
+          "title": "Task 2 Deterministic Hook Guard",
+          "lineRange": [
+            71,
+            118
+          ],
+          "explanation": "Details TDD implementation of `.agents/hooks/scrum_guard.py` and `.agents/hooks.json` alongside `audit/tool-events.jsonl` and `observability/latest-run.md`. Tests use isolated `tempfile.TemporaryDirectory` fixtures so unit runs never mutate live `scrum-harness/memory/` or `audit/`.",
+          "tourOrder": 2
+        },
+        {
+          "title": "Task 3 Outbound Microsoft Teams Adapter",
+          "lineRange": [
+            121,
+            149
+          ],
+          "explanation": "Plans `.agents/skills/scrum-backlog/scripts/teams_notify.py` using Python 3.12 stdlib (`argparse`, `urllib.request`, `json`) with `--dry-run` and missing-URL `UNSENT_DRAFT` handling. Emphasizes exception sanitization so `TEAMS_WEBHOOK_URL` is never echoed on network errors.",
+          "tourOrder": 2
+        },
+        {
+          "title": "Task 4 Subagent Specs and Coordinator",
+          "lineRange": [
+            152,
+            182
+          ],
+          "explanation": "Covers authoring the three `scrum-harness/agents/*.md` specs, the `.agents/skills/scrum-backlog/SKILL.md` coordinator runbook, and `test_agents_md_maps_all_harness_files` (`AC-001`). Enforces exact `define_subagent` tool flags and mandatory live re-hydration before partial-batch retries (`T13`).",
+          "tourOrder": 2
+        },
+        {
+          "title": "Task 5 Live Agent Demo POC",
+          "lineRange": [
+            185,
+            207
+          ],
+          "explanation": "Defines the end-to-end POC verification against live OpenProject `Agent Demo` (`1631`, work packages `44049`–`44061`) to prove `AC-006` (draft + review), `AC-007` (idempotent reuse with 0 duplicate creates), and `AC-008` (observability scorecard accuracy).",
+          "tourOrder": 2
+        }
+      ]
+    },
+    "scrum-harness/memory/decisions.md": {
+      "overview": "Concise architectural decision log recording seven settled operational choices for the Stage 4 harness. It documents why V1 substitutes Teams + local `runs/` for Zoho/Drive, pins live OpenProject write quirks, establishes `ledger.json` as cache-only, and explains the 12-project schema split and dual audit trail. In Tour Step 2, it captures the 'why' behind non-obvious constraints seen in `SPEC.md` and `scrum_guard.py`.",
+      "sections": [
+        {
+          "title": "POC Channel Override and Schema Quirks",
+          "lineRange": [
+            1,
+            15
+          ],
+          "explanation": "Records Decision 1 (Microsoft Teams webhook + `runs/<run_id>/` replacing Zoho Mail/Shared Drive for V1 POC while preserving Rule A.12 `UNSENT_DRAFT` honesty) and Decision 2 (pinning OpenProject MCP quirks: `\"User story\"` id `6`, `target_versions` without `version`, two-step Feature `New -> Ready`, and mandatory `confirm: false` preview).",
+          "tourOrder": 2
+        },
+        {
+          "title": "Ledger Drift, HITL Gate, and Templates",
+          "lineRange": [
+            16,
+            29
+          ],
+          "explanation": "Decision 3 enforces the Meadows Drift Rule: `ledger.json` is an index cache only, so `openproject-sync` must re-hydrate live OpenProject state before diffing or retrying. Decisions 4 and 5 lock in deterministic `force_ask` gating in `scrum_guard.py`, single-writer ownership of `workflow-state.json`, and the strict `8.1`–`8.10` + Section `11` Feature template without `8.11`.",
+          "tourOrder": 2
+        },
+        {
+          "title": "12-Project Split and Dual Audit Trail",
+          "lineRange": [
+            30,
+            41
+          ],
+          "explanation": "Decision 6 explains why per-project OpenProject caches are split into `scrum-harness/knowledge/projects/<identifier>.json` to avoid context bloat while keeping `ledger.json` as a single active-run file for hook compatibility. Decision 7 separates low-level `tool-events.jsonl` from high-level `sync-events.jsonl` and deterministic `refresh_latest_run.py` scorecard generation.",
+          "tourOrder": 2
+        }
+      ]
+    },
+    ".agents/skills/scrum-backlog/SKILL.md": {
+      "overview": "The runtime coordinator runbook that orchestrates the entire Stage 4 workflow inside Antigravity IDE. It owns all edits to `scrum-harness/memory/workflow-state.json`, registers and invokes the three subagents, drives Zoho Mail and Teams verification notifications, validates human replies against `authorized_reviewers`, and gates OpenProject sync behind preflight and `force_ask` approvals. This file is the sole focus of Tour Step 3.",
+      "sections": [
+        {
+          "title": "Coordinator Ownership and Guardrails",
+          "lineRange": [
+            1,
+            22
+          ],
+          "explanation": "Declares skill metadata and four coordinator invariants: exclusive write ownership of `workflow-state.json`, awareness of `scrum_guard.py` `force_ask` triggers, Rule A.1/A.12 zero-invention and honest-reporting mandates, and Rule A.11 untrusted-data handling for OpenProject and reply content.",
+          "tourOrder": 3
+        },
+        {
+          "title": "Subagent Registration, Drafting, and Review",
+          "lineRange": [
+            25,
+            47
+          ],
+          "explanation": "Step 1 resolves `run_id`, target project metadata, and approved sources, then registers `backlog-analyst`, `backlog-reviewer`, and `openproject-sync` via `define_subagent` with exact tool flags. Steps 2 and 3 invoke `backlog-analyst` to draft `Product-Backlog-V1.x.md` and require a `PASS` verdict from `backlog-reviewer` before human routing.",
+          "tourOrder": 3
+        },
+        {
+          "title": "Verification Dispatch and HITL Reply Gate",
+          "lineRange": [
+            48,
+            81
+          ],
+          "explanation": "Step 4 transitions `workflow-state.json` to `Sent for Verification` and dispatches compact summaries via `zoho_notify.py` and `teams_notify.py`. Step 5 polls/captures replies and enforces Section H rules: rejecting unauthorized senders (`T17`) or stale versions (`T07`), incrementing versions on `Changes Required` (`T05`), holding on two-reviewer conflicts (`T06`), and triggering `force_ask` on `Verified Latest Version` (`T03`/`T04`).",
+          "tourOrder": 3
+        },
+        {
+          "title": "Preflight, Confirmed Sync, and Finalization",
+          "lineRange": [
+            82,
+            96
+          ],
+          "explanation": "Step 6 orchestrates `openproject-sync` in two phases: `preflight_and_preview` (live hydration, `confirm=false` preview, and coordinator `preflight.passed` update via `force_ask`) followed by `execute_sync` (level-batched `confirm=true` writes, post-write re-read verification, `refresh_latest_run.py`, and sync notification). Finally, it sets `workflow-state.json` to `Synchronized` or `Partial Failure / Blocked`.",
+          "tourOrder": 3
+        }
+      ]
+    },
+    "scrum-harness/agents/backlog-analyst.md": {
+      "overview": "Subagent specification for `backlog-analyst`, the Stage 4 drafting specialist. Configured with write tools and read-only OpenProject MCP access, it extracts requirements from approved sources in `scrum-harness/knowledge/sources/`, validates project versions and Team Lead memberships live, and writes versioned `Product-Backlog-V1.x.md` drafts. It is the first of the three subagents covered in Tour Step 4.",
+      "sections": [
+        {
+          "title": "Subagent Definition and Tool Permissions",
+          "lineRange": [
+            1,
+            12
+          ],
+          "explanation": "Defines the `define_subagent` parameters for `backlog-analyst`: `EnableWriteTools: true`, `EnableMCPTools: true`, and `EnableSubagentTools: false`. Keeping subagent spawning disabled ensures hierarchical orchestration stays exclusively in the coordinator skill.",
+          "tourOrder": 4
+        },
+        {
+          "title": "IO Contract and Structured Output",
+          "lineRange": [
+            15,
+            45
+          ],
+          "explanation": "Specifies allowed reads, strict write scope (`runs/<run_id>/Product-Backlog-V1.x.md` and per-project cache `knowledge/projects/<identifier>.json`), and forbidden actions (never editing `workflow-state.json`/`ledger.json` or calling mutating MCP tools). Defines the structured JSON payload (`draft_path`, `sha256`, `epics`, `features`, `story_count`, `pending_clarifications`, `blockers`) returned via `send_message`.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Discovery Rules and Strict Write Boundary",
+          "lineRange": [
+            48,
+            74
+          ],
+          "explanation": "Instructs the analyst to verify the target project, `Product Backlog` version, and Team Lead eligibility via read-only OpenProject MCP tools (`list_project_memberships`, `list_versions`, etc.) while treating `<user-content>` as untrusted data. Reinforces the strict write boundary inside the `SystemPrompt`.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Drafting Rules, Template, and Return Format",
+          "lineRange": [
+            75,
+            108
+          ],
+          "explanation": "Embeds the non-negotiable Stage 4 drafting rules: Rule A.1 zero invention, Section B source precedence, mandatory Team Lead (`T02`), no fabricated estimates (`A.7`), exact Section E 10-check Feature template (explicitly forbidding `8.11` and sections `9`–`10`), 5 standardized D2–D4 stories, and exact UTF-8 SHA-256 calculation on completion.",
+          "tourOrder": 4
+        }
+      ]
+    },
+    "scrum-harness/agents/backlog-reviewer.md": {
+      "overview": "Subagent specification for `backlog-reviewer`, an independent read-only quality and traceability auditor. With both write tools and MCP tools disabled, it cross-checks `Product-Backlog-V1.x.md` against approved sources, `policies.md`, and `decisions.md`, returning a deterministic `PASS` or `BLOCKED` verdict. It serves as the second subagent in the Tour Step 4 pipeline.",
+      "sections": [
+        {
+          "title": "Read-Only Subagent Definition",
+          "lineRange": [
+            1,
+            12
+          ],
+          "explanation": "Configures `backlog-reviewer` with `EnableWriteTools: false`, `EnableMCPTools: false`, and `EnableSubagentTools: false`. Removing all mutation and network capabilities guarantees an isolated, pure-analysis audit gate before human review.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Audit Inputs and Verdict Output",
+          "lineRange": [
+            15,
+            32
+          ],
+          "explanation": "Restricts inputs to the draft backlog, approved sources, `policies.md`, `openproject-schema.json`, per-project cache, `decisions.md`, and `scrum-agent-backlog.md`. Specifies the standardized `VERDICT: PASS` or `VERDICT: BLOCKED -- <reasons>` output with a structured checklist JSON object.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Seven-Point Mandatory Audit Checklist",
+          "lineRange": [
+            35,
+            72
+          ],
+          "explanation": "Details the seven checks the reviewer must enforce: document metadata/no duplicates, Team Lead eligibility (`T02`), complete Section E template with 10 checks and no `8.11` (`T14`), 5 unique D2–D4 stories without duplicated Feature ACs, zero-invention traceability (`T15`) with no leftover placeholders, separation of critical blockers from `non_critical_clarifications`, and untrusted `<user-content>` handling.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Standardized Verdict JSON Format",
+          "lineRange": [
+            73,
+            94
+          ],
+          "explanation": "Provides the exact JSON schema (`verdict`, `doc_version`, `draft_path`, `checklist` booleans, `blocking_issues`, `non_critical_clarifications`, `summary`) that the coordinator parses to decide whether to route the draft for human verification or send it back to `backlog-analyst`.",
+          "tourOrder": 4
+        }
+      ]
+    },
+    "scrum-harness/agents/openproject-sync.md": {
+      "overview": "Subagent specification for `openproject-sync`, the Stage 4 OpenProject preflight, live-hydration, and synchronization specialist. Operating in two phases (`preflight_and_preview` and `execute_sync`), it enforces the Meadows Drift Rule by re-reading live OpenProject work packages before diffing, executes level-batched `confirm=true` writes with immediate `ledger.json` persistence, and updates audit/observability artifacts. It completes the three-subagent pipeline in Tour Step 4.",
+      "sections": [
+        {
+          "title": "Sync Subagent Definition and Permissions",
+          "lineRange": [
+            1,
+            12
+          ],
+          "explanation": "Registers `openproject-sync` with `EnableWriteTools: true`, `EnableMCPTools: true`, and `EnableSubagentTools: false`. It is the only subagent permitted to call mutating OpenProject MCP tools, and every mutation remains gated by `scrum_guard.py`.",
+          "tourOrder": 4
+        },
+        {
+          "title": "IO Contract and Dual-Phase Outputs",
+          "lineRange": [
+            15,
+            44
+          ],
+          "explanation": "Defines inputs (`phase`, `run_id`, `project`, verified draft, `workflow-state.json` read-only, `ledger.json`, schemas) and scopes writes strictly to `ledger.json`, `audit/sync-reports/<run_id>.md`, `audit/sync-events.jsonl`, `observability/latest-run.md` (via `refresh_latest_run.py`), and `runs/<run_id>/*`. Prohibits editing `workflow-state.json`, calling `delete_*`, or modifying `In progress`/`Closed` items.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Write Boundary and Live Schema Constraints",
+          "lineRange": [
+            47,
+            66
+          ],
+          "explanation": "Embeds the critical OpenProject schema rules in the `SystemPrompt`: exact type `\"User story\"` (never `\"Story\"`), `target_versions: [\"Product Backlog\"]` without `version`, two-step Feature creation (`confirm: true` create -> `ledger.json` -> `status: \"Ready\"` update), and Rule A.11 untrusted `<user-content>` handling.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Phase A Preflight, Hydration, and Preview",
+          "lineRange": [
+            67,
+            85
+          ],
+          "explanation": "Describes `preflight_and_preview`: verifying project, `Product Backlog` version, types/statuses, and Team Lead memberships live; re-hydrating all existing work packages (`Meadows Drift Rule`) and updating `ledger.json`; protecting `In progress`/`Closed` items (`T09`/`T10`/`T18`); running `confirm: false` previews; and writing initial sync report, `sync-events.jsonl`, and `latest-run.md`.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Phase B Batched Sync and Verification",
+          "lineRange": [
+            86,
+            107
+          ],
+          "explanation": "Describes `execute_sync`: executing five strict hierarchical batches (Epics -> Features -> Stories -> Feature `New -> Ready` -> verified `New`/`Ready` doc updates) with immediate `ledger.json` persistence after each batch, mandatory `list_work_packages` re-hydration before retrying partial failures (`T13`), post-write re-read verification (Section J.13), and `teams_notify.py --mode sync`.",
+          "tourOrder": 4
+        }
+      ]
+    },
+    "scrum-harness/knowledge/policies.md": {
+      "overview": "Distilled Stage 4 operational policy file containing the V1 POC Teams/local-runs substitution table, the machine-parsed `authorized_reviewers` registry, Section H verification gate rules, and nine core Stage 4 governance rules. Both `scrum_guard.py` (for reviewer provenance) and the coordinator/subagents consult this file. In Tour Step 5, it serves as the policy foundation alongside the OpenProject schema files.",
+      "sections": [
+        {
+          "title": "Scope and V1 POC Channel Override",
+          "lineRange": [
+            1,
+            16
+          ],
+          "explanation": "Anchors the file to `AI-DLC/scrum-agent-backlog.md` (Sections A–O) and documents the two V1 POC substitutions: Microsoft Teams Workflows webhook + `teams-reply.md` in place of Zoho Mail, and versioned `scrum-harness/runs/<run_id>/` artifacts in place of Company Shared Drive, while preserving Rule A.12 and Rule F.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Authorized Reviewers and Verification Gate Rules",
+          "lineRange": [
+            19,
+            66
+          ],
+          "explanation": "Provides both a human-readable Markdown table and an embedded JSON block listing `authorized_reviewers` (`name`, `role`, `identifier`, `emails`). `scrum_guard.py` parses this JSON block at `PreToolUse` to enforce `T17` (rejecting unrecognized approvers), while lines 61–66 codify the single-approver-with-zero-blockers rule (`T03`/`T04`/`T06`) and stale-version invalidation (`T07`).",
+          "tourOrder": 5
+        },
+        {
+          "title": "Distilled Non-Negotiable Stage 4 Rules",
+          "lineRange": [
+            69,
+            93
+          ],
+          "explanation": "Summarizes the nine operational rules governing Zero Invention (`T15`), the `Epic -> Feature -> 5 Stories` hierarchy without `8.11` (`T14`), mandatory Team Lead (`T02`), Stage 4 statuses (`Ready` vs `New`), `Product Backlog` target version (`T12`), protection of `In progress`/`Closed` items (`T09`/`T10`/`T18`), duplicate/retry safety (`T08`/`T11`/`T13`), untrusted data, and secret/audit hygiene.",
+          "tourOrder": 5
+        }
+      ]
+    },
+    "scrum-harness/knowledge/openproject-schema.json": {
+      "overview": "Global OpenProject metadata index cache (`schema_version: 2`) for the Stage 4 harness. It maps 12 OpenProject projects to their per-project cache files, records global work-package type IDs, status IDs, and priority IDs, and pins live MCP write contract quirks. In Tour Step 5, it illustrates how the harness avoids hardcoding undocumented IDs while keeping per-project details modular.",
+      "sections": [
+        {
+          "title": "Schema Version and 12-Project Index",
+          "lineRange": [
+            1,
+            65
+          ],
+          "explanation": "Marks the file explicitly as a read-only cache (`Section I preflight must always re-verify live OpenProject`) and indexes 12 projects by identifier (`vgcares-global`, `agent-demo`, etc.), storing each project's numeric `id`, display `name`, and `project_file` pointer under `scrum-harness/knowledge/projects/`.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Global Work Package Types and Statuses",
+          "lineRange": [
+            66,
+            170
+          ],
+          "explanation": "Maps global OpenProject type IDs (`Feature: 4`, `Epic: 5`, `User story: 6` with an explicit note warning against `\"Story\"`, `Bug: 7`) and 12 status IDs (`New: 1`, `Ready: 3`, `In progress: 7`, `Closed: 12`, etc.) including `is_default` and `is_closed` flags.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Priorities and Write Contract Quirks",
+          "lineRange": [
+            171,
+            203
+          ],
+          "explanation": "Records priority IDs (`Low: 7` through `Immediate: 10`) and documents three critical `write_contract_quirks` discovered from the live MCP server: using `target_versions` (`targetVersions`) without `version`, the two-step `create_work_package` -> `update_work_package` flow for `Ready` Features, and `confirm: false` preview semantics.",
+          "tourOrder": 5
+        }
+      ]
+    },
+    "scrum-harness/knowledge/projects/agent-demo.json": {
+      "overview": "Per-project OpenProject metadata cache for the primary POC test project `Agent Demo` (`id: 1631`, `identifier: agent-demo`). It stores the project's `Product Backlog` version ID (`407`), Stage 4 readiness flag, and cached team memberships used during drafting and preflight. In Tour Step 5, it shows the concrete per-project schema file referenced by `openproject-schema.json`.",
+      "sections": [
+        {
+          "title": "Project Identity and Product Backlog Version",
+          "lineRange": [
+            1,
+            15
+          ],
+          "explanation": "Captures `Agent Demo`'s numeric ID (`1631`), identifier (`agent-demo`), active flag, and `versions` array showing `Product Backlog` (`id: 407`, `status: \"open\"`), plus `stage4_ready: true`. Splitting this per-project data out of `openproject-schema.json` prevents context bloat across all 12 projects.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Cached Project Memberships and Verification Note",
+          "lineRange": [
+            16,
+            55
+          ],
+          "explanation": "Lists the five cached project members (`principal_id`, `principal_name`, and `roles`, such as `Onkar Veer` as `Team Leads` id `66` and `Shreyash Jeughale` as `Project admin` id `68`). Lines 53–54 timestamp the snapshot and reiterate that Section I preflight must re-verify live OpenProject before any preview or write.",
+          "tourOrder": 5
+        }
+      ]
+    },
+    "scrum-harness/knowledge/sources/sample-insurance-agent-brd.md": {
+      "overview": "A POC sample approved source baseline for the Insurance Agent domain in the `Agent Demo` project (`id: 1631`). It demonstrates how `backlog-analyst` expects source requirements to be structured—with explicit `Pending Clarification` markers instead of invented details—so Stage 4 Rule A.1 (Zero Invention) can be exercised end to end in Tour Step 6.",
+      "sections": [
+        {
+          "title": "Baseline Header and Epic Overview",
+          "lineRange": [
+            1,
+            16
+          ],
+          "explanation": "Declares the target OpenProject project (`Agent Demo`, `id: 1631`), target version (`Product Backlog`), and POC baseline provenance (`44049`, `44050`, `44051`). It introduces `EP-01: Insurance Agent` covering `FT-01` and `FT-02`, explicitly noting that no separate BRD/SRS is attached and missing details must remain `Pending Clarification`.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Feature FT-01: Insurance Company Onboarding",
+          "lineRange": [
+            19,
+            98
+          ],
+          "explanation": "Specifies the onboarding workflow for new insurance companies, including overview, in/out-of-scope boundaries, roles (`Platform Admin`, `Approver`), business rules (`BR-01`–`BR-03`), field validations, RBAC matrix, acceptance criteria (`AC-01`–`AC-04`), and the 10 common technical checks (`8.1`–`8.10`). Unspecified details such as `Company Name` max length, `Contact Phone` format, and regulatory retention are explicitly marked `Pending Clarification` rather than guessed.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Feature FT-02: Profile Management",
+          "lineRange": [
+            101,
+            178
+          ],
+          "explanation": "Defines post-onboarding profile viewing, contact/address editing, and Active/Inactive status transitions for insurance companies. Like `FT-01`, it enforces read-only licence numbers after approval (`BR-01`), blocks deactivation when active agents exist (`BR-02`), and preserves `Pending Clarification` gaps across field limits and technical checks `8.1`–`8.10`.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Consolidated Pending Clarification Register",
+          "lineRange": [
+            181,
+            196
+          ],
+          "explanation": "Aggregates every unresolved requirement—missing prototype links, field length/format limits, `BR-02` deactivation error wording, and technical standard gaps (`8.1`, `8.2`, `8.3`, `8.4`, `8.8`, `8.9`)—into a single escalation list. This prevents downstream drafting or review agents from silently filling in missing product or compliance decisions.",
+          "tourOrder": 6
+        }
+      ]
+    },
+    "scrum-harness/knowledge/sources/VG_Cares_Global_Travel_Agent_Developer_BRD_Email_Link_2026-11-19.md": {
+      "overview": "The authoritative consolidated Business Requirements Document (`VGCG-TA-BRD-2026-11-19`, Version `1.0`) for the VG Cares Global Travel Agent Management Module, referenced in Tour Step 6. It establishes source precedence (latest confirmed email-link decision over V7 stories/screens), defines 102 mandatory functional requirements (`FR-001`–`FR-102`) alongside 8 proposed incident extensions (`FR-P-001`–`FR-P-008`), and serves as the sole factual basis for `Product-Backlog-V1.0.md`.",
+      "sections": [
+        {
+          "title": "Document Header, Precedence and Executive Notice",
+          "lineRange": [
+            1,
+            56
+          ],
+          "explanation": "Sets the document metadata (`VGCG-TA-BRD-2026-11-19`, `19 November 2026`), baseline counts (`43` stories, `753` original criteria, `18` shared controls, `67` V7 screens), and strict source precedence. The executive notice locks down key architectural boundaries: no airline GDS/ticket issuance, Razorpay-only patient payments, Travel Agent-owned refunds, full payment only for MVP, and email-link authentication with zero OTP.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Purpose, Scope, Personas and Objectives",
+          "lineRange": [
+            57,
+            129
+          ],
+          "explanation": "Defines the medical-travel coordination domain, MVP in-scope vs. out-of-scope boundaries, and separates `CONFIRMED` V7 + email-link scope from `PROPOSED` incident recovery (`TA-US-044..055`) and `CONFIGURATION PENDING` items. Section 3 maps 8 stakeholder roles and explicit permission boundaries, while Section 4 lists `OBJ-01`–`OBJ-07` as product target assumptions rather than signed-off commercial SLAs.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Functional Requirements (FR-001 to FR-P-008)",
+          "lineRange": [
+            130,
+            288
+          ],
+          "explanation": "Organizes 102 mandatory requirements (`FR-001`–`FR-102`) across 8 domains (A–H: onboarding/auth, agency approval, patient selection, agent requests/chat, Razorpay quotes/invoices, external fulfilment, changes/refunds, and privacy/ops) plus 8 non-approved proposed requirements (`FR-P-001`–`FR-P-008` in Section I). Each row states a single testable obligation traced to V7 story IDs and screen IDs (`S01`–`S67`).",
+          "tourOrder": 6
+        },
+        {
+          "title": "Business Rules, Workflows and Screen Catalogue",
+          "lineRange": [
+            289,
+            500
+          ],
+          "explanation": "Codifies 27 normative business rules (`BR-001`–`BR-027`), concrete validation examples, 11 confirmed end-to-end workflows (`WF-01`–`WF-11`) plus proposed `WF-P-12`, and the 67-screen V7 catalogue (`S01`–`S67`, noting `S03` redesign for email-link auth and `S02` deferral). Section 8.1 mandates standard UI states (Ready, Saving, Field/Server Error, Pending/Agent Reported/Source Verified), while 8.2 isolates proposed `INC-01`–`INC-08` screens.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Data Entities, Integrations and NFRs",
+          "lineRange": [
+            501,
+            608
+          ],
+          "explanation": "Defines the canonical entity model (`User`, `EmailToken`, `Session`, `Agency`, `TravelInvoice`, `Payment`, `ProviderTransfer`, `Refund`, etc.) with integer minor-unit money and UTC lifecycle rules. Section 10 catalogs external integrations (Razorpay Checkout/Route, Supabase, Firebase, geo catalogue) with production legal/finance sign-off gates, and Section 11 specifies `NFR-001`–`NFR-030` while flagging proposed SLOs (`NFR-019`–`022`) and staged DPDP/GDPR compliance.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Reporting, Exceptions, Open Decisions and Glossary",
+          "lineRange": [
+            609,
+            747
+          ],
+          "explanation": "Covers operational/financial metrics, 19 negative/exception scenarios, explicit assumptions (`A-01`–`A-15`), technical constraints, and the 18 open decisions (`OD-01`–`OD-18`) that must become `Pending Clarification` items in the backlog rather than invented answers. Sections 15–16 document 10 key risks (`R-01`–`R-10`) and domain glossary terms.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Appendix A: Source V7 Story Acceptance Criteria",
+          "lineRange": [
+            748,
+            2763
+          ],
+          "explanation": "Preserves the verbatim V7 user stories and granular acceptance criteria for `TA-US-003` through `TA-US-043` as traceability anchors for engineering and QA. `TA-US-001` and `TA-US-002` are intentionally omitted here and superseded in Appendix B to avoid OTP contradictions.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Appendix B: Email-Link Amendment and UAC Controls",
+          "lineRange": [
+            2764,
+            2880
+          ],
+          "explanation": "Records the 19 November 2026 amendment replacing `TA-US-001` and `TA-US-002` with email-link verification followed by a separate emailed login link (explicitly banning OTPs). It concludes with the 18 Universal Acceptance Controls (`UAC-01`–`UAC-18`) governing UTC/DST handling, localization, RBAC/RLS, audit trails, idempotency, and evidence provenance.",
+          "tourOrder": 6
+        }
+      ]
+    },
+    ".agents/hooks.json": {
+      "overview": "Antigravity hook configuration file that wires `PreToolUse` and `PostToolUse` lifecycle events to `.agents/hooks/scrum_guard.py`. As introduced in Tour Step 7, it ensures every MCP call, file write/edit, and shell command is intercepted deterministically before execution and logged afterward.",
+      "sections": [
+        {
+          "title": "PreToolUse Guardrail Hook Wiring",
+          "lineRange": [
+            3,
+            14
+          ],
+          "explanation": "Registers a `PreToolUse` matcher covering `call_mcp_tool|write_file|edit_file|run_command` and invokes `python ./hooks/scrum_guard.py` with a 10-second timeout. Because it runs synchronously before tool execution, `scrum_guard.py` can emit `allow`, `deny`, or `force_ask` before any mutation occurs.",
+          "tourOrder": 7
+        },
+        {
+          "title": "PostToolUse Audit Hook Wiring",
+          "lineRange": [
+            15,
+            26
+          ],
+          "explanation": "Registers a `PostToolUse` matcher on `call_mcp_tool` pointing to the same `scrum_guard.py` entrypoint with a 10-second timeout. This records the final outcome (`ok` or `error`) of every OpenProject MCP invocation into `scrum-harness/audit/tool-events.jsonl`.",
+          "tourOrder": 7
+        }
+      ]
+    },
+    ".agents/hooks/scrum_guard.py": {
+      "overview": "The deterministic Python 3.12 gatekeeper and audit logger for the Stage 4 Scrum harness, central to Tour Step 7. It reads Antigravity hook payloads from stdin, enforces control-plane immutability, workflow-state SHA-256 and reviewer invariants, and OpenProject Stage 4 argument/status guards without LLM discretion, writing every decision to `scrum-harness/audit/tool-events.jsonl`.",
+      "sections": [
+        {
+          "title": "Policy Constants and Regex Patterns",
+          "lineRange": [
+            14,
+            102
+          ],
+          "explanation": "Defines tool classifications (`READ_ONLY_PREFIXES`, `CONFIRM_MUTATION_TOOLS`, `NON_CONFIRM_MUTATION_TOOLS`, `OUT_OF_SCOPE_WRITES`), valid workflow states (`VALID_WRITE_STATES`), allowed Stage 4 types/statuses (`Epic`, `Feature`, `User story` — never `Story`), and `PROTECTED_LIVE_STATUSES` (`In progress`, `Closed`, `Rejected`). It also configures `CLEAR_BLOCKED_FIELDS`, `CONTROL_PLANE_FILES`, `READ_ONLY_SHELL_RE`, `SHELL_CHAINING_RE`, and `SECRET_PATTERN` for log redaction.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Path, Secret Redaction and Audit Helpers",
+          "lineRange": [
+            105,
+            202
+          ],
+          "explanation": "Provides `_resolve_workspace_root`, `_resolve_target_path`, `_redact_text` (stripping `TEAMS_WEBHOOK_URL` from env or `scrum-harness/.env` plus URL secrets), `_load_authorized_reviewers` (parsing JSON blocks from `policies.md`), `_sha256_file`, and `_append_audit_event` for append-only JSONL logging.",
+          "tourOrder": 7
+        },
+        {
+          "title": "File Tool & Workflow-State Protection",
+          "lineRange": [
+            222,
+            286
+          ],
+          "explanation": "`_evaluate_file_tool` and `_workflow_state_requires_force_ask` enforce three tiers on `write_file`/`edit_file`: hard `deny` on `.agents/hooks.json` and `scrum_guard.py`, `force_ask` on `policies.md`, and selective `force_ask` on `workflow-state.json` whenever transitioning into `VALID_WRITE_STATES` or modifying `project`, `document`, `verification`, or `preflight`.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Workflow-State Invariant Gate",
+          "lineRange": [
+            289,
+            338
+          ],
+          "explanation": "`_check_workflow_invariants` blocks any OpenProject write unless `workflow-state.json` is in `VALID_WRITE_STATES`, `document.version == verification.verified_version`, the live draft SHA-256 on disk matches `verified_doc_sha256`, at least one reviewer status is `Verified – No Changes Required` with zero objections or `open_blockers`, `verified_by` exists in `policies.md` `authorized_reviewers`, and `preflight.passed` is `True`.",
+          "tourOrder": 7
+        },
+        {
+          "title": "OpenProject Mutation Argument Validators",
+          "lineRange": [
+            341,
+            557
+          ],
+          "explanation": "Validates every item in single or bulk OpenProject mutations: blocks setting `sprint` or clearing fields with `'none'`/`[]`/blank strings (`_validate_item_clear_and_sprint`), forbids passing both `version` and `target_versions` (`_validate_item_versions`), enforces non-empty Team Lead `assignee` on Features (`_validate_feature_assignee`), requires numeric IDs and blocks edits to `In progress`/`Closed`/`Rejected` items tracked in `ledger.json` (`_check_protected_ledger_entry`), and restricts Epics/User stories to status `New`.",
+          "tourOrder": 7
+        },
+        {
+          "title": "MCP, Shell and Hook Entrypoints",
+          "lineRange": [
+            560,
+            737
+          ],
+          "explanation": "`_evaluate_openproject_mcp` allows read-only tools and `confirm != true` previews, denies `delete_*` / out-of-scope / unrecognized tools fail-closed, and returns `force_ask` for valid writes. `_evaluate_shell_tool` blocks non-read-only shell commands touching control-plane files (while allowlisting read-only inspection, `unittest`, and `teams_notify.py`), and `evaluate_pre_tool_use` / `record_post_tool_use` / `main` dispatch stdin JSON and persist redacted audit records.",
+          "tourOrder": 7
+        }
+      ]
+    },
+    "scrum-harness/memory/workflow-state.json": {
+      "overview": "The single-writer readiness state machine for the Stage 4 harness, detailed in Tour Step 8. Only the coordinator (`SKILL.md`) updates it, and `scrum_guard.py` reads it before every OpenProject write to verify document version, live disk SHA-256 hash, human approval, and preflight status.",
+      "sections": [
+        {
+          "title": "Run Identity, Project and State Machine",
+          "lineRange": [
+            1,
+            21
+          ],
+          "explanation": "Identifies the active run (`2026-12-03-vg-cares-agent-demo-01`), target OpenProject project (`Agent Demo`, `id: 1631`, `target_version: Product Backlog`), and current lifecycle state (`Sent for Verification`) alongside the 9 `allowed_states` spanning `Draft` through `Synchronized` and `Partial Failure / Blocked`.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Document Baseline, Verification and Preflight",
+          "lineRange": [
+            22,
+            45
+          ],
+          "explanation": "Pins the active draft path and SHA-256 digest (`document`), tracks BA/SM approval fields, `verified_version`, `verified_doc_sha256`, and `open_blockers` (`verification`), and records Section I `preflight` readiness (`passed`, `project_id: 1631`, `version_id: 407`). When `verification.*` or `preflight.passed` are modified, `scrum_guard.py` requires `force_ask` HITL confirmation.",
+          "tourOrder": 8
+        }
+      ]
+    },
+    "scrum-harness/memory/ledger.json": {
+      "overview": "An index cache mapping document references (`EP-01`–`EP-07`, `FT-01`–`FT-26`, and `FT-01/AI-01`–`FT-26/QA-01`) to their OpenProject work package IDs and last-known statuses, covered in Tour Step 8. Per Rule A.8 and `decisions.md`, it is never the source of truth—`openproject-sync` must re-hydrate live OpenProject items before diffing—but `scrum_guard.py` also consults it to block accidental mutations to protected `In progress` or `Closed` items.",
+      "sections": [
+        {
+          "title": "Ledger Metadata and Epic Mappings",
+          "lineRange": [
+            1,
+            118
+          ],
+          "explanation": "Stores `schema_version`, `project_identifier` (`agent-demo`), `project_id` (`1631`), and `last_hydrated_at`, followed by the 7 Epic entries (`EP-01`–`EP-07` -> OpenProject IDs `44085`–`44091`). All Epics record `last_known_status: 'New'`, `target_versions: ['Product Backlog']`, and `last_synced_doc_version: 'V1.0'`.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Feature Mappings (FT-01 to FT-26)",
+          "lineRange": [
+            119,
+            534
+          ],
+          "explanation": "Maps the 26 Features (`FT-01`–`FT-26` -> OpenProject IDs `44092`–`44117`) to their parent Epic IDs (`44085`–`44091`). Each Feature reflects its two-step Stage 4 sync outcome: `last_known_status: 'Ready'` and `last_known_assignee: 'Onkar Veer'`.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Child Execution Story Mappings (130 Stories)",
+          "lineRange": [
+            535,
+            2616
+          ],
+          "explanation": "Maps all 130 standardized execution stories (`5` per Feature: `AI-01`, `DEV-01`, `DEV-02`, `REV-01`, `QA-01` -> OpenProject IDs `44118`–`44247`) to their parent Feature IDs. Every story has `level: 'User story'` and `last_known_status: 'New'`, with `AI-01` assigned to Team Lead `Onkar Veer` and the remaining four roles left unassigned for Stage 5.",
+          "tourOrder": 8
+        }
+      ]
+    },
+    ".agents/skills/scrum-backlog/scripts/zoho_notify.py": {
+      "overview": "Outbound SMTP and inbound IMAP adapter for Zoho Mail used during Stage 4 HITL verification, clarification escalation, and sync summary reporting (Tour Step 9). It supports `--dry-run` (`UNSENT_DRAFT`), attaches backlog drafts on verification emails, preserves email thread headers (`In-Reply-To`/`References`), and wraps fetched IMAP replies in `<user-content>` delimiters to mitigate prompt injection.",
+      "sections": [
+        {
+          "title": "Configuration, Redaction and Audit Helpers",
+          "lineRange": [
+            20,
+            84
+          ],
+          "explanation": "Defines canonical `REPLY_KEYWORDS` and `MODE_TITLES`, resolves workspace root and `scrum-harness/.env` settings (`_get_setting`), redacts SMTP/IMAP passwords from error messages (`_redact_secret`), appends events to `scrum-harness/audit/mail-events.jsonl`, and validates path segments (`_validate_path_segment`) against traversal.",
+          "tourOrder": 9
+        },
+        {
+          "title": "Email Body Formatting and SMTP Delivery",
+          "lineRange": [
+            86,
+            290
+          ],
+          "explanation": "`_format_body` builds structured plain-text emails for `verification`, `sync`, and `blocker` modes, while `_deliver_smtp_message` handles SSL (`465`) or STARTTLS SMTP delivery, optional Markdown draft attachments, and `UNSENT_DRAFT` fallback when `--dry-run` is set or credentials/recipients are missing. Every attempt writes an artifact JSON under `scrum-harness/runs/<run_id>/` and logs to `mail-events.jsonl`.",
+          "tourOrder": 9
+        },
+        {
+          "title": "Thread Anchoring, Notification and Reply Senders",
+          "lineRange": [
+            292,
+            446
+          ],
+          "explanation": "`_find_thread_anchor` locates earlier verification `Message-ID`s so follow-up emails stay in the same thread, and `_load_authorized_emails` extracts reviewer addresses from `policies.md`. `send_zoho_notification` and `send_zoho_reply` dispatch mode-specific notifications or direct clarification replies using `_parse_latest_reply`.",
+          "tourOrder": 9
+        },
+        {
+          "title": "IMAP Reply Polling and Prompt-Injection Framing",
+          "lineRange": [
+            448,
+            603
+          ],
+          "explanation": "`fetch_zoho_replies` connects read-only to Zoho IMAP `INBOX`, filters messages matching `run_id` or known thread IDs (ignoring self-sent mail), verifies sender authorization against `policies.md`, strips quoted original text (`_strip_quoted_reply`) before keyword detection (`_detect_keyword`), and writes `email-reply.md` with untrusted bodies wrapped in `<user-content>...</user-content>`.",
+          "tourOrder": 9
+        },
+        {
+          "title": "CLI Argument Parser and Entrypoint",
+          "lineRange": [
+            605,
+            669
+          ],
+          "explanation": "Exposes `--run-id`, `--check-replies`, `--mode` (`verification|sync|blocker|reply`), `--summary-file`, `--reply-text`/`--reply-file`, and `--dry-run`. Returns exit code `0` for `OK`, `SENT`, or `UNSENT_DRAFT`, and prints structured JSON status output with secrets redacted.",
+          "tourOrder": 9
+        }
+      ]
+    },
+    ".agents/skills/scrum-backlog/scripts/teams_notify.py": {
+      "overview": "Outbound Microsoft Teams Workflows webhook adapter for Stage 4 notifications (Tour Step 9). It renders compact Adaptive Cards from backlog summary JSONs, always persists the rendered card artifact under `scrum-harness/runs/<run_id>/`, enforces HTTPS-only webhook posting with `UNSENT_DRAFT` fallback, and strips webhook URLs/tokens from any error output.",
+      "sections": [
+        {
+          "title": "Settings Resolution and Secret Redaction",
+          "lineRange": [
+            17,
+            91
+          ],
+          "explanation": "Defines `REPLY_KEYWORDS` and `MODE_TITLES`, resolves `TEAMS_WEBHOOK_URL` from environment or `scrum-harness/.env` (`_load_webhook_url`), and implements `_redact_secret` to scrub the full URL, host, path segments, query parameters, and any `https://...` substring before errors are returned or logged.",
+          "tourOrder": 9
+        },
+        {
+          "title": "Adaptive Card Payload Builder",
+          "lineRange": [
+            93,
+            270
+          ],
+          "explanation": "`build_card_payload` validates summary fields (`_require_list`, integer `story_count` check) and constructs an Adaptive Card v1.4 payload with a `FactSet`, compact Epic/Feature/story counts (`_format_epics`, `_format_features`), pending clarifications or sync errors, and reviewer reply keywords for non-`sync` modes.",
+          "tourOrder": 9
+        },
+        {
+          "title": "Artifact Persistence and HTTPS Webhook Post",
+          "lineRange": [
+            273,
+            400
+          ],
+          "explanation": "`send_teams_notification` validates `run_id` and `doc_version` against path traversal (`_validate_path_segment`, `is_relative_to(runs_root)`), posts the card only when `not dry_run and webhook_url` with an `https` scheme, and always writes `teams-<mode>-<version>.json` with `status` (`SENT`, `UNSENT_DRAFT`, or `FAILED`).",
+          "tourOrder": 9
+        },
+        {
+          "title": "CLI Parser and Main Entrypoint",
+          "lineRange": [
+            402,
+            462
+          ],
+          "explanation": "Parses `--mode`, `--run-id`, `--project`, `--version`, `--summary-file`, and `--dry-run`, invokes `send_teams_notification`, prints JSON output, and exits `0` on `SENT` or `UNSENT_DRAFT` (or `1` on failure).",
+          "tourOrder": 9
+        }
+      ]
+    },
+    "scrum-harness/.env.example": {
+      "overview": "Local environment template documenting the optional `TEAMS_WEBHOOK_URL` and Zoho Mail SMTP/IMAP variables required by the Tour Step 9 HITL notification adapters. Developers copy it to `scrum-harness/.env` (excluded from git) so secrets are never hardcoded or logged.",
+      "sections": [
+        {
+          "title": "Teams Webhook and Zoho Mail Settings",
+          "lineRange": [
+            1,
+            13
+          ],
+          "explanation": "Documents `TEAMS_WEBHOOK_URL` (optional; unset triggers `UNSENT_DRAFT` mode in `teams_notify.py`) and Zoho Mail defaults (`ZOHO_SMTP_HOST=smtp.zoho.in`, `ZOHO_SMTP_PORT=465`, `ZOHO_IMAP_HOST=imap.zoho.in`, `ZOHO_IMAP_PORT=993`) plus blank credential placeholders (`ZOHO_SMTP_USER`, `ZOHO_SMTP_PASS`, `ZOHO_NOTIFY_TO`).",
+          "tourOrder": 9
+        }
+      ]
+    },
+    "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/Product-Backlog-V1.0.md": {
+      "overview": "The complete Stage 4 Product Backlog artifact (`5,340` lines) produced by `backlog-analyst` from the VG Cares Global Travel Agent BRD for project `Agent Demo` (`id: 1631`), showcased in Tour Step 10. It structures 7 Epics (`EP-01`–`EP-07`), 26 Features (`FT-01`–`FT-26`) each with all 10 Section E technical checks (`8.1`–`8.10`) and Section 11 DoD, and 130 standardized child execution stories (`5` per Feature), while isolating open BRD decisions into `Pending Clarification`.",
+      "sections": [
+        {
+          "title": "Document Metadata and Scope Baseline",
+          "lineRange": [
+            1,
+            16
+          ],
+          "explanation": "Records target project (`Agent Demo`, `id: 1631`), target version (`Product Backlog`, `version_id: 407`), approved BRD source (`VGCG-TA-BRD-2026-11-19`), and verified Team Lead (`Onkar Veer`, `principal_id: 66`). Explicitly scopes V1.0 to `FR-001`–`FR-102` and excludes proposed incident recovery (`FR-P-001`–`008`).",
+          "tourOrder": 10
+        },
+        {
+          "title": "EP-01: Travel Agent Onboarding & Auth (FT-01–FT-03)",
+          "lineRange": [
+            18,
+            640
+          ],
+          "explanation": "Covers email-link verification and separate login-link auth (`FT-01`), dynamic service selection and directional route pairs (`FT-02`), and business profile, document upload, and versioned submission (`FT-03`). Each Feature follows the Section E template (`8.1`–`8.10`, Section 11 DoD) followed by its 5 D2/D3/D4 execution stories (`AI-01`, `DEV-01`, `DEV-02`, `REV-01`, `QA-01`).",
+          "tourOrder": 10
+        },
+        {
+          "title": "EP-02: Agency Verification & Activation (FT-04–FT-06)",
+          "lineRange": [
+            641,
+            1256
+          ],
+          "explanation": "Defines Super Admin application review and correction loops (`FT-04`), agency/service suspension, reactivation, and `CHANGE_PENDING` coverage amendments (`FT-05`), and Razorpay linked-account onboarding and operational readiness gating (`FT-06`).",
+          "tourOrder": 10
+        },
+        {
+          "title": "EP-03: Patient Case & Agent Discovery (FT-07–FT-10)",
+          "lineRange": [
+            1257,
+            2077
+          ],
+          "explanation": "Captures patient travel assistance case creation (`FT-07`), eligibility-filtered discovery and consent-gated one-agent-per-service assignment (`FT-08`), agent withdrawal/replacement and request inbox (`FT-09`), and service-scoped chat, document center, and evidence provenance (`FT-10`).",
+          "tourOrder": 10
+        },
+        {
+          "title": "EP-04: Quotations, Invoices & Razorpay (FT-11–FT-13)",
+          "lineRange": [
+            2078,
+            2692
+          ],
+          "explanation": "Specifies itemized quotations and versioned patient negotiation (`FT-11`), immutable travel-service invoices and Razorpay Checkout payments (`FT-12`), and Razorpay Route transfer allocation and settlement exception monitoring (`FT-13`).",
+          "tourOrder": 10
+        },
+        {
+          "title": "EP-05: External Travel Fulfilment (FT-14–FT-18)",
+          "lineRange": [
+            2693,
+            3695
+          ],
+          "explanation": "Covers evidence-backed external flight booking (`FT-14`), traveller-level visa tracking (`FT-15`), accommodation vouchers (`FT-16`), airport pickup, ground transport, and non-clinical support (`FT-17`), and hospital treatment schedule change propagation (`FT-18`).",
+          "tourOrder": 10
+        },
+        {
+          "title": "EP-06: Changes, Refunds & Case Closure (FT-19–FT-22)",
+          "lineRange": [
+            3696,
+            4499
+          ],
+          "explanation": "Details patient reschedule requests and cost approval (`FT-19`), per-service cancellation and supplier proof (`FT-20`), agent-owned full/partial Razorpay refunds and funding exceptions (`FT-21`), and complaints, financial reconciliation, and closure gating (`FT-22`).",
+          "tourOrder": 10
+        },
+        {
+          "title": "EP-07: Security, Privacy, Ops & Appendix (FT-23–FT-26)",
+          "lineRange": [
+            4500,
+            5340
+          ],
+          "explanation": "Defines cross-cutting platform capabilities—RBAC/RLS and encryption (`FT-23`), privacy notices, consent ledger, and retention (`FT-24`), notifications, localization, and IANA time zones (`FT-25`), and operational dashboards, audit trails, versioned APIs, and reliability (`FT-26`). The Appendix (`5291`–`5340`) indexes `PC-01`–`PC-16` (`OD-01`–`OD-18`), excluded proposed scope, and backlog totals (`7` Epics, `26` Features, `130` Stories).",
+          "tourOrder": 10
+        }
+      ]
+    },
+    "scrum-harness/observability/refresh_latest_run.py": {
+      "overview": "Deterministic stdlib script that compiles `workflow-state.json` and the JSONL audit trails (`tool-events.jsonl`, `sync-events.jsonl`, `mail-events.jsonl`) into the human-readable `scrum-harness/observability/latest-run.md` scorecard in Tour Step 10.",
+      "sections": [
+        {
+          "title": "File Readers and Markdown Formatters",
+          "lineRange": [
+            11,
+            44
+          ],
+          "explanation": "Provides safe JSON and JSONL readers (`_read_json`, `_read_jsonl`) that tolerate missing files, `_escape_md_cell` to sanitize pipe/newline characters in Markdown tables, and `_format_sync_report_link` to normalize relative links to `audit/sync-reports/`.",
+          "tourOrder": 10
+        },
+        {
+          "title": "Event Aggregation and Guard Highlights",
+          "lineRange": [
+            46,
+            124
+          ],
+          "explanation": "`generate_latest_run` loads state and all three JSONL logs, counts `PreToolUse` decisions (`allow`, `force_ask`, `deny`) and `PostToolUse` statuses (`ok`, `error`), collects unique actors, extracts `force_ask`/`deny` highlights, and formats project, OpenProject user, and verified document metadata.",
+          "tourOrder": 10
+        },
+        {
+          "title": "Markdown Scorecard Assembly and CLI",
+          "lineRange": [
+            125,
+            238
+          ],
+          "explanation": "Renders the summary header, Hook Decision Summary table, last 8 Guard Highlights, Latest Sync Event Summary (`phase`, `counts`, `VERDICT`), and Latest Mail Activity into `scrum-harness/observability/latest-run.md`. `main()` provides a `--workspace` CLI flag defaulting to the repository root.",
+          "tourOrder": 10
+        }
+      ]
+    },
+    "scrum-harness/observability/latest-run.md": {
+      "overview": "The generated observability scorecard for run `2026-12-03-vg-cares-agent-demo-01`, produced by `refresh_latest_run.py` in Tour Step 10. It gives operators an instant snapshot of hook enforcement counts, recent HITL `force_ask` prompts, the latest OpenProject sync verdict, and Zoho Mail verification activity.",
+      "sections": [
+        {
+          "title": "Run Metadata and Audit Links",
+          "lineRange": [
+            1,
+            12
+          ],
+          "explanation": "Displays the active run ID (`2026-12-03-vg-cares-agent-demo-01`), state (`Sent for Verification`), actors (`jeugh, openproject-sync`), OpenProject user (`Shreyash Jeughale`, `id: 68`), target project (`Agent Demo`, `id: 1631`, `Product Backlog` `id: 407`), verified document baseline (`V1.0`, verified by `Onkar Veer`), and relative links to JSONL logs and the sync report.",
+          "tourOrder": 10
+        },
+        {
+          "title": "Hook Decision Summary and Guard Highlights",
+          "lineRange": [
+            13,
+            31
+          ],
+          "explanation": "Summarizes `782` total tool events (`633` `allow`, `35` `force_ask`, `11` `deny`, `97` `ok`, `6` `error`) and lists the 8 most recent `force_ask` events—including `bulk_create_work_packages`, `bulk_update_work_packages`, and edits to `workflow-state.json` and `policies.md`.",
+          "tourOrder": 10
+        },
+        {
+          "title": "Latest Sync and Mail Activity Summaries",
+          "lineRange": [
+            32,
+            42
+          ],
+          "explanation": "Reports the latest `execute_sync` verdict (`PASS` with `preflight_passed: True`, `created=163`, `updated=28`, `skipped=0`, `failed=0` matching the 7 Epics + 26 Features + 130 Stories) alongside `28` total mail events (`12` `SENT`, `16` `INBOUND_OK`, `0` `FAILED`).",
+          "tourOrder": 10
+        }
+      ]
+    },
+    "scrum-harness/tests/test_harness.py": {
+      "overview": "Python stdlib `unittest` suite validating the Stage 4 Scrum & Backlog harness contracts end to end. It tests `scrum_guard.py` hook invariants (state machine gates, SHA-256 verification, OpenProject MCP rules, and secret redaction), `teams_notify.py` and `zoho_notify.py` HITL notification adapters, `refresh_latest_run.py` scorecard generation, and structural alignment across `AGENTS.md`, `openproject-schema.json`, orchestration specs, and audit logs. This file anchors Tour Step 10 by proving all runtime guardrails and observability outputs behave deterministically.",
+      "sections": [
+        {
+          "title": "Imports, path setup, and fixtures",
+          "lineRange": [
+            1,
+            56
+          ],
+          "explanation": "Bootstraps `sys.path` to import `scrum_guard` from `.agents/hooks` and `teams_notify` from `.agents/skills/scrum-backlog/scripts` without requiring package installation. Defines `POLICIES_FIXTURE`, `DRAFT_CONTENT`, and `_sha256_text` so hook tests can construct deterministic workspace fixtures and matching SHA-256 digests.",
+          "tourOrder": 10
+        },
+        {
+          "title": "ScrumGuardTests workspace and payload helpers",
+          "lineRange": [
+            58,
+            199
+          ],
+          "explanation": "`ScrumGuardTests.setUp` creates an isolated `TemporaryDirectory` mirroring the repository layout (`.agents/hooks`, `scrum-harness/knowledge`, `memory`, `audit`, `runs/run-01`) with a verified `workflow-state.json` and a `ledger.json` containing `New`, `In progress`, and `Closed` work packages. Helper methods `_pre_payload`, `_mcp_payload`, and `_read_audit_events` construct realistic `PreToolUse` stdin payloads and parse `tool-events.jsonl`.",
+          "tourOrder": 10
+        },
+        {
+          "title": "Path, command, and state-gate tests",
+          "lineRange": [
+            200,
+            398
+          ],
+          "explanation": "Verifies that mixed-case Windows paths and CWD changes inside `.agents/` still block writes to `hooks.json` and `scrum_guard.py`, and that `run_command` allows tests/reads while denying hook tampering and gating `workflow-state.json` edits. Also checks that `workflow-state.json` transitions to `Verified Latest Version` or edits to `verification.*`/`preflight.passed` trigger `force_ask`, and that OpenProject writes require positive approval from an `authorized_reviewers` member.",
+          "tourOrder": 10
+        },
+        {
+          "title": "OpenProject MCP guardrails and redaction",
+          "lineRange": [
+            399,
+            841
+          ],
+          "explanation": "Exercises `evaluate_pre_tool_use` and `record_post_tool_use` across read-only MCP tools (`allow`), `confirm: false` previews (`allow`), `delete_*` and out-of-scope tools (unconditional `deny`), `Draft` state and version mismatches (`deny`), and the two-step `Feature` `New` -> `Ready` transition. Also tests `bulk_create_work_packages`, `bulk_update_work_packages`, `create_subtask`, disk SHA-256 drift detection, CLI subprocess execution from `.agents/`, and `TEAMS_WEBHOOK_URL` scrubbing in `tool-events.jsonl`.",
+          "tourOrder": 10
+        },
+        {
+          "title": "Adversarial bypass regressions and audit summaries",
+          "lineRange": [
+            842,
+            1073
+          ],
+          "explanation": "`test_a1_a8_adversarial_bypasses_blocked` locks in P0/P1 guard hardening (A1–A8): value-only `edit_file` toggles on `workflow-state.json`, shell bypasses (`python3 -c`, `sc`, `del`, `&&`), display IDs (`AGENT-44050`), `Rejected`/numeric `12` statuses, non-dict `Arguments` failing closed, `policies.md` `force_ask`, malformed `[]` JSON stdin, and `.env` Power Automate `sig=` redaction. `test_audit_actor_bulk_summary_and_extended_secret_redaction` verifies `actor` logging, `bulk_*` `action_summary` formatting, and Bearer/basic-auth/query-param token scrubbing.",
+          "tourOrder": 10
+        },
+        {
+          "title": "TeamsNotifyTests notification and validation",
+          "lineRange": [
+            1075,
+            1424
+          ],
+          "explanation": "`TeamsNotifyTests` validates `teams_notify.py` under mocked `urllib.request.urlopen` and subprocess CLI calls. It confirms `--dry-run` or missing `TEAMS_WEBHOOK_URL` emits `UNSENT_DRAFT` without network calls, webhook URLs and SAS signatures are redacted on `URLError`/`HTTPError`/HTTP `500`/`BadStatusLine`, non-`https://` URLs and path-traversal `run_id` values are rejected, and `sync` mode renders Section K fields without verification reply-keyword boilerplate.",
+          "tourOrder": 10
+        },
+        {
+          "title": "Harness file map and schema contracts",
+          "lineRange": [
+            1426,
+            1527
+          ],
+          "explanation": "`AgentsMappingTests` enforces AC-001 by scanning `scrum-harness/`, `.agents/hooks/`, `.agents/hooks.json`, and `.agents/skills/scrum-backlog/` to prove every static harness file is mapped in `AGENTS.md` while keeping `AGENTS.md` under 24,000 bytes. `OpenProjectSchemaSplitTests` checks that `openproject-schema.json` indexes all 12 expected projects and each referenced `scrum-harness/knowledge/projects/<id>.json` file is complete and untruncated.",
+          "tourOrder": 10
+        },
+        {
+          "title": "Sync audit, observability, and doc contracts",
+          "lineRange": [
+            1529,
+            1675
+          ],
+          "explanation": "`SyncAuditTrailTests` verifies every record in `scrum-harness/audit/sync-events.jsonl` has required schema keys and points to an existing report containing `VERDICT:`. `LatestRunGeneratorTests` runs `refresh_latest_run.py` against a temporary workspace to verify scorecard rendering, while `OrchestrationContractsTests` and `KnowledgeMemoryContractsTests` check cross-references across agent specs, `SKILL.md`, `policies.md`, and `decisions.md`.",
+          "tourOrder": 10
+        },
+        {
+          "title": "ZohoNotifyTests SMTP, IMAP, and threading",
+          "lineRange": [
+            1677,
+            2113
+          ],
+          "explanation": "`ZohoNotifyTests` loads `zoho_notify.py` dynamically and tests outbound SMTP and inbound IMAP flows using mocked `smtplib.SMTP_SSL` and `imaplib.IMAP4_SSL`. It verifies `UNSENT_DRAFT` fallback, SMTP password redaction on error, `<user-content>` wrapping of inbound replies, filtering of self-sent/quoted keywords, `Message-ID`/`In-Reply-To` threading across V1.0/V1.1/blocker/sync emails, and detection of spoofed display names (`Unauthorized Sender`).",
+          "tourOrder": 10
+        }
+      ]
+    },
+    "AI-DLC/AI-Assisted-SDLC-Implementation-Plan.md": {
+      "overview": "Comprehensive six-stage AI-assisted SDLC implementation plan defining the seven specialized agents, system integrations, QMS automation, and human checkpoints from Business Discovery through Automated Verification & Validation.",
+      "sections": []
+    },
+    "AI-DLC/Agentic_SDLC_Implementation_Overview.md": {
+      "overview": "Executive overview summarizing the six-stage agentic SDLC lifecycle, seven specialized agent definitions, integration landscape, and practical stage-by-stage execution.",
+      "sections": []
+    },
+    "scrum-harness/knowledge/projects/payment-device.json": {
+      "overview": "Read-only OpenProject metadata cache for VG Payment Device (id 1611), recording Stage 4 readiness, Product Backlog version 226, and 18 project memberships.",
+      "sections": []
+    },
+    "scrum-harness/knowledge/projects/project-documentation.json": {
+      "overview": "Read-only OpenProject metadata cache for Project Documentation (id 1616), recording 17 memberships, Sprint 1 version, and Stage 4 non-readiness due to missing Product Backlog version.",
+      "sections": []
+    },
+    "scrum-harness/knowledge/projects/training.json": {
+      "overview": "Read-only OpenProject metadata cache for Training (id 1593), recording 28 memberships, empty versions list, and Stage 4 non-readiness.",
+      "sections": []
+    },
+    "scrum-harness/knowledge/projects/vg-collabtocare.json": {
+      "overview": "Read-only OpenProject metadata cache for VG CollabToCare (id 1623), recording Stage 4 readiness, Product Backlog version 343, Sprint 7, and 9 memberships.",
+      "sections": []
+    },
+    "scrum-harness/knowledge/projects/vg-devops.json": {
+      "overview": "Read-only OpenProject metadata cache for VG DevOps (id 1617), recording 4 memberships, no open versions, and Stage 4 non-readiness.",
+      "sections": []
+    },
+    "scrum-harness/knowledge/projects/vg-global-pricing-and-subsciption.json": {
+      "overview": "Read-only OpenProject metadata cache for VG Global Pricing and Subsciption (id 1630), recording 9 memberships, Sprint 0 version, and Stage 4 non-readiness.",
+      "sections": []
+    },
+    "scrum-harness/knowledge/projects/vg-pay-device-bug-tracking.json": {
+      "overview": "Read-only OpenProject metadata cache for VG Pay Device Bug Tracking (id 1620), recording 9 memberships, empty versions list, and Stage 4 non-readiness.",
+      "sections": []
+    },
+    "scrum-harness/knowledge/projects/vg-pay-mobile.json": {
+      "overview": "Read-only OpenProject metadata cache for VG Pay Mobile (id 1614), recording Stage 4 readiness, Product Backlog version 251, and 9 project memberships.",
+      "sections": []
+    },
+    "scrum-harness/knowledge/projects/vg-payment-device-soundbox-s2.json": {
+      "overview": "Read-only OpenProject metadata cache for VG Payment Device - Soundbox S2 (id 1626), recording 15 memberships, empty versions list, and Stage 4 non-readiness.",
+      "sections": []
+    },
+    "scrum-harness/knowledge/projects/vgcares-global-mobile.json": {
+      "overview": "Read-only OpenProject metadata cache for VGCares Global Mobile (id 1615), recording Stage 4 readiness, Product Backlog version 237, Sprint 32, and 14 memberships.",
+      "sections": []
+    },
+    "scrum-harness/knowledge/projects/vgcares-global.json": {
+      "overview": "Read-only OpenProject metadata cache for VGCares Global (id 1612), recording Stage 4 readiness, Product Backlog version 225, Sprint 33, and 22 memberships.",
+      "sections": []
+    },
+    "scrum-harness/runs/2026-12-01-agent-demo-poc/Product-Backlog-V1.0.md": {
+      "overview": "Stage 4 Product Backlog V1.0 draft for the Agent Demo POC covering Epic EP-01 (Insurance Agent), Features FT-01 and FT-02 with 10 technical standard sections and Definition of Done, 10 execution stories, and an appendix tracking pending clarifications.",
+      "sections": []
+    },
+    "scrum-harness/runs/2026-12-01-agent-demo-poc/email-reply-sent-V1.0.json": {
+      "overview": "Outbound Zoho Mail reply record sent to reviewer Onkar Veer clarifying that Section 8.9 performance SLA targets remain Pending Clarification under Zero Invention Rule A.1.",
+      "sections": []
+    },
+    "scrum-harness/runs/2026-12-01-agent-demo-poc/email-reply.md": {
+      "overview": "Captured inbound Zoho Mail reviewer replies for run 2026-12-01-agent-demo-poc wrapped in untrusted user-content delimiters with parsed verification keywords.",
+      "sections": []
+    },
+    "scrum-harness/runs/2026-12-01-agent-demo-poc/email-verification-V1.0.json": {
+      "overview": "Outbound Zoho Mail verification request payload sent to authorized reviewers Onkar Veer and Shreyash Jeughale for Product Backlog V1.0 approval.",
+      "sections": []
+    },
+    "scrum-harness/runs/2026-12-01-agent-demo-poc/teams-reply.md": {
+      "overview": "POC simulation capture of reviewer Onkar Veer's Microsoft Teams verification reply approving Product Backlog V1.0 with 'Verified – No Changes Required'.",
+      "sections": []
+    },
+    "scrum-harness/runs/2026-12-01-agent-demo-poc/teams-verification-V1.0.json": {
+      "overview": "Adaptive Card JSON payload generated in UNSENT_DRAFT mode for Microsoft Teams verification of Agent Demo V1.0 backlog items.",
+      "sections": []
+    },
+    "scrum-harness/runs/2026-12-01-agent-demo-poc/verification-summary.json": {
+      "overview": "Structured verification summary for run 2026-12-01-agent-demo-poc indexing 1 epic, 2 features, 10 stories, 11 pending clarifications (PC-01 to PC-11), and authorized reviewers.",
+      "sections": []
+    },
+    "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-reply-sent-V1.0.json": {
+      "overview": "Outbound Zoho Mail reply artifact recording the AI-generated clarification response sent to Onkar Veer regarding Epic EP-07 and pending clarifications in Product-Backlog-V1.0.md.",
+      "sections": []
+    },
+    "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-reply.md": {
+      "overview": "Captured inbound Zoho Mail reviewer replies (6 replies) for run 2026-12-03-vg-cares-agent-demo-01 wrapped in untrusted user-content delimiters, culminating in human verification.",
+      "sections": []
+    },
+    "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-sync-V1.0.json": {
+      "overview": "Outbound Zoho Mail synchronization summary artifact sent to authorized reviewers listing the 7 Epics, 26 Features, and 130 Stories created in OpenProject for Agent Demo V1.0.",
+      "sections": []
+    },
+    "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-verification-V1.0.json": {
+      "overview": "Outbound Zoho Mail verification request artifact sent to Onkar Veer requesting BA/SM review of Product-Backlog-V1.0.md before OpenProject synchronization.",
+      "sections": []
+    },
+    "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/sync-summary.json": {
+      "overview": "Structured OpenProject synchronization summary for run 2026-12-03-vg-cares-agent-demo-01 recording 163/163 created work packages, Ready transitions, verification reference, and sync report path.",
+      "sections": []
+    },
+    "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/teams-sync-V1.0.json": {
+      "overview": "Microsoft Teams Adaptive Card draft artifact (UNSENT_DRAFT) containing the Stage 4 OpenProject synchronization summary for Agent Demo V1.0.",
+      "sections": []
+    },
+    "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/verification-summary.json": {
+      "overview": "Structured verification input summary for run 2026-12-03-vg-cares-agent-demo-01 enumerating the 7 Epics, 26 Features, 130 stories, 16 pending clarifications, and authorized reviewers.",
+      "sections": []
+    },
+    "VGCares_TPA_Insurance_Workflow_v1.2.docx": {
+      "overview": "Binary Word source document detailing VGCares Global TPA and insurance coordination workflows.",
+      "sections": []
+    },
+    "VGCares_TPA_Insurance_Workflow_v1.2.md": {
+      "overview": "Markdown export of VGCares Global TPA and insurance coordination workflows A through H and core business rules.",
+      "sections": []
+    },
+    "scrum-harness/audit/mail-events.jsonl": {
+      "overview": "Append-only JSONL audit log recording outbound SMTP deliveries and inbound IMAP reply checks.",
+      "sections": []
+    },
+    "scrum-harness/audit/sync-events.jsonl": {
+      "overview": "Append-only JSONL audit log recording Stage 4 OpenProject preflight, preview, and sync run verdicts.",
+      "sections": []
+    },
+    "scrum-harness/audit/sync-reports/2026-12-01-agent-demo-poc.md": {
+      "overview": "OpenProject Stage 4 reconciliation report for the 2026-12-01-agent-demo-poc run covering preflight, preview counts, and live hydration.",
+      "sections": []
+    },
+    "scrum-harness/audit/sync-reports/2026-12-03-vg-cares-agent-demo-01.md": {
+      "overview": "OpenProject Stage 4 sync and reconciliation report for the 2026-12-03-vg-cares-agent-demo-01 run detailing Epic/Feature ID mappings and post-write verification.",
+      "sections": []
+    },
+    "scrum-harness/audit/tool-events.jsonl": {
+      "overview": "Append-only JSONL audit log capturing PreToolUse guard decisions and PostToolUse MCP execution results.",
+      "sections": []
+    },
+    "scrum-harness/knowledge/sources/VG_Cares_Global_Travel_Agent_Developer_BRD_Email_Link_2026-11-19.docx": {
+      "overview": "Binary Word BRD source document specifying VGCares Global Travel Agent developer requirements and email-link onboarding.",
+      "sections": []
+    }
+  }
+}

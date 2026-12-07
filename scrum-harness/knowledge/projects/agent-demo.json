@@ -1,0 +1,55 @@
+{
+  "id": 1631,
+  "name": "Agent Demo",
+  "identifier": "agent-demo",
+  "active": true,
+  "versions": [
+    {
+      "id": 407,
+      "name": "Product Backlog",
+      "status": "open"
+    }
+  ],
+  "product_backlog_version_id": 407,
+  "stage4_ready": true,
+  "memberships_total": 5,
+  "memberships": [
+    {
+      "principal_id": 66,
+      "principal_name": "Onkar Veer",
+      "roles": [
+        "Team Leads"
+      ]
+    },
+    {
+      "principal_id": 68,
+      "principal_name": "Shreyash Jeughale",
+      "roles": [
+        "Project admin"
+      ]
+    },
+    {
+      "principal_id": 69,
+      "principal_name": "Rohan Deshmukh",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 59,
+      "principal_name": "Sarthak Sagar",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 65,
+      "principal_name": "Tushar Kaldate",
+      "roles": [
+        "Member"
+      ]
+    }
+  ],
+  "last_verified_at": "2026-12-03T15:18:33+05:30",
+  "verification_note": "Read-only cache only; Section I preflight must re-verify live OpenProject before any preview or write."
+}

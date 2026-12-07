@@ -1,0 +1,61 @@
+{
+  "id": 1613,
+  "name": "VG Post Pandemic",
+  "identifier": "vg-post-pandemic",
+  "active": true,
+  "versions": [
+    {
+      "id": 232,
+      "name": "Product Backlog",
+      "status": "open"
+    },
+    {
+      "id": 231,
+      "name": "Sprint 1",
+      "status": "locked"
+    }
+  ],
+  "product_backlog_version_id": 232,
+  "stage4_ready": false,
+  "memberships_total": 5,
+  "memberships": [
+    {
+      "principal_id": 70,
+      "principal_name": "Omkar Machale",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 58,
+      "principal_name": "Ruturaj Jarag",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 31,
+      "principal_name": "Deepak Desai",
+      "roles": [
+        "Project admin"
+      ]
+    },
+    {
+      "principal_id": 60,
+      "principal_name": "Amardeep Masal",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 21,
+      "principal_name": "Mrudula Chingale",
+      "roles": [
+        "Member",
+        "Scrum Master"
+      ]
+    }
+  ],
+  "last_verified_at": "2026-12-04T14:11:35+05:30",
+  "verification_note": "Read-only cache only; Section I preflight must re-verify live OpenProject before any preview or write."
+}

@@ -1,0 +1,59 @@
+{
+  "run_id": "2026-12-03-vg-cares-agent-demo-01",
+  "project": "Agent Demo",
+  "doc_version": "V1.0",
+  "draft_path": "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/Product-Backlog-V1.0.md",
+  "epics": [
+    {"doc_ref": "EP-01", "subject": "Travel Agent Onboarding & Email-Link Authentication"},
+    {"doc_ref": "EP-02", "subject": "Agency Verification, Approval, Razorpay Mapping & Activation"},
+    {"doc_ref": "EP-03", "subject": "Patient Travel Case Creation, Agent Discovery & Request Management"},
+    {"doc_ref": "EP-04", "subject": "Quotations, Travel Invoices & Razorpay Payment Processing"},
+    {"doc_ref": "EP-05", "subject": "Externally Executed Travel Fulfilment & Hospital Schedule Propagation"},
+    {"doc_ref": "EP-06", "subject": "Service Changes, Cancellations, Agent-Owned Refunds & Case Closure"},
+    {"doc_ref": "EP-07", "subject": "Platform Security, Privacy, Globalization, Reliability & Operations"}
+  ],
+  "features": [
+    {"doc_ref": "FT-01", "subject": "Email-Link Verification, Secure Login & Applicant Registration Entry", "team_lead": "Onkar Veer", "story_count": 5},
+    {"doc_ref": "FT-02", "subject": "Dynamic Service Selection & Eligibility Configuration", "team_lead": "Onkar Veer", "story_count": 5},
+    {"doc_ref": "FT-03", "subject": "Agency Business Profile, Document Upload & Application Submission", "team_lead": "Onkar Veer", "story_count": 5},
+    {"doc_ref": "FT-04", "subject": "Super Admin Application Queue, Review & Correction Workflow", "team_lead": "Onkar Veer", "story_count": 5},
+    {"doc_ref": "FT-05", "subject": "Agency & Service Suspension, Reactivation & Coverage Amendments", "team_lead": "Onkar Veer", "story_count": 5},
+    {"doc_ref": "FT-06", "subject": "Razorpay Linked-Account Onboarding & Provider Eligibility Activation", "team_lead": "Onkar Veer", "story_count": 5},
+    {"doc_ref": "FT-07", "subject": "Patient Travel Assistance Case Creation & Service Selection", "team_lead": "Onkar Veer", "story_count": 5},
+    {"doc_ref": "FT-08", "subject": "Eligibility-Filtered Agent Discovery & Manual Agent Assignment with Consent", "team_lead": "Onkar Veer", "story_count": 5},
+    {"doc_ref": "FT-09", "subject": "Patient Agent Withdrawal, Replacement & Travel Agent Request Inbox", "team_lead": "Onkar Veer", "story_count": 5},
+    {"doc_ref": "FT-10", "subject": "Service-Scoped Secure Chat, Document Center & Evidence Provenance", "team_lead": "Onkar Veer", "story_count": 5},
+    {"doc_ref": "FT-11", "subject": "Itemized Travel Quotation Creation & Patient Negotiation", "team_lead": "Onkar Veer", "story_count": 5},
+    {"doc_ref": "FT-12", "subject": "Travel-Service Invoice Issuance & Razorpay Checkout Payment", "team_lead": "Onkar Veer", "story_count": 5},
+    {"doc_ref": "FT-13", "subject": "Razorpay Route Transfer Allocation & Settlement Monitoring", "team_lead": "Onkar Veer", "story_count": 5},
+    {"doc_ref": "FT-14", "subject": "External Flight Booking Coordination & Issued Ticket Evidence", "team_lead": "Onkar Veer", "story_count": 5},
+    {"doc_ref": "FT-15", "subject": "Visa Assistance Guidance & Authority Outcome Tracking", "team_lead": "Onkar Veer", "story_count": 5},
+    {"doc_ref": "FT-16", "subject": "External Accommodation Coordination & Confirmation Vouchers", "team_lead": "Onkar Veer", "story_count": 5},
+    {"doc_ref": "FT-17", "subject": "Airport Pickup, Ground Transport & Non-Clinical Medical Support", "team_lead": "Onkar Veer", "story_count": 5},
+    {"doc_ref": "FT-18", "subject": "Hospital Treatment & Admission Schedule Change Propagation", "team_lead": "Onkar Veer", "story_count": 5},
+    {"doc_ref": "FT-19", "subject": "Patient Reschedule Requests & Cost Approval", "team_lead": "Onkar Veer", "story_count": 5},
+    {"doc_ref": "FT-20", "subject": "Individual Service Cancellation & Supplier Proof", "team_lead": "Onkar Veer", "story_count": 5},
+    {"doc_ref": "FT-21", "subject": "Agent-Owned Full & Partial Razorpay Refund Management", "team_lead": "Onkar Veer", "story_count": 5},
+    {"doc_ref": "FT-22", "subject": "Patient Complaints, Financial Reconciliation & Case Closure", "team_lead": "Onkar Veer", "story_count": 5},
+    {"doc_ref": "FT-23", "subject": "Role-Based & Per-Service Access Control (RBAC/RLS) & Data Encryption", "team_lead": "Onkar Veer", "story_count": 5},
+    {"doc_ref": "FT-24", "subject": "Privacy Notices, Consent Ledger, Retention & Individual Rights", "team_lead": "Onkar Veer", "story_count": 5},
+    {"doc_ref": "FT-25", "subject": "Event-Driven Notifications, Localization & Global Time-Zone Handling", "team_lead": "Onkar Veer", "story_count": 5},
+    {"doc_ref": "FT-26", "subject": "Operational Dashboards, Immutable Audit Trail, Versioned APIs & Reliability", "team_lead": "Onkar Veer", "story_count": 5}
+  ],
+  "story_count": 130,
+  "pending_clarifications": [
+    "PC-01..PC-09, PC-11, PC-12 (Critical BRD Section 14.3 Open Decisions OD-01..OD-09, OD-14, OD-16)",
+    "PC-10 (OD-13): Final numeric performance/availability/RPO/RTO targets pending CTO/SRE sign-off",
+    "PC-13 (OD-17): Launch languages and accessibility assistive-technology test matrix",
+    "PC-14 (OD-18): Agency Operator staff sub-account business relationship & RBAC permissions",
+    "PC-15: Approved wireframe/prototype links for V7 Screen Catalogue S01-S67",
+    "PC-16: Geo/country catalogue provider, malware-scan stack, and Firebase push config"
+  ],
+  "authorized_reviewers": [
+    "Shreyash Jeughale",
+    "Onkar Veer",
+    "Mrudula Chingale",
+    "Deepak Desai"
+  ]
+}
+

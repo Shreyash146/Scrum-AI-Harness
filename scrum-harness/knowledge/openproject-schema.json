@@ -1,0 +1,310 @@
+{
+  "schema_version": 2,
+  "instance_note": "OpenProject Community Edition MCP. Types/statuses/workflows configured in Web Admin UI only. Cache only — Section I preflight must always re-verify live OpenProject before any preview or write.",
+  "projects": {
+    "vgcares-global": {
+      "id": 1612,
+      "name": "VGCares Global",
+      "project_file": "scrum-harness/knowledge/projects/vgcares-global.json"
+    },
+    "vgcares-global-mobile": {
+      "id": 1615,
+      "name": "VGCares Global Mobile",
+      "project_file": "scrum-harness/knowledge/projects/vgcares-global-mobile.json"
+    },
+    "vg-pay-mobile": {
+      "id": 1614,
+      "name": "VG Pay Mobile",
+      "project_file": "scrum-harness/knowledge/projects/vg-pay-mobile.json"
+    },
+    "payment-device": {
+      "id": 1611,
+      "name": "VG Payment Device",
+      "project_file": "scrum-harness/knowledge/projects/payment-device.json"
+    },
+    "vg-pay-device-bug-tracking": {
+      "id": 1620,
+      "name": "VG Pay Device Bug Tracking",
+      "project_file": "scrum-harness/knowledge/projects/vg-pay-device-bug-tracking.json"
+    },
+    "vg-payment-device-soundbox-s2": {
+      "id": 1626,
+      "name": "VG Payment Device - Soundbox S2",
+      "project_file": "scrum-harness/knowledge/projects/vg-payment-device-soundbox-s2.json"
+    },
+    "vg-global-pricing-and-subsciption": {
+      "id": 1630,
+      "name": "VG Global Pricing and Subsciption",
+      "project_file": "scrum-harness/knowledge/projects/vg-global-pricing-and-subsciption.json"
+    },
+    "vg-collabtocare": {
+      "id": 1623,
+      "name": "VG CollabToCare",
+      "project_file": "scrum-harness/knowledge/projects/vg-collabtocare.json"
+    },
+    "vg-devops": {
+      "id": 1617,
+      "name": "VG DevOps",
+      "project_file": "scrum-harness/knowledge/projects/vg-devops.json"
+    },
+    "agent-demo": {
+      "id": 1631,
+      "name": "Agent Demo",
+      "project_file": "scrum-harness/knowledge/projects/agent-demo.json"
+    },
+    "project-documentation": {
+      "id": 1616,
+      "name": "Project Documentation",
+      "project_file": "scrum-harness/knowledge/projects/project-documentation.json"
+    },
+    "training": {
+      "id": 1593,
+      "name": "Training",
+      "project_file": "scrum-harness/knowledge/projects/training.json"
+    },
+    "vg-wrd-mobile": {
+      "id": 1629,
+      "name": "VG WRD Mobile",
+      "active": true,
+      "project_file": "scrum-harness/knowledge/projects/vg-wrd-mobile.json"
+    },
+    "vg-product-research-and-innovation": {
+      "id": 1628,
+      "name": "VG Product Research & Innovation",
+      "active": true,
+      "project_file": "scrum-harness/knowledge/projects/vg-product-research-and-innovation.json"
+    },
+    "vg-skool-edge": {
+      "id": 1627,
+      "name": "VG Skool Edge",
+      "active": true,
+      "project_file": "scrum-harness/knowledge/projects/vg-skool-edge.json"
+    },
+    "vg-sales-and-marketing": {
+      "id": 1625,
+      "name": "VG Sales and Marketing",
+      "active": true,
+      "project_file": "scrum-harness/knowledge/projects/vg-sales-and-marketing.json"
+    },
+    "vg-pay-customer-support": {
+      "id": 1624,
+      "name": "VG Pay - Customer Support",
+      "active": true,
+      "project_file": "scrum-harness/knowledge/projects/vg-pay-customer-support.json"
+    },
+    "vg-support-ticketing-system": {
+      "id": 1622,
+      "name": "VG Support - Ticketing System",
+      "active": true,
+      "project_file": "scrum-harness/knowledge/projects/vg-support-ticketing-system.json"
+    },
+    "vishwaguru-ims-mobile": {
+      "id": 1621,
+      "name": "Vishwaguru IMS Mobile",
+      "active": true,
+      "project_file": "scrum-harness/knowledge/projects/vishwaguru-ims-mobile.json"
+    },
+    "bellbird-support": {
+      "id": 1619,
+      "name": "Bellbird Support",
+      "active": true,
+      "project_file": "scrum-harness/knowledge/projects/bellbird-support.json"
+    },
+    "payment-device-inventory": {
+      "id": 1618,
+      "name": "Vishwaguru IMS",
+      "active": true,
+      "project_file": "scrum-harness/knowledge/projects/payment-device-inventory.json"
+    },
+    "vg-post-pandemic": {
+      "id": 1613,
+      "name": "VG Post Pandemic",
+      "active": true,
+      "project_file": "scrum-harness/knowledge/projects/vg-post-pandemic.json"
+    },
+    "vishwaguru-smart-hrms-mobile-app": {
+      "id": 1607,
+      "name": "Vishwaguru Smart HRMS Mobile App",
+      "active": true,
+      "project_file": "scrum-harness/knowledge/projects/vishwaguru-smart-hrms-mobile-app.json"
+    },
+    "vishwaguru-lms": {
+      "id": 1605,
+      "name": "Vishwaguru LMS",
+      "active": true,
+      "project_file": "scrum-harness/knowledge/projects/vishwaguru-lms.json"
+    },
+    "vishwaguru-smart-hr": {
+      "id": 1604,
+      "name": "Vishwaguru Smart HRMS",
+      "active": true,
+      "project_file": "scrum-harness/knowledge/projects/vishwaguru-smart-hr.json"
+    },
+    "vishwaguru-wrd": {
+      "id": 1603,
+      "name": "Vishwaguru WRD",
+      "active": true,
+      "project_file": "scrum-harness/knowledge/projects/vishwaguru-wrd.json"
+    },
+    "vishwaguru-infra": {
+      "id": 1599,
+      "name": "Vishwaguru Infra",
+      "active": true,
+      "project_file": "scrum-harness/knowledge/projects/vishwaguru-infra.json"
+    },
+    "vishwaguru-hr-work": {
+      "id": 1596,
+      "name": "Vishwaguru HR Work",
+      "active": true,
+      "project_file": "scrum-harness/knowledge/projects/vishwaguru-hr-work.json"
+    },
+    "vishwaguru-admin": {
+      "id": 1595,
+      "name": "Vishwaguru Admin",
+      "active": true,
+      "project_file": "scrum-harness/knowledge/projects/vishwaguru-admin.json"
+    },
+    "vg-los": {
+      "id": 1592,
+      "name": "Vishwaguru LOS",
+      "active": true,
+      "project_file": "scrum-harness/knowledge/projects/vg-los.json"
+    }
+  },
+  "types": {
+    "Task": {
+      "id": 1,
+      "name": "Task"
+    },
+    "Milestone": {
+      "id": 2,
+      "name": "Milestone"
+    },
+    "Phase": {
+      "id": 3,
+      "name": "Phase"
+    },
+    "Feature": {
+      "id": 4,
+      "name": "Feature"
+    },
+    "Epic": {
+      "id": 5,
+      "name": "Epic"
+    },
+    "User story": {
+      "id": 6,
+      "name": "User story",
+      "note": "Exact OpenProject type name is \"User story\", NOT \"Story\"."
+    },
+    "Bug": {
+      "id": 7,
+      "name": "Bug"
+    }
+  },
+  "statuses": {
+    "New": {
+      "id": 1,
+      "name": "New",
+      "is_default": true,
+      "is_closed": false
+    },
+    "In specification": {
+      "id": 2,
+      "name": "In specification",
+      "is_default": false,
+      "is_closed": false
+    },
+    "Ready": {
+      "id": 3,
+      "name": "Ready",
+      "is_default": false,
+      "is_closed": false
+    },
+    "To Do": {
+      "id": 6,
+      "name": "To Do",
+      "is_default": false,
+      "is_closed": false
+    },
+    "On hold": {
+      "id": 13,
+      "name": "On hold",
+      "is_default": false,
+      "is_closed": false
+    },
+    "In progress": {
+      "id": 7,
+      "name": "In progress",
+      "is_default": false,
+      "is_closed": false
+    },
+    "Developed": {
+      "id": 8,
+      "name": "Developed",
+      "is_default": false,
+      "is_closed": false
+    },
+    "Testing": {
+      "id": 9,
+      "name": "Testing",
+      "is_default": false,
+      "is_closed": false
+    },
+    "Test failed": {
+      "id": 11,
+      "name": "Test failed",
+      "is_default": false,
+      "is_closed": false
+    },
+    "Closed": {
+      "id": 12,
+      "name": "Closed",
+      "is_default": false,
+      "is_closed": true
+    },
+    "Rejected": {
+      "id": 14,
+      "name": "Rejected",
+      "is_default": false,
+      "is_closed": true
+    },
+    "ReOpen": {
+      "id": 15,
+      "name": "ReOpen",
+      "is_default": false,
+      "is_closed": false
+    }
+  },
+  "priorities": {
+    "Low": {
+      "id": 7,
+      "name": "Low"
+    },
+    "Normal": {
+      "id": 8,
+      "name": "Normal"
+    },
+    "High": {
+      "id": 9,
+      "name": "High"
+    },
+    "Immediate": {
+      "id": 10,
+      "name": "Immediate"
+    }
+  },
+  "write_contract_quirks": {
+    "target_versions_field": {
+      "field": "target_versions",
+      "schema_key": "targetVersions",
+      "rule": "Never pass both `version` and `target_versions` in a single write call."
+    },
+    "create_status_quirk": {
+      "rule": "`create_work_package` and `bulk_create_work_packages` do NOT accept `status`; newly created Features start as `New` and must be transitioned to `Ready` via follow-up `update_work_package` / `bulk_update_work_packages`."
+    },
+    "confirm_preview": {
+      "rule": "`confirm: false` previews without mutating; `confirm: true` writes."
+    }
+  }
+}

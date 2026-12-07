@@ -1,0 +1,2616 @@
+{
+  "schema_version": 1,
+  "project_identifier": "agent-demo",
+  "project_id": 1631,
+  "last_hydrated_at": "2026-12-03T16:42:47+05:30",
+  "items": {
+    "EP-01": {
+      "level": "Epic",
+      "doc_ref": "EP-01",
+      "parent_ref": null,
+      "story_code": null,
+      "openproject_id": 44085,
+      "parent_openproject_id": null,
+      "subject": "Travel Agent Onboarding & Email-Link Authentication",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "EP-02": {
+      "level": "Epic",
+      "doc_ref": "EP-02",
+      "parent_ref": null,
+      "story_code": null,
+      "openproject_id": 44086,
+      "parent_openproject_id": null,
+      "subject": "Agency Verification, Approval, Razorpay Mapping & Activation",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "EP-03": {
+      "level": "Epic",
+      "doc_ref": "EP-03",
+      "parent_ref": null,
+      "story_code": null,
+      "openproject_id": 44087,
+      "parent_openproject_id": null,
+      "subject": "Patient Travel Case Creation, Agent Discovery & Request Management",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "EP-04": {
+      "level": "Epic",
+      "doc_ref": "EP-04",
+      "parent_ref": null,
+      "story_code": null,
+      "openproject_id": 44088,
+      "parent_openproject_id": null,
+      "subject": "Quotations, Travel Invoices & Razorpay Payment Processing",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "EP-05": {
+      "level": "Epic",
+      "doc_ref": "EP-05",
+      "parent_ref": null,
+      "story_code": null,
+      "openproject_id": 44089,
+      "parent_openproject_id": null,
+      "subject": "Externally Executed Travel Fulfilment & Hospital Schedule Propagation",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "EP-06": {
+      "level": "Epic",
+      "doc_ref": "EP-06",
+      "parent_ref": null,
+      "story_code": null,
+      "openproject_id": 44090,
+      "parent_openproject_id": null,
+      "subject": "Service Changes, Cancellations, Agent-Owned Refunds & Case Closure",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "EP-07": {
+      "level": "Epic",
+      "doc_ref": "EP-07",
+      "parent_ref": null,
+      "story_code": null,
+      "openproject_id": 44091,
+      "parent_openproject_id": null,
+      "subject": "Platform Security, Privacy, Globalization, Reliability & Operations",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-01": {
+      "level": "Feature",
+      "doc_ref": "FT-01",
+      "parent_ref": "EP-01",
+      "story_code": null,
+      "openproject_id": 44092,
+      "parent_openproject_id": 44085,
+      "subject": "Email-Link Verification, Secure Login & Applicant Registration Entry",
+      "last_known_status": "Ready",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-02": {
+      "level": "Feature",
+      "doc_ref": "FT-02",
+      "parent_ref": "EP-01",
+      "story_code": null,
+      "openproject_id": 44093,
+      "parent_openproject_id": 44085,
+      "subject": "Dynamic Service Selection & Eligibility Configuration",
+      "last_known_status": "Ready",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-03": {
+      "level": "Feature",
+      "doc_ref": "FT-03",
+      "parent_ref": "EP-01",
+      "story_code": null,
+      "openproject_id": 44094,
+      "parent_openproject_id": 44085,
+      "subject": "Agency Business Profile, Document Upload & Application Submission",
+      "last_known_status": "Ready",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-04": {
+      "level": "Feature",
+      "doc_ref": "FT-04",
+      "parent_ref": "EP-02",
+      "story_code": null,
+      "openproject_id": 44095,
+      "parent_openproject_id": 44086,
+      "subject": "Super Admin Application Queue, Review & Correction Workflow",
+      "last_known_status": "Ready",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-05": {
+      "level": "Feature",
+      "doc_ref": "FT-05",
+      "parent_ref": "EP-02",
+      "story_code": null,
+      "openproject_id": 44096,
+      "parent_openproject_id": 44086,
+      "subject": "Agency & Service Suspension, Reactivation & Coverage Amendments",
+      "last_known_status": "Ready",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-06": {
+      "level": "Feature",
+      "doc_ref": "FT-06",
+      "parent_ref": "EP-02",
+      "story_code": null,
+      "openproject_id": 44097,
+      "parent_openproject_id": 44086,
+      "subject": "Razorpay Linked-Account Onboarding & Provider Eligibility Activation",
+      "last_known_status": "Ready",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-07": {
+      "level": "Feature",
+      "doc_ref": "FT-07",
+      "parent_ref": "EP-03",
+      "story_code": null,
+      "openproject_id": 44098,
+      "parent_openproject_id": 44087,
+      "subject": "Patient Travel Assistance Case Creation & Service Selection",
+      "last_known_status": "Ready",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-08": {
+      "level": "Feature",
+      "doc_ref": "FT-08",
+      "parent_ref": "EP-03",
+      "story_code": null,
+      "openproject_id": 44099,
+      "parent_openproject_id": 44087,
+      "subject": "Eligibility-Filtered Agent Discovery & Manual Agent Assignment with Consent",
+      "last_known_status": "Ready",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-09": {
+      "level": "Feature",
+      "doc_ref": "FT-09",
+      "parent_ref": "EP-03",
+      "story_code": null,
+      "openproject_id": 44100,
+      "parent_openproject_id": 44087,
+      "subject": "Patient Agent Withdrawal, Replacement & Travel Agent Request Inbox",
+      "last_known_status": "Ready",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-10": {
+      "level": "Feature",
+      "doc_ref": "FT-10",
+      "parent_ref": "EP-03",
+      "story_code": null,
+      "openproject_id": 44101,
+      "parent_openproject_id": 44087,
+      "subject": "Service-Scoped Secure Chat, Document Center & Evidence Provenance",
+      "last_known_status": "Ready",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-11": {
+      "level": "Feature",
+      "doc_ref": "FT-11",
+      "parent_ref": "EP-04",
+      "story_code": null,
+      "openproject_id": 44102,
+      "parent_openproject_id": 44088,
+      "subject": "Itemized Travel Quotation Creation & Patient Negotiation",
+      "last_known_status": "Ready",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-12": {
+      "level": "Feature",
+      "doc_ref": "FT-12",
+      "parent_ref": "EP-04",
+      "story_code": null,
+      "openproject_id": 44103,
+      "parent_openproject_id": 44088,
+      "subject": "Travel-Service Invoice Issuance & Razorpay Checkout Payment",
+      "last_known_status": "Ready",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-13": {
+      "level": "Feature",
+      "doc_ref": "FT-13",
+      "parent_ref": "EP-04",
+      "story_code": null,
+      "openproject_id": 44104,
+      "parent_openproject_id": 44088,
+      "subject": "Razorpay Route Transfer Allocation & Settlement Monitoring",
+      "last_known_status": "Ready",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-14": {
+      "level": "Feature",
+      "doc_ref": "FT-14",
+      "parent_ref": "EP-05",
+      "story_code": null,
+      "openproject_id": 44105,
+      "parent_openproject_id": 44089,
+      "subject": "External Flight Booking Coordination & Issued Ticket Evidence",
+      "last_known_status": "Ready",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-15": {
+      "level": "Feature",
+      "doc_ref": "FT-15",
+      "parent_ref": "EP-05",
+      "story_code": null,
+      "openproject_id": 44106,
+      "parent_openproject_id": 44089,
+      "subject": "Visa Assistance Guidance & Authority Outcome Tracking",
+      "last_known_status": "Ready",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-16": {
+      "level": "Feature",
+      "doc_ref": "FT-16",
+      "parent_ref": "EP-05",
+      "story_code": null,
+      "openproject_id": 44107,
+      "parent_openproject_id": 44089,
+      "subject": "External Accommodation Coordination & Confirmation Vouchers",
+      "last_known_status": "Ready",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-17": {
+      "level": "Feature",
+      "doc_ref": "FT-17",
+      "parent_ref": "EP-05",
+      "story_code": null,
+      "openproject_id": 44108,
+      "parent_openproject_id": 44089,
+      "subject": "Airport Pickup, Ground Transport & Non-Clinical Medical Support",
+      "last_known_status": "Ready",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-18": {
+      "level": "Feature",
+      "doc_ref": "FT-18",
+      "parent_ref": "EP-05",
+      "story_code": null,
+      "openproject_id": 44109,
+      "parent_openproject_id": 44089,
+      "subject": "Hospital Treatment & Admission Schedule Change Propagation",
+      "last_known_status": "Ready",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-19": {
+      "level": "Feature",
+      "doc_ref": "FT-19",
+      "parent_ref": "EP-06",
+      "story_code": null,
+      "openproject_id": 44110,
+      "parent_openproject_id": 44090,
+      "subject": "Patient Reschedule Requests & Cost Approval",
+      "last_known_status": "Ready",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-20": {
+      "level": "Feature",
+      "doc_ref": "FT-20",
+      "parent_ref": "EP-06",
+      "story_code": null,
+      "openproject_id": 44111,
+      "parent_openproject_id": 44090,
+      "subject": "Individual Service Cancellation & Supplier Proof",
+      "last_known_status": "Ready",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-21": {
+      "level": "Feature",
+      "doc_ref": "FT-21",
+      "parent_ref": "EP-06",
+      "story_code": null,
+      "openproject_id": 44112,
+      "parent_openproject_id": 44090,
+      "subject": "Agent-Owned Full & Partial Razorpay Refund Management",
+      "last_known_status": "Ready",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-22": {
+      "level": "Feature",
+      "doc_ref": "FT-22",
+      "parent_ref": "EP-06",
+      "story_code": null,
+      "openproject_id": 44113,
+      "parent_openproject_id": 44090,
+      "subject": "Patient Complaints, Financial Reconciliation & Case Closure",
+      "last_known_status": "Ready",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-23": {
+      "level": "Feature",
+      "doc_ref": "FT-23",
+      "parent_ref": "EP-07",
+      "story_code": null,
+      "openproject_id": 44114,
+      "parent_openproject_id": 44091,
+      "subject": "Role-Based & Per-Service Access Control (RBAC/RLS) & Data Encryption",
+      "last_known_status": "Ready",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-24": {
+      "level": "Feature",
+      "doc_ref": "FT-24",
+      "parent_ref": "EP-07",
+      "story_code": null,
+      "openproject_id": 44115,
+      "parent_openproject_id": 44091,
+      "subject": "Privacy Notices, Consent Ledger, Retention & Individual Rights",
+      "last_known_status": "Ready",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-25": {
+      "level": "Feature",
+      "doc_ref": "FT-25",
+      "parent_ref": "EP-07",
+      "story_code": null,
+      "openproject_id": 44116,
+      "parent_openproject_id": 44091,
+      "subject": "Event-Driven Notifications, Localization & Global Time-Zone Handling",
+      "last_known_status": "Ready",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-26": {
+      "level": "Feature",
+      "doc_ref": "FT-26",
+      "parent_ref": "EP-07",
+      "story_code": null,
+      "openproject_id": 44117,
+      "parent_openproject_id": 44091,
+      "subject": "Operational Dashboards, Immutable Audit Trail, Versioned APIs & Reliability",
+      "last_known_status": "Ready",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-01/AI-01": {
+      "level": "User story",
+      "doc_ref": "FT-01/AI-01",
+      "parent_ref": "FT-01",
+      "story_code": "AI-01",
+      "openproject_id": 44118,
+      "parent_openproject_id": 44092,
+      "subject": "AI-Assisted Implementation — Email-Link Verification, Secure Login & Applicant Registration Entry",
+      "last_known_status": "New",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-01/DEV-01": {
+      "level": "User story",
+      "doc_ref": "FT-01/DEV-01",
+      "parent_ref": "FT-01",
+      "story_code": "DEV-01",
+      "openproject_id": 44119,
+      "parent_openproject_id": 44092,
+      "subject": "AC Verification & Gap Analysis — Email-Link Verification, Secure Login & Applicant Registration Entry",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-01/DEV-02": {
+      "level": "User story",
+      "doc_ref": "FT-01/DEV-02",
+      "parent_ref": "FT-01",
+      "story_code": "DEV-02",
+      "openproject_id": 44120,
+      "parent_openproject_id": 44092,
+      "subject": "Gap Fixes & Unit Testing — Email-Link Verification, Secure Login & Applicant Registration Entry",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-01/REV-01": {
+      "level": "User story",
+      "doc_ref": "FT-01/REV-01",
+      "parent_ref": "FT-01",
+      "story_code": "REV-01",
+      "openproject_id": 44121,
+      "parent_openproject_id": 44092,
+      "subject": "Code Review & Quality Checks — Email-Link Verification, Secure Login & Applicant Registration Entry",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-01/QA-01": {
+      "level": "User story",
+      "doc_ref": "FT-01/QA-01",
+      "parent_ref": "FT-01",
+      "story_code": "QA-01",
+      "openproject_id": 44122,
+      "parent_openproject_id": 44092,
+      "subject": "QA Verification — Email-Link Verification, Secure Login & Applicant Registration Entry",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-02/AI-01": {
+      "level": "User story",
+      "doc_ref": "FT-02/AI-01",
+      "parent_ref": "FT-02",
+      "story_code": "AI-01",
+      "openproject_id": 44123,
+      "parent_openproject_id": 44093,
+      "subject": "AI-Assisted Implementation — Dynamic Service Selection & Eligibility Configuration",
+      "last_known_status": "New",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-02/DEV-01": {
+      "level": "User story",
+      "doc_ref": "FT-02/DEV-01",
+      "parent_ref": "FT-02",
+      "story_code": "DEV-01",
+      "openproject_id": 44124,
+      "parent_openproject_id": 44093,
+      "subject": "AC Verification & Gap Analysis — Dynamic Service Selection & Eligibility Configuration",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-02/DEV-02": {
+      "level": "User story",
+      "doc_ref": "FT-02/DEV-02",
+      "parent_ref": "FT-02",
+      "story_code": "DEV-02",
+      "openproject_id": 44125,
+      "parent_openproject_id": 44093,
+      "subject": "Gap Fixes & Unit Testing — Dynamic Service Selection & Eligibility Configuration",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-02/REV-01": {
+      "level": "User story",
+      "doc_ref": "FT-02/REV-01",
+      "parent_ref": "FT-02",
+      "story_code": "REV-01",
+      "openproject_id": 44126,
+      "parent_openproject_id": 44093,
+      "subject": "Code Review & Quality Checks — Dynamic Service Selection & Eligibility Configuration",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-02/QA-01": {
+      "level": "User story",
+      "doc_ref": "FT-02/QA-01",
+      "parent_ref": "FT-02",
+      "story_code": "QA-01",
+      "openproject_id": 44127,
+      "parent_openproject_id": 44093,
+      "subject": "QA Verification — Dynamic Service Selection & Eligibility Configuration",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-03/AI-01": {
+      "level": "User story",
+      "doc_ref": "FT-03/AI-01",
+      "parent_ref": "FT-03",
+      "story_code": "AI-01",
+      "openproject_id": 44128,
+      "parent_openproject_id": 44094,
+      "subject": "AI-Assisted Implementation — Agency Business Profile, Document Upload & Application Submission",
+      "last_known_status": "New",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-03/DEV-01": {
+      "level": "User story",
+      "doc_ref": "FT-03/DEV-01",
+      "parent_ref": "FT-03",
+      "story_code": "DEV-01",
+      "openproject_id": 44129,
+      "parent_openproject_id": 44094,
+      "subject": "AC Verification & Gap Analysis — Agency Business Profile, Document Upload & Application Submission",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-03/DEV-02": {
+      "level": "User story",
+      "doc_ref": "FT-03/DEV-02",
+      "parent_ref": "FT-03",
+      "story_code": "DEV-02",
+      "openproject_id": 44130,
+      "parent_openproject_id": 44094,
+      "subject": "Gap Fixes & Unit Testing — Agency Business Profile, Document Upload & Application Submission",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-03/REV-01": {
+      "level": "User story",
+      "doc_ref": "FT-03/REV-01",
+      "parent_ref": "FT-03",
+      "story_code": "REV-01",
+      "openproject_id": 44131,
+      "parent_openproject_id": 44094,
+      "subject": "Code Review & Quality Checks — Agency Business Profile, Document Upload & Application Submission",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-03/QA-01": {
+      "level": "User story",
+      "doc_ref": "FT-03/QA-01",
+      "parent_ref": "FT-03",
+      "story_code": "QA-01",
+      "openproject_id": 44132,
+      "parent_openproject_id": 44094,
+      "subject": "QA Verification — Agency Business Profile, Document Upload & Application Submission",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-04/AI-01": {
+      "level": "User story",
+      "doc_ref": "FT-04/AI-01",
+      "parent_ref": "FT-04",
+      "story_code": "AI-01",
+      "openproject_id": 44133,
+      "parent_openproject_id": 44095,
+      "subject": "AI-Assisted Implementation — Super Admin Application Queue, Review & Correction Workflow",
+      "last_known_status": "New",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-04/DEV-01": {
+      "level": "User story",
+      "doc_ref": "FT-04/DEV-01",
+      "parent_ref": "FT-04",
+      "story_code": "DEV-01",
+      "openproject_id": 44134,
+      "parent_openproject_id": 44095,
+      "subject": "AC Verification & Gap Analysis — Super Admin Application Queue, Review & Correction Workflow",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-04/DEV-02": {
+      "level": "User story",
+      "doc_ref": "FT-04/DEV-02",
+      "parent_ref": "FT-04",
+      "story_code": "DEV-02",
+      "openproject_id": 44135,
+      "parent_openproject_id": 44095,
+      "subject": "Gap Fixes & Unit Testing — Super Admin Application Queue, Review & Correction Workflow",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-04/REV-01": {
+      "level": "User story",
+      "doc_ref": "FT-04/REV-01",
+      "parent_ref": "FT-04",
+      "story_code": "REV-01",
+      "openproject_id": 44136,
+      "parent_openproject_id": 44095,
+      "subject": "Code Review & Quality Checks — Super Admin Application Queue, Review & Correction Workflow",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-04/QA-01": {
+      "level": "User story",
+      "doc_ref": "FT-04/QA-01",
+      "parent_ref": "FT-04",
+      "story_code": "QA-01",
+      "openproject_id": 44137,
+      "parent_openproject_id": 44095,
+      "subject": "QA Verification — Super Admin Application Queue, Review & Correction Workflow",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-05/AI-01": {
+      "level": "User story",
+      "doc_ref": "FT-05/AI-01",
+      "parent_ref": "FT-05",
+      "story_code": "AI-01",
+      "openproject_id": 44138,
+      "parent_openproject_id": 44096,
+      "subject": "AI-Assisted Implementation — Agency & Service Suspension, Reactivation & Coverage Amendments",
+      "last_known_status": "New",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-05/DEV-01": {
+      "level": "User story",
+      "doc_ref": "FT-05/DEV-01",
+      "parent_ref": "FT-05",
+      "story_code": "DEV-01",
+      "openproject_id": 44139,
+      "parent_openproject_id": 44096,
+      "subject": "AC Verification & Gap Analysis — Agency & Service Suspension, Reactivation & Coverage Amendments",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-05/DEV-02": {
+      "level": "User story",
+      "doc_ref": "FT-05/DEV-02",
+      "parent_ref": "FT-05",
+      "story_code": "DEV-02",
+      "openproject_id": 44140,
+      "parent_openproject_id": 44096,
+      "subject": "Gap Fixes & Unit Testing — Agency & Service Suspension, Reactivation & Coverage Amendments",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-05/REV-01": {
+      "level": "User story",
+      "doc_ref": "FT-05/REV-01",
+      "parent_ref": "FT-05",
+      "story_code": "REV-01",
+      "openproject_id": 44141,
+      "parent_openproject_id": 44096,
+      "subject": "Code Review & Quality Checks — Agency & Service Suspension, Reactivation & Coverage Amendments",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-05/QA-01": {
+      "level": "User story",
+      "doc_ref": "FT-05/QA-01",
+      "parent_ref": "FT-05",
+      "story_code": "QA-01",
+      "openproject_id": 44142,
+      "parent_openproject_id": 44096,
+      "subject": "QA Verification — Agency & Service Suspension, Reactivation & Coverage Amendments",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-06/AI-01": {
+      "level": "User story",
+      "doc_ref": "FT-06/AI-01",
+      "parent_ref": "FT-06",
+      "story_code": "AI-01",
+      "openproject_id": 44143,
+      "parent_openproject_id": 44097,
+      "subject": "AI-Assisted Implementation — Razorpay Linked-Account Onboarding & Provider Eligibility Activation",
+      "last_known_status": "New",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-06/DEV-01": {
+      "level": "User story",
+      "doc_ref": "FT-06/DEV-01",
+      "parent_ref": "FT-06",
+      "story_code": "DEV-01",
+      "openproject_id": 44144,
+      "parent_openproject_id": 44097,
+      "subject": "AC Verification & Gap Analysis — Razorpay Linked-Account Onboarding & Provider Eligibility Activation",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-06/DEV-02": {
+      "level": "User story",
+      "doc_ref": "FT-06/DEV-02",
+      "parent_ref": "FT-06",
+      "story_code": "DEV-02",
+      "openproject_id": 44145,
+      "parent_openproject_id": 44097,
+      "subject": "Gap Fixes & Unit Testing — Razorpay Linked-Account Onboarding & Provider Eligibility Activation",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-06/REV-01": {
+      "level": "User story",
+      "doc_ref": "FT-06/REV-01",
+      "parent_ref": "FT-06",
+      "story_code": "REV-01",
+      "openproject_id": 44146,
+      "parent_openproject_id": 44097,
+      "subject": "Code Review & Quality Checks — Razorpay Linked-Account Onboarding & Provider Eligibility Activation",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-06/QA-01": {
+      "level": "User story",
+      "doc_ref": "FT-06/QA-01",
+      "parent_ref": "FT-06",
+      "story_code": "QA-01",
+      "openproject_id": 44147,
+      "parent_openproject_id": 44097,
+      "subject": "QA Verification — Razorpay Linked-Account Onboarding & Provider Eligibility Activation",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-07/AI-01": {
+      "level": "User story",
+      "doc_ref": "FT-07/AI-01",
+      "parent_ref": "FT-07",
+      "story_code": "AI-01",
+      "openproject_id": 44148,
+      "parent_openproject_id": 44098,
+      "subject": "AI-Assisted Implementation — Patient Travel Assistance Case Creation & Service Selection",
+      "last_known_status": "New",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-07/DEV-01": {
+      "level": "User story",
+      "doc_ref": "FT-07/DEV-01",
+      "parent_ref": "FT-07",
+      "story_code": "DEV-01",
+      "openproject_id": 44149,
+      "parent_openproject_id": 44098,
+      "subject": "AC Verification & Gap Analysis — Patient Travel Assistance Case Creation & Service Selection",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-07/DEV-02": {
+      "level": "User story",
+      "doc_ref": "FT-07/DEV-02",
+      "parent_ref": "FT-07",
+      "story_code": "DEV-02",
+      "openproject_id": 44150,
+      "parent_openproject_id": 44098,
+      "subject": "Gap Fixes & Unit Testing — Patient Travel Assistance Case Creation & Service Selection",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-07/REV-01": {
+      "level": "User story",
+      "doc_ref": "FT-07/REV-01",
+      "parent_ref": "FT-07",
+      "story_code": "REV-01",
+      "openproject_id": 44151,
+      "parent_openproject_id": 44098,
+      "subject": "Code Review & Quality Checks — Patient Travel Assistance Case Creation & Service Selection",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-07/QA-01": {
+      "level": "User story",
+      "doc_ref": "FT-07/QA-01",
+      "parent_ref": "FT-07",
+      "story_code": "QA-01",
+      "openproject_id": 44152,
+      "parent_openproject_id": 44098,
+      "subject": "QA Verification — Patient Travel Assistance Case Creation & Service Selection",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-08/AI-01": {
+      "level": "User story",
+      "doc_ref": "FT-08/AI-01",
+      "parent_ref": "FT-08",
+      "story_code": "AI-01",
+      "openproject_id": 44153,
+      "parent_openproject_id": 44099,
+      "subject": "AI-Assisted Implementation — Eligibility-Filtered Agent Discovery & Manual Agent Assignment with Consent",
+      "last_known_status": "New",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-08/DEV-01": {
+      "level": "User story",
+      "doc_ref": "FT-08/DEV-01",
+      "parent_ref": "FT-08",
+      "story_code": "DEV-01",
+      "openproject_id": 44154,
+      "parent_openproject_id": 44099,
+      "subject": "AC Verification & Gap Analysis — Eligibility-Filtered Agent Discovery & Manual Agent Assignment with Consent",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-08/DEV-02": {
+      "level": "User story",
+      "doc_ref": "FT-08/DEV-02",
+      "parent_ref": "FT-08",
+      "story_code": "DEV-02",
+      "openproject_id": 44155,
+      "parent_openproject_id": 44099,
+      "subject": "Gap Fixes & Unit Testing — Eligibility-Filtered Agent Discovery & Manual Agent Assignment with Consent",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-08/REV-01": {
+      "level": "User story",
+      "doc_ref": "FT-08/REV-01",
+      "parent_ref": "FT-08",
+      "story_code": "REV-01",
+      "openproject_id": 44156,
+      "parent_openproject_id": 44099,
+      "subject": "Code Review & Quality Checks — Eligibility-Filtered Agent Discovery & Manual Agent Assignment with Consent",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-08/QA-01": {
+      "level": "User story",
+      "doc_ref": "FT-08/QA-01",
+      "parent_ref": "FT-08",
+      "story_code": "QA-01",
+      "openproject_id": 44157,
+      "parent_openproject_id": 44099,
+      "subject": "QA Verification — Eligibility-Filtered Agent Discovery & Manual Agent Assignment with Consent",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-09/AI-01": {
+      "level": "User story",
+      "doc_ref": "FT-09/AI-01",
+      "parent_ref": "FT-09",
+      "story_code": "AI-01",
+      "openproject_id": 44158,
+      "parent_openproject_id": 44100,
+      "subject": "AI-Assisted Implementation — Patient Agent Withdrawal, Replacement & Travel Agent Request Inbox",
+      "last_known_status": "New",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-09/DEV-01": {
+      "level": "User story",
+      "doc_ref": "FT-09/DEV-01",
+      "parent_ref": "FT-09",
+      "story_code": "DEV-01",
+      "openproject_id": 44159,
+      "parent_openproject_id": 44100,
+      "subject": "AC Verification & Gap Analysis — Patient Agent Withdrawal, Replacement & Travel Agent Request Inbox",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-09/DEV-02": {
+      "level": "User story",
+      "doc_ref": "FT-09/DEV-02",
+      "parent_ref": "FT-09",
+      "story_code": "DEV-02",
+      "openproject_id": 44160,
+      "parent_openproject_id": 44100,
+      "subject": "Gap Fixes & Unit Testing — Patient Agent Withdrawal, Replacement & Travel Agent Request Inbox",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-09/REV-01": {
+      "level": "User story",
+      "doc_ref": "FT-09/REV-01",
+      "parent_ref": "FT-09",
+      "story_code": "REV-01",
+      "openproject_id": 44161,
+      "parent_openproject_id": 44100,
+      "subject": "Code Review & Quality Checks — Patient Agent Withdrawal, Replacement & Travel Agent Request Inbox",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-09/QA-01": {
+      "level": "User story",
+      "doc_ref": "FT-09/QA-01",
+      "parent_ref": "FT-09",
+      "story_code": "QA-01",
+      "openproject_id": 44162,
+      "parent_openproject_id": 44100,
+      "subject": "QA Verification — Patient Agent Withdrawal, Replacement & Travel Agent Request Inbox",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-10/AI-01": {
+      "level": "User story",
+      "doc_ref": "FT-10/AI-01",
+      "parent_ref": "FT-10",
+      "story_code": "AI-01",
+      "openproject_id": 44163,
+      "parent_openproject_id": 44101,
+      "subject": "AI-Assisted Implementation — Service-Scoped Secure Chat, Document Center & Evidence Provenance",
+      "last_known_status": "New",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-10/DEV-01": {
+      "level": "User story",
+      "doc_ref": "FT-10/DEV-01",
+      "parent_ref": "FT-10",
+      "story_code": "DEV-01",
+      "openproject_id": 44164,
+      "parent_openproject_id": 44101,
+      "subject": "AC Verification & Gap Analysis — Service-Scoped Secure Chat, Document Center & Evidence Provenance",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-10/DEV-02": {
+      "level": "User story",
+      "doc_ref": "FT-10/DEV-02",
+      "parent_ref": "FT-10",
+      "story_code": "DEV-02",
+      "openproject_id": 44165,
+      "parent_openproject_id": 44101,
+      "subject": "Gap Fixes & Unit Testing — Service-Scoped Secure Chat, Document Center & Evidence Provenance",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-10/REV-01": {
+      "level": "User story",
+      "doc_ref": "FT-10/REV-01",
+      "parent_ref": "FT-10",
+      "story_code": "REV-01",
+      "openproject_id": 44166,
+      "parent_openproject_id": 44101,
+      "subject": "Code Review & Quality Checks — Service-Scoped Secure Chat, Document Center & Evidence Provenance",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-10/QA-01": {
+      "level": "User story",
+      "doc_ref": "FT-10/QA-01",
+      "parent_ref": "FT-10",
+      "story_code": "QA-01",
+      "openproject_id": 44167,
+      "parent_openproject_id": 44101,
+      "subject": "QA Verification — Service-Scoped Secure Chat, Document Center & Evidence Provenance",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-11/AI-01": {
+      "level": "User story",
+      "doc_ref": "FT-11/AI-01",
+      "parent_ref": "FT-11",
+      "story_code": "AI-01",
+      "openproject_id": 44168,
+      "parent_openproject_id": 44102,
+      "subject": "AI-Assisted Implementation — Itemized Travel Quotation Creation & Patient Negotiation",
+      "last_known_status": "New",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-11/DEV-01": {
+      "level": "User story",
+      "doc_ref": "FT-11/DEV-01",
+      "parent_ref": "FT-11",
+      "story_code": "DEV-01",
+      "openproject_id": 44169,
+      "parent_openproject_id": 44102,
+      "subject": "AC Verification & Gap Analysis — Itemized Travel Quotation Creation & Patient Negotiation",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-11/DEV-02": {
+      "level": "User story",
+      "doc_ref": "FT-11/DEV-02",
+      "parent_ref": "FT-11",
+      "story_code": "DEV-02",
+      "openproject_id": 44170,
+      "parent_openproject_id": 44102,
+      "subject": "Gap Fixes & Unit Testing — Itemized Travel Quotation Creation & Patient Negotiation",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-11/REV-01": {
+      "level": "User story",
+      "doc_ref": "FT-11/REV-01",
+      "parent_ref": "FT-11",
+      "story_code": "REV-01",
+      "openproject_id": 44171,
+      "parent_openproject_id": 44102,
+      "subject": "Code Review & Quality Checks — Itemized Travel Quotation Creation & Patient Negotiation",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-11/QA-01": {
+      "level": "User story",
+      "doc_ref": "FT-11/QA-01",
+      "parent_ref": "FT-11",
+      "story_code": "QA-01",
+      "openproject_id": 44172,
+      "parent_openproject_id": 44102,
+      "subject": "QA Verification — Itemized Travel Quotation Creation & Patient Negotiation",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-12/AI-01": {
+      "level": "User story",
+      "doc_ref": "FT-12/AI-01",
+      "parent_ref": "FT-12",
+      "story_code": "AI-01",
+      "openproject_id": 44173,
+      "parent_openproject_id": 44103,
+      "subject": "AI-Assisted Implementation — Travel-Service Invoice Issuance & Razorpay Checkout Payment",
+      "last_known_status": "New",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-12/DEV-01": {
+      "level": "User story",
+      "doc_ref": "FT-12/DEV-01",
+      "parent_ref": "FT-12",
+      "story_code": "DEV-01",
+      "openproject_id": 44174,
+      "parent_openproject_id": 44103,
+      "subject": "AC Verification & Gap Analysis — Travel-Service Invoice Issuance & Razorpay Checkout Payment",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-12/DEV-02": {
+      "level": "User story",
+      "doc_ref": "FT-12/DEV-02",
+      "parent_ref": "FT-12",
+      "story_code": "DEV-02",
+      "openproject_id": 44175,
+      "parent_openproject_id": 44103,
+      "subject": "Gap Fixes & Unit Testing — Travel-Service Invoice Issuance & Razorpay Checkout Payment",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-12/REV-01": {
+      "level": "User story",
+      "doc_ref": "FT-12/REV-01",
+      "parent_ref": "FT-12",
+      "story_code": "REV-01",
+      "openproject_id": 44176,
+      "parent_openproject_id": 44103,
+      "subject": "Code Review & Quality Checks — Travel-Service Invoice Issuance & Razorpay Checkout Payment",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-12/QA-01": {
+      "level": "User story",
+      "doc_ref": "FT-12/QA-01",
+      "parent_ref": "FT-12",
+      "story_code": "QA-01",
+      "openproject_id": 44177,
+      "parent_openproject_id": 44103,
+      "subject": "QA Verification — Travel-Service Invoice Issuance & Razorpay Checkout Payment",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-13/AI-01": {
+      "level": "User story",
+      "doc_ref": "FT-13/AI-01",
+      "parent_ref": "FT-13",
+      "story_code": "AI-01",
+      "openproject_id": 44178,
+      "parent_openproject_id": 44104,
+      "subject": "AI-Assisted Implementation — Razorpay Route Transfer Allocation & Settlement Monitoring",
+      "last_known_status": "New",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-13/DEV-01": {
+      "level": "User story",
+      "doc_ref": "FT-13/DEV-01",
+      "parent_ref": "FT-13",
+      "story_code": "DEV-01",
+      "openproject_id": 44179,
+      "parent_openproject_id": 44104,
+      "subject": "AC Verification & Gap Analysis — Razorpay Route Transfer Allocation & Settlement Monitoring",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-13/DEV-02": {
+      "level": "User story",
+      "doc_ref": "FT-13/DEV-02",
+      "parent_ref": "FT-13",
+      "story_code": "DEV-02",
+      "openproject_id": 44180,
+      "parent_openproject_id": 44104,
+      "subject": "Gap Fixes & Unit Testing — Razorpay Route Transfer Allocation & Settlement Monitoring",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-13/REV-01": {
+      "level": "User story",
+      "doc_ref": "FT-13/REV-01",
+      "parent_ref": "FT-13",
+      "story_code": "REV-01",
+      "openproject_id": 44181,
+      "parent_openproject_id": 44104,
+      "subject": "Code Review & Quality Checks — Razorpay Route Transfer Allocation & Settlement Monitoring",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-13/QA-01": {
+      "level": "User story",
+      "doc_ref": "FT-13/QA-01",
+      "parent_ref": "FT-13",
+      "story_code": "QA-01",
+      "openproject_id": 44182,
+      "parent_openproject_id": 44104,
+      "subject": "QA Verification — Razorpay Route Transfer Allocation & Settlement Monitoring",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-14/AI-01": {
+      "level": "User story",
+      "doc_ref": "FT-14/AI-01",
+      "parent_ref": "FT-14",
+      "story_code": "AI-01",
+      "openproject_id": 44183,
+      "parent_openproject_id": 44105,
+      "subject": "AI-Assisted Implementation — External Flight Booking Coordination & Issued Ticket Evidence",
+      "last_known_status": "New",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-14/DEV-01": {
+      "level": "User story",
+      "doc_ref": "FT-14/DEV-01",
+      "parent_ref": "FT-14",
+      "story_code": "DEV-01",
+      "openproject_id": 44184,
+      "parent_openproject_id": 44105,
+      "subject": "AC Verification & Gap Analysis — External Flight Booking Coordination & Issued Ticket Evidence",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-14/DEV-02": {
+      "level": "User story",
+      "doc_ref": "FT-14/DEV-02",
+      "parent_ref": "FT-14",
+      "story_code": "DEV-02",
+      "openproject_id": 44185,
+      "parent_openproject_id": 44105,
+      "subject": "Gap Fixes & Unit Testing — External Flight Booking Coordination & Issued Ticket Evidence",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-14/REV-01": {
+      "level": "User story",
+      "doc_ref": "FT-14/REV-01",
+      "parent_ref": "FT-14",
+      "story_code": "REV-01",
+      "openproject_id": 44186,
+      "parent_openproject_id": 44105,
+      "subject": "Code Review & Quality Checks — External Flight Booking Coordination & Issued Ticket Evidence",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-14/QA-01": {
+      "level": "User story",
+      "doc_ref": "FT-14/QA-01",
+      "parent_ref": "FT-14",
+      "story_code": "QA-01",
+      "openproject_id": 44187,
+      "parent_openproject_id": 44105,
+      "subject": "QA Verification — External Flight Booking Coordination & Issued Ticket Evidence",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-15/AI-01": {
+      "level": "User story",
+      "doc_ref": "FT-15/AI-01",
+      "parent_ref": "FT-15",
+      "story_code": "AI-01",
+      "openproject_id": 44188,
+      "parent_openproject_id": 44106,
+      "subject": "AI-Assisted Implementation — Visa Assistance Guidance & Authority Outcome Tracking",
+      "last_known_status": "New",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-15/DEV-01": {
+      "level": "User story",
+      "doc_ref": "FT-15/DEV-01",
+      "parent_ref": "FT-15",
+      "story_code": "DEV-01",
+      "openproject_id": 44189,
+      "parent_openproject_id": 44106,
+      "subject": "AC Verification & Gap Analysis — Visa Assistance Guidance & Authority Outcome Tracking",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-15/DEV-02": {
+      "level": "User story",
+      "doc_ref": "FT-15/DEV-02",
+      "parent_ref": "FT-15",
+      "story_code": "DEV-02",
+      "openproject_id": 44190,
+      "parent_openproject_id": 44106,
+      "subject": "Gap Fixes & Unit Testing — Visa Assistance Guidance & Authority Outcome Tracking",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-15/REV-01": {
+      "level": "User story",
+      "doc_ref": "FT-15/REV-01",
+      "parent_ref": "FT-15",
+      "story_code": "REV-01",
+      "openproject_id": 44191,
+      "parent_openproject_id": 44106,
+      "subject": "Code Review & Quality Checks — Visa Assistance Guidance & Authority Outcome Tracking",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-15/QA-01": {
+      "level": "User story",
+      "doc_ref": "FT-15/QA-01",
+      "parent_ref": "FT-15",
+      "story_code": "QA-01",
+      "openproject_id": 44192,
+      "parent_openproject_id": 44106,
+      "subject": "QA Verification — Visa Assistance Guidance & Authority Outcome Tracking",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-16/AI-01": {
+      "level": "User story",
+      "doc_ref": "FT-16/AI-01",
+      "parent_ref": "FT-16",
+      "story_code": "AI-01",
+      "openproject_id": 44193,
+      "parent_openproject_id": 44107,
+      "subject": "AI-Assisted Implementation — External Accommodation Coordination & Confirmation Vouchers",
+      "last_known_status": "New",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-16/DEV-01": {
+      "level": "User story",
+      "doc_ref": "FT-16/DEV-01",
+      "parent_ref": "FT-16",
+      "story_code": "DEV-01",
+      "openproject_id": 44194,
+      "parent_openproject_id": 44107,
+      "subject": "AC Verification & Gap Analysis — External Accommodation Coordination & Confirmation Vouchers",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-16/DEV-02": {
+      "level": "User story",
+      "doc_ref": "FT-16/DEV-02",
+      "parent_ref": "FT-16",
+      "story_code": "DEV-02",
+      "openproject_id": 44195,
+      "parent_openproject_id": 44107,
+      "subject": "Gap Fixes & Unit Testing — External Accommodation Coordination & Confirmation Vouchers",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-16/REV-01": {
+      "level": "User story",
+      "doc_ref": "FT-16/REV-01",
+      "parent_ref": "FT-16",
+      "story_code": "REV-01",
+      "openproject_id": 44196,
+      "parent_openproject_id": 44107,
+      "subject": "Code Review & Quality Checks — External Accommodation Coordination & Confirmation Vouchers",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-16/QA-01": {
+      "level": "User story",
+      "doc_ref": "FT-16/QA-01",
+      "parent_ref": "FT-16",
+      "story_code": "QA-01",
+      "openproject_id": 44197,
+      "parent_openproject_id": 44107,
+      "subject": "QA Verification — External Accommodation Coordination & Confirmation Vouchers",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-17/AI-01": {
+      "level": "User story",
+      "doc_ref": "FT-17/AI-01",
+      "parent_ref": "FT-17",
+      "story_code": "AI-01",
+      "openproject_id": 44198,
+      "parent_openproject_id": 44108,
+      "subject": "AI-Assisted Implementation — Airport Pickup, Ground Transport & Non-Clinical Medical Support",
+      "last_known_status": "New",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-17/DEV-01": {
+      "level": "User story",
+      "doc_ref": "FT-17/DEV-01",
+      "parent_ref": "FT-17",
+      "story_code": "DEV-01",
+      "openproject_id": 44199,
+      "parent_openproject_id": 44108,
+      "subject": "AC Verification & Gap Analysis — Airport Pickup, Ground Transport & Non-Clinical Medical Support",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-17/DEV-02": {
+      "level": "User story",
+      "doc_ref": "FT-17/DEV-02",
+      "parent_ref": "FT-17",
+      "story_code": "DEV-02",
+      "openproject_id": 44200,
+      "parent_openproject_id": 44108,
+      "subject": "Gap Fixes & Unit Testing — Airport Pickup, Ground Transport & Non-Clinical Medical Support",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-17/REV-01": {
+      "level": "User story",
+      "doc_ref": "FT-17/REV-01",
+      "parent_ref": "FT-17",
+      "story_code": "REV-01",
+      "openproject_id": 44201,
+      "parent_openproject_id": 44108,
+      "subject": "Code Review & Quality Checks — Airport Pickup, Ground Transport & Non-Clinical Medical Support",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-17/QA-01": {
+      "level": "User story",
+      "doc_ref": "FT-17/QA-01",
+      "parent_ref": "FT-17",
+      "story_code": "QA-01",
+      "openproject_id": 44202,
+      "parent_openproject_id": 44108,
+      "subject": "QA Verification — Airport Pickup, Ground Transport & Non-Clinical Medical Support",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-18/AI-01": {
+      "level": "User story",
+      "doc_ref": "FT-18/AI-01",
+      "parent_ref": "FT-18",
+      "story_code": "AI-01",
+      "openproject_id": 44203,
+      "parent_openproject_id": 44109,
+      "subject": "AI-Assisted Implementation — Hospital Treatment & Admission Schedule Change Propagation",
+      "last_known_status": "New",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-18/DEV-01": {
+      "level": "User story",
+      "doc_ref": "FT-18/DEV-01",
+      "parent_ref": "FT-18",
+      "story_code": "DEV-01",
+      "openproject_id": 44204,
+      "parent_openproject_id": 44109,
+      "subject": "AC Verification & Gap Analysis — Hospital Treatment & Admission Schedule Change Propagation",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-18/DEV-02": {
+      "level": "User story",
+      "doc_ref": "FT-18/DEV-02",
+      "parent_ref": "FT-18",
+      "story_code": "DEV-02",
+      "openproject_id": 44205,
+      "parent_openproject_id": 44109,
+      "subject": "Gap Fixes & Unit Testing — Hospital Treatment & Admission Schedule Change Propagation",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-18/REV-01": {
+      "level": "User story",
+      "doc_ref": "FT-18/REV-01",
+      "parent_ref": "FT-18",
+      "story_code": "REV-01",
+      "openproject_id": 44206,
+      "parent_openproject_id": 44109,
+      "subject": "Code Review & Quality Checks — Hospital Treatment & Admission Schedule Change Propagation",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-18/QA-01": {
+      "level": "User story",
+      "doc_ref": "FT-18/QA-01",
+      "parent_ref": "FT-18",
+      "story_code": "QA-01",
+      "openproject_id": 44207,
+      "parent_openproject_id": 44109,
+      "subject": "QA Verification — Hospital Treatment & Admission Schedule Change Propagation",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-19/AI-01": {
+      "level": "User story",
+      "doc_ref": "FT-19/AI-01",
+      "parent_ref": "FT-19",
+      "story_code": "AI-01",
+      "openproject_id": 44208,
+      "parent_openproject_id": 44110,
+      "subject": "AI-Assisted Implementation — Patient Reschedule Requests & Cost Approval",
+      "last_known_status": "New",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-19/DEV-01": {
+      "level": "User story",
+      "doc_ref": "FT-19/DEV-01",
+      "parent_ref": "FT-19",
+      "story_code": "DEV-01",
+      "openproject_id": 44209,
+      "parent_openproject_id": 44110,
+      "subject": "AC Verification & Gap Analysis — Patient Reschedule Requests & Cost Approval",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-19/DEV-02": {
+      "level": "User story",
+      "doc_ref": "FT-19/DEV-02",
+      "parent_ref": "FT-19",
+      "story_code": "DEV-02",
+      "openproject_id": 44210,
+      "parent_openproject_id": 44110,
+      "subject": "Gap Fixes & Unit Testing — Patient Reschedule Requests & Cost Approval",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-19/REV-01": {
+      "level": "User story",
+      "doc_ref": "FT-19/REV-01",
+      "parent_ref": "FT-19",
+      "story_code": "REV-01",
+      "openproject_id": 44211,
+      "parent_openproject_id": 44110,
+      "subject": "Code Review & Quality Checks — Patient Reschedule Requests & Cost Approval",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-19/QA-01": {
+      "level": "User story",
+      "doc_ref": "FT-19/QA-01",
+      "parent_ref": "FT-19",
+      "story_code": "QA-01",
+      "openproject_id": 44212,
+      "parent_openproject_id": 44110,
+      "subject": "QA Verification — Patient Reschedule Requests & Cost Approval",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-20/AI-01": {
+      "level": "User story",
+      "doc_ref": "FT-20/AI-01",
+      "parent_ref": "FT-20",
+      "story_code": "AI-01",
+      "openproject_id": 44213,
+      "parent_openproject_id": 44111,
+      "subject": "AI-Assisted Implementation — Individual Service Cancellation & Supplier Proof",
+      "last_known_status": "New",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-20/DEV-01": {
+      "level": "User story",
+      "doc_ref": "FT-20/DEV-01",
+      "parent_ref": "FT-20",
+      "story_code": "DEV-01",
+      "openproject_id": 44214,
+      "parent_openproject_id": 44111,
+      "subject": "AC Verification & Gap Analysis — Individual Service Cancellation & Supplier Proof",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-20/DEV-02": {
+      "level": "User story",
+      "doc_ref": "FT-20/DEV-02",
+      "parent_ref": "FT-20",
+      "story_code": "DEV-02",
+      "openproject_id": 44215,
+      "parent_openproject_id": 44111,
+      "subject": "Gap Fixes & Unit Testing — Individual Service Cancellation & Supplier Proof",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-20/REV-01": {
+      "level": "User story",
+      "doc_ref": "FT-20/REV-01",
+      "parent_ref": "FT-20",
+      "story_code": "REV-01",
+      "openproject_id": 44216,
+      "parent_openproject_id": 44111,
+      "subject": "Code Review & Quality Checks — Individual Service Cancellation & Supplier Proof",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-20/QA-01": {
+      "level": "User story",
+      "doc_ref": "FT-20/QA-01",
+      "parent_ref": "FT-20",
+      "story_code": "QA-01",
+      "openproject_id": 44217,
+      "parent_openproject_id": 44111,
+      "subject": "QA Verification — Individual Service Cancellation & Supplier Proof",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-21/AI-01": {
+      "level": "User story",
+      "doc_ref": "FT-21/AI-01",
+      "parent_ref": "FT-21",
+      "story_code": "AI-01",
+      "openproject_id": 44218,
+      "parent_openproject_id": 44112,
+      "subject": "AI-Assisted Implementation — Agent-Owned Full & Partial Razorpay Refund Management",
+      "last_known_status": "New",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-21/DEV-01": {
+      "level": "User story",
+      "doc_ref": "FT-21/DEV-01",
+      "parent_ref": "FT-21",
+      "story_code": "DEV-01",
+      "openproject_id": 44219,
+      "parent_openproject_id": 44112,
+      "subject": "AC Verification & Gap Analysis — Agent-Owned Full & Partial Razorpay Refund Management",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-21/DEV-02": {
+      "level": "User story",
+      "doc_ref": "FT-21/DEV-02",
+      "parent_ref": "FT-21",
+      "story_code": "DEV-02",
+      "openproject_id": 44220,
+      "parent_openproject_id": 44112,
+      "subject": "Gap Fixes & Unit Testing — Agent-Owned Full & Partial Razorpay Refund Management",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-21/REV-01": {
+      "level": "User story",
+      "doc_ref": "FT-21/REV-01",
+      "parent_ref": "FT-21",
+      "story_code": "REV-01",
+      "openproject_id": 44221,
+      "parent_openproject_id": 44112,
+      "subject": "Code Review & Quality Checks — Agent-Owned Full & Partial Razorpay Refund Management",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-21/QA-01": {
+      "level": "User story",
+      "doc_ref": "FT-21/QA-01",
+      "parent_ref": "FT-21",
+      "story_code": "QA-01",
+      "openproject_id": 44222,
+      "parent_openproject_id": 44112,
+      "subject": "QA Verification — Agent-Owned Full & Partial Razorpay Refund Management",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-22/AI-01": {
+      "level": "User story",
+      "doc_ref": "FT-22/AI-01",
+      "parent_ref": "FT-22",
+      "story_code": "AI-01",
+      "openproject_id": 44223,
+      "parent_openproject_id": 44113,
+      "subject": "AI-Assisted Implementation — Patient Complaints, Financial Reconciliation & Case Closure",
+      "last_known_status": "New",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-22/DEV-01": {
+      "level": "User story",
+      "doc_ref": "FT-22/DEV-01",
+      "parent_ref": "FT-22",
+      "story_code": "DEV-01",
+      "openproject_id": 44224,
+      "parent_openproject_id": 44113,
+      "subject": "AC Verification & Gap Analysis — Patient Complaints, Financial Reconciliation & Case Closure",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-22/DEV-02": {
+      "level": "User story",
+      "doc_ref": "FT-22/DEV-02",
+      "parent_ref": "FT-22",
+      "story_code": "DEV-02",
+      "openproject_id": 44225,
+      "parent_openproject_id": 44113,
+      "subject": "Gap Fixes & Unit Testing — Patient Complaints, Financial Reconciliation & Case Closure",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-22/REV-01": {
+      "level": "User story",
+      "doc_ref": "FT-22/REV-01",
+      "parent_ref": "FT-22",
+      "story_code": "REV-01",
+      "openproject_id": 44226,
+      "parent_openproject_id": 44113,
+      "subject": "Code Review & Quality Checks — Patient Complaints, Financial Reconciliation & Case Closure",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-22/QA-01": {
+      "level": "User story",
+      "doc_ref": "FT-22/QA-01",
+      "parent_ref": "FT-22",
+      "story_code": "QA-01",
+      "openproject_id": 44227,
+      "parent_openproject_id": 44113,
+      "subject": "QA Verification — Patient Complaints, Financial Reconciliation & Case Closure",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-23/AI-01": {
+      "level": "User story",
+      "doc_ref": "FT-23/AI-01",
+      "parent_ref": "FT-23",
+      "story_code": "AI-01",
+      "openproject_id": 44228,
+      "parent_openproject_id": 44114,
+      "subject": "AI-Assisted Implementation — Role-Based & Per-Service Access Control (RBAC/RLS) & Data Encryption",
+      "last_known_status": "New",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-23/DEV-01": {
+      "level": "User story",
+      "doc_ref": "FT-23/DEV-01",
+      "parent_ref": "FT-23",
+      "story_code": "DEV-01",
+      "openproject_id": 44229,
+      "parent_openproject_id": 44114,
+      "subject": "AC Verification & Gap Analysis — Role-Based & Per-Service Access Control (RBAC/RLS) & Data Encryption",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-23/DEV-02": {
+      "level": "User story",
+      "doc_ref": "FT-23/DEV-02",
+      "parent_ref": "FT-23",
+      "story_code": "DEV-02",
+      "openproject_id": 44230,
+      "parent_openproject_id": 44114,
+      "subject": "Gap Fixes & Unit Testing — Role-Based & Per-Service Access Control (RBAC/RLS) & Data Encryption",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-23/REV-01": {
+      "level": "User story",
+      "doc_ref": "FT-23/REV-01",
+      "parent_ref": "FT-23",
+      "story_code": "REV-01",
+      "openproject_id": 44231,
+      "parent_openproject_id": 44114,
+      "subject": "Code Review & Quality Checks — Role-Based & Per-Service Access Control (RBAC/RLS) & Data Encryption",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-23/QA-01": {
+      "level": "User story",
+      "doc_ref": "FT-23/QA-01",
+      "parent_ref": "FT-23",
+      "story_code": "QA-01",
+      "openproject_id": 44232,
+      "parent_openproject_id": 44114,
+      "subject": "QA Verification — Role-Based & Per-Service Access Control (RBAC/RLS) & Data Encryption",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-24/AI-01": {
+      "level": "User story",
+      "doc_ref": "FT-24/AI-01",
+      "parent_ref": "FT-24",
+      "story_code": "AI-01",
+      "openproject_id": 44233,
+      "parent_openproject_id": 44115,
+      "subject": "AI-Assisted Implementation — Privacy Notices, Consent Ledger, Retention & Individual Rights",
+      "last_known_status": "New",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-24/DEV-01": {
+      "level": "User story",
+      "doc_ref": "FT-24/DEV-01",
+      "parent_ref": "FT-24",
+      "story_code": "DEV-01",
+      "openproject_id": 44234,
+      "parent_openproject_id": 44115,
+      "subject": "AC Verification & Gap Analysis — Privacy Notices, Consent Ledger, Retention & Individual Rights",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-24/DEV-02": {
+      "level": "User story",
+      "doc_ref": "FT-24/DEV-02",
+      "parent_ref": "FT-24",
+      "story_code": "DEV-02",
+      "openproject_id": 44235,
+      "parent_openproject_id": 44115,
+      "subject": "Gap Fixes & Unit Testing — Privacy Notices, Consent Ledger, Retention & Individual Rights",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-24/REV-01": {
+      "level": "User story",
+      "doc_ref": "FT-24/REV-01",
+      "parent_ref": "FT-24",
+      "story_code": "REV-01",
+      "openproject_id": 44236,
+      "parent_openproject_id": 44115,
+      "subject": "Code Review & Quality Checks — Privacy Notices, Consent Ledger, Retention & Individual Rights",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-24/QA-01": {
+      "level": "User story",
+      "doc_ref": "FT-24/QA-01",
+      "parent_ref": "FT-24",
+      "story_code": "QA-01",
+      "openproject_id": 44237,
+      "parent_openproject_id": 44115,
+      "subject": "QA Verification — Privacy Notices, Consent Ledger, Retention & Individual Rights",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-25/AI-01": {
+      "level": "User story",
+      "doc_ref": "FT-25/AI-01",
+      "parent_ref": "FT-25",
+      "story_code": "AI-01",
+      "openproject_id": 44238,
+      "parent_openproject_id": 44116,
+      "subject": "AI-Assisted Implementation — Event-Driven Notifications, Localization & Global Time-Zone Handling",
+      "last_known_status": "New",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-25/DEV-01": {
+      "level": "User story",
+      "doc_ref": "FT-25/DEV-01",
+      "parent_ref": "FT-25",
+      "story_code": "DEV-01",
+      "openproject_id": 44239,
+      "parent_openproject_id": 44116,
+      "subject": "AC Verification & Gap Analysis — Event-Driven Notifications, Localization & Global Time-Zone Handling",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-25/DEV-02": {
+      "level": "User story",
+      "doc_ref": "FT-25/DEV-02",
+      "parent_ref": "FT-25",
+      "story_code": "DEV-02",
+      "openproject_id": 44240,
+      "parent_openproject_id": 44116,
+      "subject": "Gap Fixes & Unit Testing — Event-Driven Notifications, Localization & Global Time-Zone Handling",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-25/REV-01": {
+      "level": "User story",
+      "doc_ref": "FT-25/REV-01",
+      "parent_ref": "FT-25",
+      "story_code": "REV-01",
+      "openproject_id": 44241,
+      "parent_openproject_id": 44116,
+      "subject": "Code Review & Quality Checks — Event-Driven Notifications, Localization & Global Time-Zone Handling",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-25/QA-01": {
+      "level": "User story",
+      "doc_ref": "FT-25/QA-01",
+      "parent_ref": "FT-25",
+      "story_code": "QA-01",
+      "openproject_id": 44242,
+      "parent_openproject_id": 44116,
+      "subject": "QA Verification — Event-Driven Notifications, Localization & Global Time-Zone Handling",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-26/AI-01": {
+      "level": "User story",
+      "doc_ref": "FT-26/AI-01",
+      "parent_ref": "FT-26",
+      "story_code": "AI-01",
+      "openproject_id": 44243,
+      "parent_openproject_id": 44117,
+      "subject": "AI-Assisted Implementation — Operational Dashboards, Immutable Audit Trail, Versioned APIs & Reliability",
+      "last_known_status": "New",
+      "last_known_assignee": "Onkar Veer",
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-26/DEV-01": {
+      "level": "User story",
+      "doc_ref": "FT-26/DEV-01",
+      "parent_ref": "FT-26",
+      "story_code": "DEV-01",
+      "openproject_id": 44244,
+      "parent_openproject_id": 44117,
+      "subject": "AC Verification & Gap Analysis — Operational Dashboards, Immutable Audit Trail, Versioned APIs & Reliability",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-26/DEV-02": {
+      "level": "User story",
+      "doc_ref": "FT-26/DEV-02",
+      "parent_ref": "FT-26",
+      "story_code": "DEV-02",
+      "openproject_id": 44245,
+      "parent_openproject_id": 44117,
+      "subject": "Gap Fixes & Unit Testing — Operational Dashboards, Immutable Audit Trail, Versioned APIs & Reliability",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-26/REV-01": {
+      "level": "User story",
+      "doc_ref": "FT-26/REV-01",
+      "parent_ref": "FT-26",
+      "story_code": "REV-01",
+      "openproject_id": 44246,
+      "parent_openproject_id": 44117,
+      "subject": "Code Review & Quality Checks — Operational Dashboards, Immutable Audit Trail, Versioned APIs & Reliability",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    },
+    "FT-26/QA-01": {
+      "level": "User story",
+      "doc_ref": "FT-26/QA-01",
+      "parent_ref": "FT-26",
+      "story_code": "QA-01",
+      "openproject_id": 44247,
+      "parent_openproject_id": 44117,
+      "subject": "QA Verification — Operational Dashboards, Immutable Audit Trail, Versioned APIs & Reliability",
+      "last_known_status": "New",
+      "last_known_assignee": null,
+      "last_known_sprint": null,
+      "target_versions": [
+        "Product Backlog"
+      ],
+      "last_synced_doc_version": "V1.0"
+    }
+  }
+}

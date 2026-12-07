@@ -1,0 +1,188 @@
+{
+  "id": 1607,
+  "name": "Vishwaguru Smart HRMS Mobile App",
+  "identifier": "vishwaguru-smart-hrms-mobile-app",
+  "active": true,
+  "versions": [
+    {
+      "id": 262,
+      "name": "Sprint 21",
+      "status": "locked"
+    },
+    {
+      "id": 239,
+      "name": "Sprint 20",
+      "status": "locked"
+    },
+    {
+      "id": 230,
+      "name": "Sprint 19",
+      "status": "locked"
+    },
+    {
+      "id": 219,
+      "name": "Sprint 18",
+      "status": "locked"
+    },
+    {
+      "id": 214,
+      "name": "Sprint 17",
+      "status": "locked"
+    },
+    {
+      "id": 208,
+      "name": "Sprint 16",
+      "status": "locked"
+    },
+    {
+      "id": 201,
+      "name": "Sprint 15",
+      "status": "locked"
+    },
+    {
+      "id": 194,
+      "name": "Sprint 14",
+      "status": "locked"
+    },
+    {
+      "id": 184,
+      "name": "Sprint 13",
+      "status": "locked"
+    },
+    {
+      "id": 179,
+      "name": "Sprint 12",
+      "status": "locked"
+    },
+    {
+      "id": 173,
+      "name": "Sprint 11",
+      "status": "locked"
+    },
+    {
+      "id": 161,
+      "name": "Sprint 10",
+      "status": "locked"
+    },
+    {
+      "id": 159,
+      "name": "Sprint 8 Bugs",
+      "status": "open"
+    },
+    {
+      "id": 154,
+      "name": "Sprint 9",
+      "status": "locked"
+    },
+    {
+      "id": 142,
+      "name": "Sprint 8",
+      "status": "locked"
+    },
+    {
+      "id": 140,
+      "name": "Sprint 7",
+      "status": "locked"
+    },
+    {
+      "id": 132,
+      "name": "Sprint 6",
+      "status": "locked"
+    },
+    {
+      "id": 124,
+      "name": "Sprint 5",
+      "status": "locked"
+    },
+    {
+      "id": 117,
+      "name": "Sprint 4",
+      "status": "locked"
+    },
+    {
+      "id": 112,
+      "name": "Sprint 3",
+      "status": "locked"
+    },
+    {
+      "id": 107,
+      "name": "Sprint 2",
+      "status": "locked"
+    },
+    {
+      "id": 102,
+      "name": "Product Backlog",
+      "status": "open"
+    },
+    {
+      "id": 101,
+      "name": "Sprint 1",
+      "status": "locked"
+    }
+  ],
+  "product_backlog_version_id": 102,
+  "stage4_ready": true,
+  "memberships_total": 8,
+  "memberships": [
+    {
+      "principal_id": 45,
+      "principal_name": "Shweta Bhosale",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 58,
+      "principal_name": "Ruturaj Jarag",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 59,
+      "principal_name": "Sarthak Sagar",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 56,
+      "principal_name": "Raj Mavani",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 51,
+      "principal_name": "Vaishnav Gaikwad",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 21,
+      "principal_name": "Mrudula Chingale",
+      "roles": [
+        "Scrum Master",
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 50,
+      "principal_name": "Naman Agarwal",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 31,
+      "principal_name": "Deepak Desai",
+      "roles": [
+        "Member",
+        "Team Leads"
+      ]
+    }
+  ],
+  "last_verified_at": "2026-12-04T14:11:35+05:30",
+  "verification_note": "Read-only cache only; Section I preflight must re-verify live OpenProject before any preview or write."
+}

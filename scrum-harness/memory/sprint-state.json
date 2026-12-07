@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "sprint_run_id": "2026-12-04-agent-demo-sprint-1",
+  "project": {
+    "name": "Agent Demo",
+    "identifier": "agent-demo",
+    "id": 1631
+  },
+  "sprint": {
+    "id": 394,
+    "name": "Sprint 1",
+    "goal": null
+  },
+  "state": "Closure Draft Sent",
+  "allowed_states": [
+    "Idle",
+    "Pre-Planning Draft",
+    "Sent for Sprint Approval",
+    "Changes Pending",
+    "Sprint Plan Approved",
+    "Sprint Synchronizing",
+    "Sprint Active",
+    "Closure Draft Sent",
+    "Sprint Closed"
+  ],
+  "plan_document": {
+    "version": "V1.0",
+    "path": "scrum-harness/runs/2026-12-04-agent-demo-sprint-1/Sprint-Plan-V1.0.md",
+    "sha256": "eddf9e2ffe8744ad67741c1a5611b091c8d7835f53aa200011771cd37972ac85"
+  },
+  "approval": {
+    "status": "Approved – Sprint Plan",
+    "approved_by": "Onkar Veer",
+    "role": "BA",
+    "approved_version": "V1.0",
+    "approved_plan_sha256": "eddf9e2ffe8744ad67741c1a5611b091c8d7835f53aa200011771cd37972ac85",
+    "reply_source": "scrum-harness/runs/2026-12-04-agent-demo-sprint-1/email-reply.md",
+    "reply_timestamp": "2026-12-04T10:13:05+05:30",
+    "open_blockers": []
+  },
+  "projects": {
+    "agent-demo": {
+      "sprint_run_id": "2026-12-04-agent-demo-sprint-1",
+      "project": {
+        "name": "Agent Demo",
+        "identifier": "agent-demo",
+        "id": 1631
+      },
+      "sprint": {
+        "id": 394,
+        "name": "Sprint 1",
+        "goal": null
+      },
+      "state": "Closure Draft Sent",
+      "updated_at": "2026-12-04T10:20:00+05:30"
+    },
+    "vgcares-global": {
+      "sprint_run_id": "2026-12-03-vgcares-global-sprint-34",
+      "project": {
+        "name": "VGCares Global",
+        "identifier": "vgcares-global",
+        "id": 1612
+      },
+      "sprint": {
+        "id": 393,
+        "name": "Sprint 34",
+        "goal": null
+      },
+      "state": "Sprint Active",
+      "updated_at": "2026-12-04T11:38:01+05:30"
+    }
+  },
+  "updated_at": "2026-12-04T11:38:01+05:30"
+}

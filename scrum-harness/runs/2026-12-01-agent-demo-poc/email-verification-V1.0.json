@@ -1,0 +1,13 @@
+{
+  "status": "SENT",
+  "mode": "verification",
+  "run_id": "2026-12-01-agent-demo-poc",
+  "doc_version": "V1.0",
+  "to": [
+    "onkarv@techvgi.com",
+    "shreyashj@techvgi.com"
+  ],
+  "subject": "[Stage 4][2026-12-01-agent-demo-poc] Stage 4 Product Backlog Verification Request (Agent Demo V1.0)",
+  "body": "Stage 4 Product Backlog Verification Request\nRun ID: 2026-12-01-agent-demo-poc\nProject: Agent Demo\nDocument Version: V1.0\nDraft Path: scrum-harness/runs/2026-12-01-agent-demo-poc/Product-Backlog-V1.0.md\n\nEpics (1):\n  - EP-01: Insurance Agent\n\nFeatures (2):\n  - FT-01: Insurance Company Onboarding (Team Lead: Onkar Veer, 5 stories)\n  - FT-02: Insurance Company Profile Management (Team Lead: Onkar Veer, 5 stories)\n\nReply with one exact keyword:\n  - Verified – No Changes Required\n  - Changes Required\n  - Clarification Required\n",
+  "error": null
+}

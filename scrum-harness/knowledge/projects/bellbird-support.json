@@ -1,0 +1,36 @@
+{
+  "id": 1619,
+  "name": "Bellbird Support",
+  "identifier": "bellbird-support",
+  "active": true,
+  "versions": [],
+  "product_backlog_version_id": null,
+  "stage4_ready": false,
+  "memberships_total": 3,
+  "memberships": [
+    {
+      "principal_id": 48,
+      "principal_name": "Abhishek Chinchkar",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 32,
+      "principal_name": "Rohit Mamidwar",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 21,
+      "principal_name": "Mrudula Chingale",
+      "roles": [
+        "Scrum Master",
+        "Member"
+      ]
+    }
+  ],
+  "last_verified_at": "2026-12-04T14:11:35+05:30",
+  "verification_note": "Read-only cache only; Section I preflight must re-verify live OpenProject before any preview or write."
+}

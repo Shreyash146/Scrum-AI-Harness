@@ -1,0 +1,223 @@
+{
+  "id": 1605,
+  "name": "Vishwaguru LMS",
+  "identifier": "vishwaguru-lms",
+  "active": true,
+  "versions": [
+    {
+      "id": 247,
+      "name": "Sprint 24",
+      "status": "open"
+    },
+    {
+      "id": 240,
+      "name": "Sprint 23",
+      "status": "locked"
+    },
+    {
+      "id": 233,
+      "name": "Sprint 22",
+      "status": "locked"
+    },
+    {
+      "id": 223,
+      "name": "Sprint 21",
+      "status": "locked"
+    },
+    {
+      "id": 222,
+      "name": "Sprint 20",
+      "status": "locked"
+    },
+    {
+      "id": 218,
+      "name": "Sprint 19",
+      "status": "locked"
+    },
+    {
+      "id": 213,
+      "name": "Sprint 18",
+      "status": "locked"
+    },
+    {
+      "id": 209,
+      "name": "Sprint 17",
+      "status": "locked"
+    },
+    {
+      "id": 203,
+      "name": "Sprint 16",
+      "status": "locked"
+    },
+    {
+      "id": 200,
+      "name": "Sprint 14 - Bug Backloag",
+      "status": "open"
+    },
+    {
+      "id": 193,
+      "name": "Sprint 13-Bug Backlog",
+      "status": "open"
+    },
+    {
+      "id": 192,
+      "name": "Sprint 15",
+      "status": "locked"
+    },
+    {
+      "id": 187,
+      "name": "Sprint 14",
+      "status": "locked"
+    },
+    {
+      "id": 186,
+      "name": "Sprint 12-Bug Backlog",
+      "status": "open"
+    },
+    {
+      "id": 178,
+      "name": "Sprint 13",
+      "status": "locked"
+    },
+    {
+      "id": 177,
+      "name": "Sprint 11 Bug Backlog",
+      "status": "open"
+    },
+    {
+      "id": 172,
+      "name": "Sprint 12",
+      "status": "locked"
+    },
+    {
+      "id": 166,
+      "name": "Sprint 11",
+      "status": "locked"
+    },
+    {
+      "id": 158,
+      "name": "Sprint 10",
+      "status": "locked"
+    },
+    {
+      "id": 151,
+      "name": "Sprint 9",
+      "status": "locked"
+    },
+    {
+      "id": 145,
+      "name": "Sprint 8",
+      "status": "locked"
+    },
+    {
+      "id": 137,
+      "name": "Sprint 7",
+      "status": "locked"
+    },
+    {
+      "id": 133,
+      "name": "Release 0.0.1-Build 3 - Bug Backlog",
+      "status": "open"
+    },
+    {
+      "id": 125,
+      "name": "Sprint 6",
+      "status": "locked"
+    },
+    {
+      "id": 123,
+      "name": "Release 0.0.1-Build 2 - Bug Backlog",
+      "status": "open"
+    },
+    {
+      "id": 120,
+      "name": "Sprint 5",
+      "status": "locked"
+    },
+    {
+      "id": 118,
+      "name": "Release 0.0.1-Build 1 - Bug Backlog",
+      "status": "open"
+    },
+    {
+      "id": 113,
+      "name": "Sprint 4",
+      "status": "locked"
+    },
+    {
+      "id": 108,
+      "name": "Sprint 3",
+      "status": "locked"
+    },
+    {
+      "id": 103,
+      "name": "Sprint 2",
+      "status": "locked"
+    },
+    {
+      "id": 97,
+      "name": "Sprint 1",
+      "status": "locked"
+    },
+    {
+      "id": 96,
+      "name": "Product Backlog",
+      "status": "open"
+    },
+    {
+      "id": 95,
+      "name": "Sprint 0",
+      "status": "locked"
+    }
+  ],
+  "product_backlog_version_id": 96,
+  "stage4_ready": false,
+  "memberships_total": 6,
+  "memberships": [
+    {
+      "principal_id": 60,
+      "principal_name": "Amardeep Masal",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 51,
+      "principal_name": "Vaishnav Gaikwad",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 32,
+      "principal_name": "Rohit Mamidwar",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 11,
+      "principal_name": "Girish Shelake",
+      "roles": [
+        "Member"
+      ]
+    },
+    {
+      "principal_id": 31,
+      "principal_name": "Deepak Desai",
+      "roles": [
+        "Project admin"
+      ]
+    },
+    {
+      "principal_id": 21,
+      "principal_name": "Mrudula Chingale",
+      "roles": [
+        "Member",
+        "Scrum Master"
+      ]
+    }
+  ],
+  "last_verified_at": "2026-12-04T14:11:35+05:30",
+  "verification_note": "Read-only cache only; Section I preflight must re-verify live OpenProject before any preview or write."
+}

@@ -1,0 +1,41 @@
+{
+  "run_id": "2026-12-04-agent-demo-sprint-1",
+  "project": "Agent Demo",
+  "sprint_id": 394,
+  "sprint_name": "Sprint 1",
+  "version": "V1.0",
+  "plan_path": "scrum-harness/runs/2026-12-04-agent-demo-sprint-1/Sprint-Plan-V1.0.md",
+  "daily_report_path": "scrum-harness/runs/2026-12-04-agent-demo-sprint-1/daily-2026-12-04.md",
+  "closure_report_path": "scrum-harness/runs/2026-12-04-agent-demo-sprint-1/Sprint-Closure-Report.md",
+  "date": "2026-12-04",
+  "sprint_goal": "Deliver VG Cares Global Travel Agent Module (EP-01..EP-07) in Sprint 1",
+  "committed_features": 26,
+  "committed_stories": 130,
+  "status_counts": {
+    "Ready": 26,
+    "New": 130,
+    "In progress": 0,
+    "Closed": 0
+  },
+  "blockers": [
+    "Zero active or completed execution: 0 items In progress and 0 Closed out of 156 Sprint 1 items (finish_date 2026-12-11).",
+    "104 of 130 User stories (DEV-01, DEV-02, REV-01, QA-01 across all 26 Features) are Unassigned.",
+    "estimated_time is null across all 156 Sprint 1 work packages.",
+    "OpenProject Sprint #394 (Sprint 1) status is still In planning."
+  ],
+  "completed_count": 0,
+  "incomplete_items": [
+    "26 Ready Features (#44092-#44117) remain incomplete and were NOT marked Closed.",
+    "130 New User stories (#44118-#44247: 26 AI-01, 26 DEV-01, 26 DEV-02, 26 REV-01, 26 QA-01) remain incomplete and were NOT marked Closed; flagged for carryover/re-planning."
+  ],
+  "openproject_url": "https://www.project.techvgi.com/projects/agent-demo/work_packages",
+  "candidate_items": [
+    "EP-01 (3 Ready Features: FT-01..FT-03, 15 New stories)",
+    "EP-02 (3 Ready Features: FT-04..FT-06, 15 New stories)",
+    "EP-03 (4 Ready Features: FT-07..FT-10, 20 New stories)",
+    "EP-04 (3 Ready Features: FT-11..FT-13, 15 New stories)",
+    "EP-05 (5 Ready Features: FT-14..FT-18, 25 New stories)",
+    "EP-06 (4 Ready Features: FT-19..FT-22, 20 New stories)",
+    "EP-07 (4 Ready Features: FT-23..FT-26, 20 New stories)"
+  ]
+}
