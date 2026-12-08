@@ -12,6 +12,8 @@
 .agents/skills/*
 !.agents/skills/scrum-backlog/
 !.agents/skills/scrum-backlog/**
+!.agents/skills/scrum-sprint/
+!.agents/skills/scrum-sprint/**
 skills-lock.json
 SKILLS_GUIDE.md
 

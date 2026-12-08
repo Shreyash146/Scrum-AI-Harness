@@ -1,6 +1,6 @@
 {
   "scriptCompleted": true,
-  "contentDigest": "67cd938149054ddcb439f9e56ac93456fd061d6caebd3fa75bba05e621ed1df2",
+  "contentDigest": "e26e8959d6a2123a65cf21668bf279c44e656cd001c06c59ab4d40250a9707c3",
   "files": [
     {
       "path": ".agents/hooks.json",
@@ -11,7 +11,7 @@
     {
       "path": ".agents/hooks/scrum_guard.py",
       "language": "python",
-      "sizeLines": 737,
+      "sizeLines": 878,
       "fileCategory": "code"
     },
     {
@@ -19,6 +19,12 @@
       "language": "markdown",
       "sizeLines": 96,
       "fileCategory": "docs"
+    },
+    {
+      "path": ".agents/skills/scrum-backlog/scripts/qms_docx.py",
+      "language": "python",
+      "sizeLines": 473,
+      "fileCategory": "code"
     },
     {
       "path": ".agents/skills/scrum-backlog/scripts/teams_notify.py",
@@ -29,13 +35,25 @@
     {
       "path": ".agents/skills/scrum-backlog/scripts/zoho_notify.py",
       "language": "python",
-      "sizeLines": 669,
+      "sizeLines": 688,
+      "fileCategory": "code"
+    },
+    {
+      "path": ".agents/skills/scrum-sprint/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 55,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".agents/skills/scrum-sprint/scripts/sprint_notify.py",
+      "language": "python",
+      "sizeLines": 283,
       "fileCategory": "code"
     },
     {
       "path": "AGENTS.md",
       "language": "markdown",
-      "sizeLines": 94,
+      "sizeLines": 105,
       "fileCategory": "docs"
     },
     {
@@ -54,6 +72,12 @@
       "path": "AI-DLC/scrum-agent-backlog.md",
       "language": "markdown",
       "sizeLines": 559,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "AI-DLC/scrum-agent-sprint.md",
+      "language": "markdown",
+      "sizeLines": 70,
       "fileCategory": "docs"
     },
     {
@@ -105,9 +129,21 @@
       "fileCategory": "docs"
     },
     {
+      "path": "scrum-harness/agents/sprint-planner.md",
+      "language": "markdown",
+      "sizeLines": 35,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "scrum-harness/agents/sprint-sync.md",
+      "language": "markdown",
+      "sizeLines": 29,
+      "fileCategory": "docs"
+    },
+    {
       "path": "scrum-harness/audit/mail-events.jsonl",
       "language": "jsonl",
-      "sizeLines": 28,
+      "sizeLines": 39,
       "fileCategory": "code"
     },
     {
@@ -129,15 +165,21 @@
       "fileCategory": "docs"
     },
     {
+      "path": "scrum-harness/audit/sync-reports/2026-12-04-agent-demo-sprint-1.md",
+      "language": "markdown",
+      "sizeLines": 18,
+      "fileCategory": "docs"
+    },
+    {
       "path": "scrum-harness/audit/tool-events.jsonl",
       "language": "jsonl",
-      "sizeLines": 799,
+      "sizeLines": 1171,
       "fileCategory": "code"
     },
     {
       "path": "scrum-harness/knowledge/openproject-schema.json",
       "language": "json",
-      "sizeLines": 203,
+      "sizeLines": 310,
       "fileCategory": "config"
     },
     {
@@ -150,6 +192,18 @@
       "path": "scrum-harness/knowledge/projects/agent-demo.json",
       "language": "json",
       "sizeLines": 55,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/knowledge/projects/bellbird-support.json",
+      "language": "json",
+      "sizeLines": 36,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/knowledge/projects/payment-device-inventory.json",
+      "language": "json",
+      "sizeLines": 161,
       "fileCategory": "config"
     },
     {
@@ -189,6 +243,18 @@
       "fileCategory": "config"
     },
     {
+      "path": "scrum-harness/knowledge/projects/vg-los.json",
+      "language": "json",
+      "sizeLines": 126,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/knowledge/projects/vg-pay-customer-support.json",
+      "language": "json",
+      "sizeLines": 113,
+      "fileCategory": "config"
+    },
+    {
       "path": "scrum-harness/knowledge/projects/vg-pay-device-bug-tracking.json",
       "language": "json",
       "sizeLines": 78,
@@ -207,6 +273,42 @@
       "fileCategory": "config"
     },
     {
+      "path": "scrum-harness/knowledge/projects/vg-post-pandemic.json",
+      "language": "json",
+      "sizeLines": 61,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/knowledge/projects/vg-product-research-and-innovation.json",
+      "language": "json",
+      "sizeLines": 79,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/knowledge/projects/vg-sales-and-marketing.json",
+      "language": "json",
+      "sizeLines": 84,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/knowledge/projects/vg-skool-edge.json",
+      "language": "json",
+      "sizeLines": 191,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/knowledge/projects/vg-support-ticketing-system.json",
+      "language": "json",
+      "sizeLines": 89,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/knowledge/projects/vg-wrd-mobile.json",
+      "language": "json",
+      "sizeLines": 35,
+      "fileCategory": "config"
+    },
+    {
       "path": "scrum-harness/knowledge/projects/vgcares-global-mobile.json",
       "language": "json",
       "sizeLines": 124,
@@ -217,6 +319,66 @@
       "language": "json",
       "sizeLines": 181,
       "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/knowledge/projects/vishwaguru-admin.json",
+      "language": "json",
+      "sizeLines": 317,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/knowledge/projects/vishwaguru-hr-work.json",
+      "language": "json",
+      "sizeLines": 28,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/knowledge/projects/vishwaguru-ims-mobile.json",
+      "language": "json",
+      "sizeLines": 73,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/knowledge/projects/vishwaguru-infra.json",
+      "language": "json",
+      "sizeLines": 56,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/knowledge/projects/vishwaguru-lms.json",
+      "language": "json",
+      "sizeLines": 223,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/knowledge/projects/vishwaguru-smart-hr.json",
+      "language": "json",
+      "sizeLines": 546,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/knowledge/projects/vishwaguru-smart-hrms-mobile-app.json",
+      "language": "json",
+      "sizeLines": 188,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/knowledge/projects/vishwaguru-wrd.json",
+      "language": "json",
+      "sizeLines": 183,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/knowledge/sources/QMS_WP_RP_001_BRD (4).docx",
+      "language": "docx",
+      "sizeLines": 51427,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scrum-harness/knowledge/sources/QMS_WP_RP_002_SRS.docx",
+      "language": "docx",
+      "sizeLines": 664,
+      "fileCategory": "code"
     },
     {
       "path": "scrum-harness/knowledge/sources/VG_Cares_Global_Travel_Agent_Developer_BRD_Email_Link_2026-11-19.docx",
@@ -239,13 +401,25 @@
     {
       "path": "scrum-harness/memory/decisions.md",
       "language": "markdown",
-      "sizeLines": 41,
+      "sizeLines": 47,
       "fileCategory": "docs"
     },
     {
       "path": "scrum-harness/memory/ledger.json",
       "language": "json",
       "sizeLines": 2616,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/memory/sprint-ledger.json",
+      "language": "json",
+      "sizeLines": 12,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/memory/sprint-state.json",
+      "language": "json",
+      "sizeLines": 74,
       "fileCategory": "config"
     },
     {
@@ -257,13 +431,13 @@
     {
       "path": "scrum-harness/observability/latest-run.md",
       "language": "markdown",
-      "sizeLines": 42,
+      "sizeLines": 49,
       "fileCategory": "docs"
     },
     {
       "path": "scrum-harness/observability/refresh_latest_run.py",
       "language": "python",
-      "sizeLines": 238,
+      "sizeLines": 267,
       "fileCategory": "code"
     },
     {
@@ -309,6 +483,12 @@
       "fileCategory": "config"
     },
     {
+      "path": "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/Product-Backlog-V1.0.docx",
+      "language": "docx",
+      "sizeLines": 5712,
+      "fileCategory": "code"
+    },
+    {
       "path": "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/Product-Backlog-V1.0.md",
       "language": "markdown",
       "sizeLines": 5340,
@@ -335,7 +515,7 @@
     {
       "path": "scrum-harness/runs/2026-12-03-vg-cares-agent-demo-01/email-verification-V1.0.json",
       "language": "json",
-      "sizeLines": 13,
+      "sizeLines": 14,
       "fileCategory": "config"
     },
     {
@@ -357,28 +537,130 @@
       "fileCategory": "config"
     },
     {
+      "path": "scrum-harness/runs/2026-12-03-vgcares-global-sprint-34/daily-2026-12-03.docx",
+      "language": "docx",
+      "sizeLines": 4930,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scrum-harness/runs/2026-12-03-vgcares-global-sprint-34/daily-2026-12-03.md",
+      "language": "markdown",
+      "sizeLines": 56,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "scrum-harness/runs/2026-12-03-vgcares-global-sprint-34/email-sprint-daily-V1.0.json",
+      "language": "json",
+      "sizeLines": 13,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/runs/2026-12-03-vgcares-global-sprint-34/sprint-summary.json",
+      "language": "json",
+      "sizeLines": 26,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/runs/2026-12-04-agent-demo-sprint-1/Sprint-Closure-Report.docx",
+      "language": "docx",
+      "sizeLines": 4966,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scrum-harness/runs/2026-12-04-agent-demo-sprint-1/Sprint-Closure-Report.md",
+      "language": "markdown",
+      "sizeLines": 326,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "scrum-harness/runs/2026-12-04-agent-demo-sprint-1/Sprint-Plan-V1.0.docx",
+      "language": "docx",
+      "sizeLines": 4964,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scrum-harness/runs/2026-12-04-agent-demo-sprint-1/Sprint-Plan-V1.0.md",
+      "language": "markdown",
+      "sizeLines": 393,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "scrum-harness/runs/2026-12-04-agent-demo-sprint-1/daily-2026-12-04.docx",
+      "language": "docx",
+      "sizeLines": 4945,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scrum-harness/runs/2026-12-04-agent-demo-sprint-1/daily-2026-12-04.md",
+      "language": "markdown",
+      "sizeLines": 61,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "scrum-harness/runs/2026-12-04-agent-demo-sprint-1/email-reply.md",
+      "language": "markdown",
+      "sizeLines": 77,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "scrum-harness/runs/2026-12-04-agent-demo-sprint-1/email-sprint-closure-V1.0.json",
+      "language": "json",
+      "sizeLines": 14,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/runs/2026-12-04-agent-demo-sprint-1/email-sprint-daily-V1.0.json",
+      "language": "json",
+      "sizeLines": 14,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/runs/2026-12-04-agent-demo-sprint-1/email-sprint-kickoff-V1.0.json",
+      "language": "json",
+      "sizeLines": 14,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/runs/2026-12-04-agent-demo-sprint-1/email-sprint-plan-V1.0.json",
+      "language": "json",
+      "sizeLines": 14,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scrum-harness/runs/2026-12-04-agent-demo-sprint-1/sprint-summary.json",
+      "language": "json",
+      "sizeLines": 41,
+      "fileCategory": "config"
+    },
+    {
       "path": "scrum-harness/tests/test_harness.py",
       "language": "python",
       "sizeLines": 2113,
       "fileCategory": "code"
+    },
+    {
+      "path": "scrum-harness/tests/test_sprint_harness.py",
+      "language": "python",
+      "sizeLines": 253,
+      "fileCategory": "code"
     }
   ],
-  "totalFiles": 60,
-  "filteredByIgnore": 7049,
+  "totalFiles": 107,
+  "filteredByIgnore": 6941,
   "estimatedComplexity": "moderate",
   "failures": [],
   "stats": {
-    "filesScanned": 60,
+    "filesScanned": 107,
     "byCategory": {
-      "config": 27,
-      "code": 10,
-      "docs": 23
+      "config": 54,
+      "code": 20,
+      "docs": 33
     },
     "byLanguage": {
-      "json": 26,
-      "python": 5,
-      "markdown": 23,
-      "docx": 2,
+      "json": 53,
+      "python": 8,
+      "markdown": 33,
+      "docx": 9,
       "config": 1,
       "jsonl": 3
     }
