@@ -71,6 +71,7 @@ Every static file and runtime directory in this Stage 4 Scrum harness is mapped 
 | `.agents/skills/scrum-backlog/scripts/zoho_notify.py` | Outbound SMTP & inbound IMAP Zoho Mail adapter (`--dry-run` / missing creds -> `UNSENT_DRAFT`; `--check-replies` wraps replies in `<user-content>`). |
 | `.agents/skills/scrum-backlog/scripts/qms_docx.py` | Zero-dependency VishwaGuru QMS `.docx` generator converting Stage 4 & Stage 4.5 Markdown deliverables into branded Word docs. |
 | `.agents/skills/scrum-sprint/SKILL.md` | Stage 4.5 Sprint Planning & Management coordinator runbook (Pre-Planning, Post-Planning Sync, Daily Summary, Sprint Closure). |
+| `.agents/skills/scrum-improve/SKILL.md` | Harness² self-improvement runbook (`Propose -> Probe -> Compose`) adapting the harness to Scrum Master feedback. |
 | `.agents/skills/scrum-sprint/scripts/sprint_notify.py` | Stage 4.5 Sprint Zoho Mail adapter (`sprint-plan`, `sprint-kickoff`, `sprint-daily`, `sprint-closure`) reusing `zoho_notify.py`. |
 | `scrum-harness/SPEC.md` | Formal V1 POC specification, schemas, hook contracts, and acceptance criteria (`AC-001`–`AC-008`). |
 | `scrum-harness/PLAN.md` | Approved 5-task implementation plan, review focus areas, and verification commands. |
@@ -91,6 +92,7 @@ Every static file and runtime directory in this Stage 4 Scrum harness is mapped 
 | `scrum-harness/memory/sprint-state.json` | Stage 4.5 Sprint Planning state machine, active Sprint metadata, and SM/Team Lead approval provenance. |
 | `scrum-harness/memory/sprint-ledger.json` | Stage 4.5 Sprint commitment index cache (`sprint_id <-> work_package_id`). |
 | `scrum-harness/memory/decisions.md` | Record of settled architecture, schema, HITL gate, and POC substitution decisions. |
+| `scrum-harness/memory/improvements.md` | Persistent Harness² improvement ledger (`Propose -> Probe -> Compose`) tracking adopted Scrum Master feedback. |
 | `scrum-harness/audit/tool-events.jsonl` | Append-only JSONL audit trail of `PreToolUse` decisions (including `force_ask`/`deny`) and `PostToolUse` results. |
 | `scrum-harness/audit/sync-events.jsonl` | Append-only JSONL audit trail of Stage 4 OpenProject preflight, preview, and sync run verdicts linked to `scrum-harness/audit/sync-reports/`. |
 | `scrum-harness/audit/mail-events.jsonl` | Append-only JSONL audit trail of outbound SMTP sends and inbound IMAP `--check-replies` polls from `zoho_notify.py`. |
