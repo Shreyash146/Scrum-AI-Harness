@@ -121,11 +121,12 @@ Open this cloned folder in **Antigravity IDE**, open a new chat, and paste this 
 
 ## 5. Adapting the Harness to Your Feedback (Self-Improving Loop)
 
-Whenever you hit a friction point or want to adjust a template, email format, prompt, or script, tell Antigravity:
+You do **not** need to remember any special command: Antigravity is configured to **proactively ask you (HITL)** whenever you correct an output, request a template/email/workflow tweak, or finish a Stage 4 / Stage 4.5 run — and if you approve, it runs the **Harness² (`scrum-improve`)** loop automatically:
+1. Proposes the minimal edit across the harness files/scripts.
+2. Probes it with `python -m unittest discover -s scrum-harness/tests -v`.
+3. Logs the adopted lesson in [`scrum-harness/memory/improvements.md`](scrum-harness/memory/improvements.md) while keeping all Stage 4/4.5 guardrails intact.
 
-> *"Use `scrum-improve` (Harness² loop) to adopt this feedback: `<describe what you want changed>`"*
-
-Antigravity will propose the minimal edit across the harness components, test it against `python -m unittest discover -s scrum-harness/tests -v`, log the lesson in [`scrum-harness/memory/improvements.md`](scrum-harness/memory/improvements.md), and keep all Stage 4/4.5 guardrails intact.
+*(You can also trigger it directly anytime by saying: `"Adopt this feedback into the harness: <your change>"`.)*
 
 ---
 

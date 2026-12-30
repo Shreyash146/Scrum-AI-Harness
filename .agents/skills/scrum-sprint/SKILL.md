@@ -53,3 +53,6 @@ description: Orchestrates Stage 4.5 Agentic SDLC Sprint Planning & Management â€
 2. Invoke `sprint-planner` (`mode: "sprint_closure"`, passing `project` and `sprint`) to consolidate completed vs. incomplete work packages into `Sprint-Closure-Report.md` (never closing incomplete work).
 3. Update `sprint-state.json` (`projects[<identifier>]` â†’ `Closure Draft Sent`) and send `--mode sprint-closure` on the same Zoho Mail thread.
 
+### Proactive Self-Improvement Check (HITL)
+After completing any Sprint phase or handling a `Changes Required` reply, proactively ask the user if they want any workflow, email format, or template adjustment permanently adopted via `.agents/skills/scrum-improve/SKILL.md`.
+

@@ -94,3 +94,4 @@ description: Orchestrates Stage 4 Agentic SDLC Product Backlog preparation, inde
 4. **Finalize State:**
    - Update `workflow-state.json` (`state: "Synchronized"` if `sync_status == "Completed"` and `re_read_verified == true`, else `"Partial Failure / Blocked"`).
    - Report actual verified counts, OpenProject IDs, file paths, and `teams_notify.py` delivery status to the user.
+   - **Proactive Self-Improvement (HITL):** Ask the user whether any template, email, or workflow friction from this run should be permanently adopted into the harness via `.agents/skills/scrum-improve/SKILL.md`.
