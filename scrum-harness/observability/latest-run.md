@@ -14,7 +14,7 @@
 
 | Total Events | PreToolUse (allow) | PreToolUse (force_ask) | PreToolUse (deny) | PostToolUse (ok) | PostToolUse (error) |
 |---:|---:|---:|---:|---:|---:|
-| `22` | `22` | `0` | `0` | `0` | `0` |
+| `24` | `24` | `0` | `0` | `0` | `0` |
 
 ## Recent Guard Highlights (force_ask / deny)
 
